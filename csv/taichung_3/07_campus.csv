@@ -15,18 +15,18 @@ schools.available,true
 schools.ring_m,3000
 schools.ring_label,3 公里
 schools.data_year,114
-schools.school_count,2
-schools.students_total,10562
-schools.bachelor,9074
-schools.master,956
-schools.doctor,532
-schools.faculty,629
+schools.school_count,3
+schools.students_total,26219
+schools.bachelor,25315
+schools.master,1700
+schools.doctor,545
+schools.faculty,1069
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
 hospitals.hospital_count,8
-hospitals.acute_beds,509
-hospitals.chronic_beds,160
+hospitals.acute_beds,528
+hospitals.chronic_beds,210
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
 residential_comparison.ring_m,1000
@@ -43,18 +43,19 @@ honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 
 # table: schools.items
 code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+0050,國立臺中科技大學,公立,3000,15657,16241,744,13,440
 1035,中國醫藥大學,私立,3000,7514,6455,548,511,506
 0049,國立臺灣體育運動大學,公立,3000,3048,2619,408,21,123
 
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
-1517050084,新亞東婦產科醫院,3,1000,24,0
 1303260014,中國醫藥大學兒童醫院,1,2000,216,0
+0517050010,國軍臺中總醫院中清分院附設民眾診療服務處,3,2000,76,50
 1517051107,勝美醫院,3,2000,72,0
 1503290025,茂盛醫院,3,2000,42,0
 0917050027,維新醫療社團法人台中維新醫院,3,2000,40,160
+1517050084,新亞東婦產科醫院,3,2000,24,0
 1517081141,博愛外科醫院,3,2000,20,0
-1517021074,臺安醫院,3,3000,57,0
 1517080019,聯安醫院,3,3000,38,0
 
 # table: provenance

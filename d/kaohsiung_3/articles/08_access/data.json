@@ -45,7 +45,7 @@
       "station_code": "4430",
       "station_name": "正義",
       "straight_distance_m": 4017.8,
-      "network_distance_m": 4832.0,
+      "network_distance_m": 4821.0,
       "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4430／站名 正義／gps=22.63425 120.34245）"
     }
   },
@@ -56,26 +56,9 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 2,
-          "spaces": 80,
-          "moto_spaces": 34
-        },
-        "2000": {
-          "facility_count": 13,
-          "spaces": 1598,
-          "moto_spaces": 264
-        },
-        "3000": {
-          "facility_count": 22,
-          "spaces": 3221,
-          "moto_spaces": 666
-        }
-      },
-      "cumulative": {
-        "1000": {
-          "facility_count": 2,
-          "spaces": 80,
-          "moto_spaces": 34
+          "facility_count": 0,
+          "spaces": 0,
+          "moto_spaces": 0
         },
         "2000": {
           "facility_count": 15,
@@ -83,17 +66,34 @@
           "moto_spaces": 298
         },
         "3000": {
-          "facility_count": 37,
-          "spaces": 4899,
-          "moto_spaces": 964
+          "facility_count": 17,
+          "spaces": 2437,
+          "moto_spaces": 627
+        }
+      },
+      "cumulative": {
+        "1000": {
+          "facility_count": 0,
+          "spaces": 0,
+          "moto_spaces": 0
+        },
+        "2000": {
+          "facility_count": 15,
+          "spaces": 1678,
+          "moto_spaces": 298
+        },
+        "3000": {
+          "facility_count": 32,
+          "spaces": 4115,
+          "moto_spaces": 925
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 0.44,
+        "1000": 0.0,
         "2000": 1.42,
-        "3000": 1.78
+        "3000": 1.54
       }
     }
   },
@@ -105,7 +105,7 @@
     "available": true,
     "data_date": "2026-12-08",
     "year": "2025",
-    "station_count": 3,
+    "station_count": 4,
     "items": [
       {
         "name": "凱旋站",
@@ -116,6 +116,11 @@
         "name": "前鎮高中站",
         "ring": 2000,
         "exits": 1538878
+      },
+      {
+        "name": "獅甲站",
+        "ring": 3000,
+        "exits": 1356236
       },
       {
         "name": "草衙站",

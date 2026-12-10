@@ -14,14 +14,13 @@ available,true
 schools.available,true
 schools.ring_m,3000
 schools.ring_label,3 公里
-schools.data_year,
-schools.school_count,0
-schools.students_total,0
-schools.bachelor,0
-schools.master,0
-schools.doctor,0
-schools.faculty,0
-schools.items,
+schools.data_year,114
+schools.school_count,1
+schools.students_total,10450
+schools.bachelor,7024
+schools.master,2995
+schools.doctor,431
+schools.faculty,410
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
@@ -42,11 +41,15 @@ method_notes.hospital_staff_note,醫院員工數：無公開資料。
 method_notes.data_version,2026-12-08
 honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 
+# table: schools.items
+code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+0023,國立雲林科技大學,公立,2000,10450,7024,2995,431,410
+
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
 0439010527,國立成功大學醫學院附設醫院斗六分院,3,1000,269,40
-1539010048,洪揚醫院,3,1000,61,0
 1539010057,安生醫院,3,1000,40,0
+1539010048,洪揚醫院,3,2000,61,0
 1139010013,佛教慈濟醫療財團法人斗六慈濟醫院,3,2000,30,0
 0439010518,國立臺灣大學醫學院附設醫院雲林分院,2,3000,713,110
 

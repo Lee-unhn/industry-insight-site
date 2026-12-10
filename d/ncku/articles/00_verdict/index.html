@@ -97,7 +97,7 @@
 
   /* ---------------- verdict table ---------------- */
   .table-scroll { overflow-x: auto; }
-  .verdict-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 640px; }
+  .verdict-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 760px; }
   .verdict-table th, .verdict-table td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--gridline); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .verdict-table th:first-child, .verdict-table td:first-child { text-align: left; font-variant-numeric: normal; white-space: normal; }
   .verdict-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
@@ -486,16 +486,18 @@
   verdictTableEl.innerHTML = `
     <thead><tr>
       <th>業種小類</th>
-      <th title="P25／中位／P75">同業月營收</th>
+      <th title="全市同小類每店月營收的平均（營業稅銷售額 ÷ 店數 ÷ 12），不是中位數">本小類每店月平均</th>
+      <th title="同大類（餐飲或零售）各小類每店月均的第 25 與第 75 百分位，不是本小類自己的範圍">大類範圍</th>
       <th title="同業月均 × 店家密度比">依位置參考營收</th>
       <th>成本率</th>
-      <th>月淨利（中位）</th>
+      <th title="本小類每店月平均 ×（1－成本率）">月淨利（平均）</th>
     </tr></thead>
     <tbody>
       ${cats.map((c, i) => `
         <tr class="${c.scale === "large" ? "cat-large" : ""}" style="--i:${i}">
           <td>${c.code} ${c.name}<span class="group-pill ${c.group}">${c.group}</span>${scalePill(c)}</td>
-          <td>${fmt0(c.revenue.low)}／<b>${fmt0(c.revenue.mid)}</b>／${fmt0(c.revenue.high)} 元</td>
+          <td><b>${fmt0(c.revenue.mid)}</b> 元</td>
+          <td>${esc(c.group)}大類 ${fmt0(c.revenue.low)}～${fmt0(c.revenue.high)} 元</td>
           <td>${locCell(c)}</td>
           <td>${fmt1(c.cost_rate.cost_rate_pct)}%<div class="src-cell">經濟部調查 ${esc(c.cost_rate.survey_code)} ${esc(c.cost_rate.survey_name)}</div></td>
           <td>${fmt0(c.net_profit.mid)} 元</td>

@@ -23,7 +23,7 @@ tra.station_name,嘉義
 tra.station_lat,23.47915
 tra.station_lon,120.44114
 tra.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4080／站名 嘉義／gps=23.47915 120.44114）
-tra.network_distance_m,1374.6
+tra.network_distance_m,1234.1
 tra.straight_distance_m,971.1
 tra.data_coverage.min_date,2023-01-01
 tra.data_coverage.max_date,2026-12-01
@@ -201,21 +201,21 @@ tra.ytd.year,2026
 tra.ytd.avg_in,10397.5
 tra.ytd.avg_out,10371.1
 tra.ytd.days,335
-tra.distance_to_centers_m.center,1374.6
+tra.distance_to_centers_m.center,1234.1
 parking.available,true
 parking.data_date,2026-12-08
 parking.note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。清冊有 1 筆沒有編號，未計入。
-parking.by_ring.single.1000.facility_count,10
-parking.by_ring.single.1000.spaces,2131
+parking.by_ring.single.1000.facility_count,9
+parking.by_ring.single.1000.spaces,1870
 parking.by_ring.single.1000.moto_spaces,697
-parking.by_ring.single.2000.facility_count,13
-parking.by_ring.single.2000.spaces,1932
+parking.by_ring.single.2000.facility_count,14
+parking.by_ring.single.2000.spaces,2193
 parking.by_ring.single.2000.moto_spaces,164
 parking.by_ring.single.3000.facility_count,11
 parking.by_ring.single.3000.spaces,1583
 parking.by_ring.single.3000.moto_spaces,726
-parking.by_ring.cumulative.1000.facility_count,10
-parking.by_ring.cumulative.1000.spaces,2131
+parking.by_ring.cumulative.1000.facility_count,9
+parking.by_ring.cumulative.1000.spaces,1870
 parking.by_ring.cumulative.1000.moto_spaces,697
 parking.by_ring.cumulative.2000.facility_count,23
 parking.by_ring.cumulative.2000.spaces,4063
@@ -223,7 +223,7 @@ parking.by_ring.cumulative.2000.moto_spaces,861
 parking.by_ring.cumulative.3000.facility_count,34
 parking.by_ring.cumulative.3000.spaces,5646
 parking.by_ring.cumulative.3000.moto_spaces,1587
-parking.density_per_1000_stores.facility.1000,2.24
+parking.density_per_1000_stores.facility.1000,2.02
 parking.density_per_1000_stores.facility.2000,2.51
 parking.density_per_1000_stores.facility.3000,2.12
 bike.available,false

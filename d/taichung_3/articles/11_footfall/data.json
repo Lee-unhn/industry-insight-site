@@ -50,7 +50,7 @@
         "key": "tourism",
         "label": "周邊景點旅客（僅計入 3 公里圈內已定位景點）",
         "kind": "flow",
-        "value": 25123.8,
+        "value": 32138.1,
         "unit": "人次/天（日均）"
       }
     ],
@@ -65,8 +65,8 @@
         "avg_out": 2335.0
       },
       "tourism": {
-        "in_ring_total_annual_visits": 9170196,
-        "in_ring_daily_avg": 25123.8
+        "in_ring_total_annual_visits": 11730420,
+        "in_ring_daily_avg": 32138.1
       }
     }
   },
@@ -302,7 +302,6 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [
@@ -311,19 +310,41 @@
         "ring": 3000
       },
       {
-        "name": "一中商圈",
+        "name": "國立自然科學博物館",
         "ring": 3000
       }
     ],
     "site_count": 2,
     "visits": {
       "available": true,
-      "data_date": "2026-12-08",
       "year": "2024",
-      "matched_site_count": 1,
-      "annual_total": 9170196,
-      "daily_avg": 25123.8
-    }
+      "matched_site_count": 2,
+      "matched_names": [
+        "一中商圈",
+        "國立自然科學博物館"
+      ],
+      "annual_total": 11730420,
+      "daily_avg": 32138.1,
+      "no_visit_row_names": [],
+      "locate": {
+        "located": 19,
+        "total": 28,
+        "unlocated_names": [
+          "大坑登山步道",
+          "帝國糖廠及LaLaport觀光廊帶",
+          "東勢林場遊樂區",
+          "東豐自行車綠廊及后豐鐵馬道(含后里馬場)",
+          "綠川水岸廊道(含宮原眼科)",
+          "臺中驛鐵道文化園區及綠空廊道",
+          "谷關遊憩區",
+          "鐵砧山",
+          "霧峰林家園區"
+        ],
+        "note": "2024 年本縣市有人次的景點中，已查到座標的 19／28 處；未定位者不計入任何圈"
+      },
+      "data_date": "2026-12-08"
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 7300,
@@ -378,6 +399,11 @@
       "unit": "人次/天",
       "label": "臺鐵太原站日均進站"
     },
+    "tourism_daily": {
+      "value": 32138.1,
+      "unit": "人次/天",
+      "label": "周邊景點日均旅客（僅計入圈內已定位景點）"
+    },
     "major_road_location_factor": {
       "value": 1.83,
       "unit": "倍（相對全圈平均密度）",
@@ -391,6 +417,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": "景點人次只算查得到座標的：2024 年本縣市 28 處有人次的景點，已定位 19 處。",
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

@@ -25,9 +25,9 @@ schools.items,
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
-hospitals.hospital_count,8
-hospitals.acute_beds,2022
-hospitals.chronic_beds,277
+hospitals.hospital_count,7
+hospitals.acute_beds,1250
+hospitals.chronic_beds,177
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
 residential_comparison.ring_m,1000
@@ -45,12 +45,11 @@ honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
 1522011115,陽明醫院,3,1000,283,0
-0922020022,慶昇醫療社團法人慶昇醫院,3,1000,100,0
 1522021237,世華醫院,3,1000,21,43
-0922020031,祥太醫療社團法人祥太醫院,3,1000,0,84
-1122010021,天主教中華聖母修女會醫療財團法人天主教聖馬爾定醫院,2,2000,442,0
+0922020022,慶昇醫療社團法人慶昇醫院,3,2000,100,0
 0922020013,仁德醫療社團法人陳仁德醫院,3,2000,40,0
-1122010012,戴德森醫療財團法人嘉義基督教醫院,2,3000,772,100
+0922020031,祥太醫療社團法人祥太醫院,3,2000,0,84
+1122010021,天主教中華聖母修女會醫療財團法人天主教聖馬爾定醫院,2,3000,442,0
 0122020517,衛生福利部嘉義醫院,3,3000,364,50
 
 # table: provenance

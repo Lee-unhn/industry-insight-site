@@ -45,7 +45,7 @@
       "station_code": "3280",
       "station_name": "太原",
       "straight_distance_m": 5974.3,
-      "network_distance_m": 6459.4,
+      "network_distance_m": 6459.3,
       "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3280／站名 太原／gps=24.16449 120.69988）"
     }
   },
@@ -56,44 +56,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 30,
-          "spaces": 439,
+          "facility_count": 27,
+          "spaces": 363,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 82,
-          "spaces": 4163,
+          "facility_count": 83,
+          "spaces": 4211,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 93,
-          "spaces": 3243,
+          "facility_count": 91,
+          "spaces": 3032,
           "moto_spaces": 0
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 30,
-          "spaces": 439,
+          "facility_count": 27,
+          "spaces": 363,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 112,
-          "spaces": 4602,
+          "facility_count": 110,
+          "spaces": 4574,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 205,
-          "spaces": 7845,
+          "facility_count": 201,
+          "spaces": 7606,
           "moto_spaces": 0
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 7.18,
-        "2000": 9.28,
-        "3000": 9.22
+        "1000": 6.46,
+        "2000": 9.12,
+        "3000": 9.04
       }
     }
   },

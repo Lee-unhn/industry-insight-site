@@ -45,7 +45,7 @@
     "station_lat": 22.63145,
     "station_lon": 120.35745,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4440／站名 鳳山／gps=22.63145 120.35745）",
-    "network_distance_m": 581.3,
+    "network_distance_m": 581.0,
     "straight_distance_m": 511.0,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 581.3
+      "center": 581.0
     }
   },
   "parking": {
@@ -358,25 +358,25 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 4,
-          "spaces": 1396,
+          "facility_count": 3,
+          "spaces": 882,
           "moto_spaces": 268
         },
         "2000": {
-          "facility_count": 15,
-          "spaces": 2196,
+          "facility_count": 16,
+          "spaces": 2710,
           "moto_spaces": 912
         },
         "3000": {
-          "facility_count": 8,
-          "spaces": 997,
+          "facility_count": 7,
+          "spaces": 949,
           "moto_spaces": 310
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 4,
-          "spaces": 1396,
+          "facility_count": 3,
+          "spaces": 882,
           "moto_spaces": 268
         },
         "2000": {
@@ -385,17 +385,17 @@
           "moto_spaces": 1180
         },
         "3000": {
-          "facility_count": 27,
-          "spaces": 4589,
+          "facility_count": 26,
+          "spaces": 4541,
           "moto_spaces": 1490
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 1.15,
+        "1000": 0.86,
         "2000": 2.02,
-        "3000": 1.43
+        "3000": 1.38
       }
     }
   },

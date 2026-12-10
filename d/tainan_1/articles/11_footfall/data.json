@@ -50,7 +50,7 @@
         "key": "tourism",
         "label": "周邊景點旅客（僅計入 3 公里圈內已定位景點）",
         "kind": "flow",
-        "value": 745.0,
+        "value": 3409.0,
         "unit": "人次/天（日均）"
       }
     ],
@@ -65,8 +65,8 @@
         "avg_out": 26023.6
       },
       "tourism": {
-        "in_ring_total_annual_visits": 271921,
-        "in_ring_daily_avg": 745.0
+        "in_ring_total_annual_visits": 1244288,
+        "in_ring_daily_avg": 3409.0
       }
     }
   },
@@ -302,7 +302,6 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [
@@ -311,18 +310,6 @@
         "ring": 1000
       },
       {
-        "name": "延平郡王祠",
-        "ring": 1000
-      },
-      {
-        "name": "祀典武廟",
-        "ring": 1000
-      },
-      {
-        "name": "祀典武廟",
-        "ring": 1000
-      },
-      {
         "name": "祀典武廟",
         "ring": 1000
       },
@@ -331,27 +318,56 @@
         "ring": 1000
       },
       {
-        "name": "臺南孔子廟",
+        "name": "臺南市美術館",
         "ring": 1000
       },
       {
-        "name": "五妃廟",
-        "ring": 2000
+        "name": "赤嵌園區",
+        "ring": 1000
+      },
+      {
+        "name": "赤嵌樓",
+        "ring": 1000
       },
       {
         "name": "五妃廟",
         "ring": 2000
       }
     ],
-    "site_count": 9,
+    "site_count": 7,
     "visits": {
       "available": true,
-      "data_date": "2026-12-08",
       "year": "2024",
-      "matched_site_count": 1,
-      "annual_total": 271921,
-      "daily_avg": 745.0
-    }
+      "matched_site_count": 3,
+      "matched_names": [
+        "祀典武廟",
+        "臺南市美術館",
+        "赤嵌園區"
+      ],
+      "annual_total": 1244288,
+      "daily_avg": 3409.0,
+      "no_visit_row_names": [
+        "延平郡王祠",
+        "臺南孔子廟",
+        "赤嵌樓",
+        "五妃廟"
+      ],
+      "locate": {
+        "located": 21,
+        "total": 27,
+        "unlocated_names": [
+          "七股鹽業遊憩區",
+          "北門鹽業遊憩區",
+          "大天后宮",
+          "孔廟園區",
+          "藍晒圖文創圈區",
+          "鹽水老街"
+        ],
+        "note": "2024 年本縣市有人次的景點中，已查到座標的 21／27 處；未定位者不計入任何圈"
+      },
+      "data_date": "2026-12-08"
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 7321,
@@ -406,6 +422,11 @@
       "unit": "人次/天",
       "label": "臺鐵臺南站日均進站"
     },
+    "tourism_daily": {
+      "value": 3409.0,
+      "unit": "人次/天",
+      "label": "周邊景點日均旅客（僅計入圈內已定位景點）"
+    },
     "major_road_location_factor": {
       "value": 1.19,
       "unit": "倍（相對全圈平均密度）",
@@ -419,6 +440,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": "景點人次只算查得到座標的：2024 年本縣市 27 處有人次的景點，已定位 21 處。",
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

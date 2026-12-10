@@ -22,7 +22,7 @@ tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
 tra.nearest_station.station_code,1250
 tra.nearest_station.station_name,竹南
 tra.nearest_station.straight_distance_m,2625.8
-tra.nearest_station.network_distance_m,4005.1
+tra.nearest_station.network_distance_m,3998.9
 tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 1250／站名 竹南／gps=24.68654 120.88041）
 parking.available,false
 parking.note,無公開資料

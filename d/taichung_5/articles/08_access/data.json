@@ -40,13 +40,13 @@
   },
   "tra": {
     "available": true,
-    "station_code": "3240",
-    "station_name": "栗林",
-    "station_lat": 24.23461,
-    "station_lon": 120.7106,
-    "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3240／站名 栗林／gps=24.23461 120.7106）",
-    "network_distance_m": 2294.1,
-    "straight_distance_m": 1918.7,
+    "station_code": "3230",
+    "station_name": "豐原",
+    "station_lat": 24.25438,
+    "station_lon": 120.72374,
+    "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3230／站名 豐原／gps=24.25438 120.72374）",
+    "network_distance_m": 862.7,
+    "straight_distance_m": 651.9,
     "data_coverage": {
       "min_date": "2023-01-01",
       "max_date": "2026-12-01",
@@ -57,29 +57,29 @@
     "yearly": {
       "2023": {
         "year": 2023,
-        "avg_in": 905.5,
-        "avg_out": 857.5,
+        "avg_in": 7420.9,
+        "avg_out": 7706.4,
         "days": 365,
         "complete_year": true
       },
       "2024": {
         "year": 2024,
-        "avg_in": 1014.6,
-        "avg_out": 956.1,
+        "avg_in": 8047.9,
+        "avg_out": 8303.7,
         "days": 366,
         "complete_year": true
       },
       "2025": {
         "year": 2025,
-        "avg_in": 1074.0,
-        "avg_out": 1032.2,
+        "avg_in": 8251.4,
+        "avg_out": 8522.1,
         "days": 365,
         "complete_year": true
       },
       "2026": {
         "year": 2026,
-        "avg_in": 1076.3,
-        "avg_out": 1029.7,
+        "avg_in": 8143.5,
+        "avg_out": 8421.4,
         "days": 335,
         "complete_year": false
       }
@@ -87,232 +87,232 @@
     "weekday_weekend_by_year": {
       "2023": {
         "weekday": {
-          "avg_in": 884.8,
-          "avg_out": 839.0,
+          "avg_in": 6600.8,
+          "avg_out": 7053.8,
           "days": 260
         },
         "weekend": {
-          "avg_in": 956.9,
-          "avg_out": 903.2,
+          "avg_in": 9451.6,
+          "avg_out": 9322.4,
           "days": 105
         }
       },
       "2024": {
         "weekday": {
-          "avg_in": 1001.8,
-          "avg_out": 943.4,
+          "avg_in": 7145.1,
+          "avg_out": 7625.6,
           "days": 262
         },
         "weekend": {
-          "avg_in": 1046.8,
-          "avg_out": 988.0,
+          "avg_in": 10322.5,
+          "avg_out": 10012.0,
           "days": 104
         }
       },
       "2025": {
         "weekday": {
-          "avg_in": 1073.5,
-          "avg_out": 1031.7,
+          "avg_in": 7349.5,
+          "avg_out": 7853.3,
           "days": 261
         },
         "weekend": {
-          "avg_in": 1075.4,
-          "avg_out": 1033.3,
+          "avg_in": 10514.7,
+          "avg_out": 10200.5,
           "days": 104
         }
       },
       "2026": {
         "weekday": {
-          "avg_in": 1097.9,
-          "avg_out": 1049.8,
+          "avg_in": 7320.5,
+          "avg_out": 7861.6,
           "days": 239
         },
         "weekend": {
-          "avg_in": 1022.4,
-          "avg_out": 979.7,
+          "avg_in": 10192.4,
+          "avg_out": 9815.3,
           "days": 96
         }
       }
     },
     "monthly_36": {
       "202312": {
-        "avg_in": 1084.1,
-        "avg_out": 1017.9,
+        "avg_in": 8262.3,
+        "avg_out": 8699.8,
         "days": 31
       },
       "202401": {
-        "avg_in": 970.4,
-        "avg_out": 910.4,
+        "avg_in": 7617.0,
+        "avg_out": 7815.0,
         "days": 31
       },
       "202402": {
-        "avg_in": 997.7,
-        "avg_out": 937.2,
+        "avg_in": 8540.1,
+        "avg_out": 8725.1,
         "days": 29
       },
       "202403": {
-        "avg_in": 1061.8,
-        "avg_out": 986.1,
+        "avg_in": 7930.1,
+        "avg_out": 8275.9,
         "days": 31
       },
       "202404": {
-        "avg_in": 1043.9,
-        "avg_out": 970.9,
+        "avg_in": 7968.4,
+        "avg_out": 8231.9,
         "days": 30
       },
       "202405": {
-        "avg_in": 1018.3,
-        "avg_out": 963.9,
+        "avg_in": 7628.5,
+        "avg_out": 8007.1,
         "days": 31
       },
       "202406": {
-        "avg_in": 969.1,
-        "avg_out": 923.5,
+        "avg_in": 7912.2,
+        "avg_out": 8141.7,
         "days": 30
       },
       "202407": {
-        "avg_in": 815.3,
-        "avg_out": 776.2,
+        "avg_in": 7275.0,
+        "avg_out": 7426.3,
         "days": 31
       },
       "202408": {
-        "avg_in": 979.7,
-        "avg_out": 912.1,
+        "avg_in": 8252.1,
+        "avg_out": 8503.6,
         "days": 31
       },
       "202409": {
-        "avg_in": 1054.0,
-        "avg_out": 1002.1,
+        "avg_in": 8182.2,
+        "avg_out": 8390.6,
         "days": 30
       },
       "202410": {
-        "avg_in": 1019.4,
-        "avg_out": 962.4,
+        "avg_in": 7614.8,
+        "avg_out": 7905.8,
         "days": 31
       },
       "202411": {
-        "avg_in": 1095.8,
-        "avg_out": 1052.3,
+        "avg_in": 9123.0,
+        "avg_out": 9504.5,
         "days": 30
       },
       "202412": {
-        "avg_in": 1151.7,
-        "avg_out": 1078.8,
+        "avg_in": 8595.9,
+        "avg_out": 8777.9,
         "days": 31
       },
       "202501": {
-        "avg_in": 1022.8,
-        "avg_out": 971.5,
+        "avg_in": 8170.6,
+        "avg_out": 8587.7,
         "days": 31
       },
       "202502": {
-        "avg_in": 1089.6,
-        "avg_out": 1032.8,
+        "avg_in": 8504.1,
+        "avg_out": 8614.2,
         "days": 28
       },
       "202503": {
-        "avg_in": 1123.1,
-        "avg_out": 1066.7,
+        "avg_in": 8361.5,
+        "avg_out": 8565.3,
         "days": 31
       },
       "202504": {
-        "avg_in": 1148.2,
-        "avg_out": 1094.8,
+        "avg_in": 8580.2,
+        "avg_out": 8843.7,
         "days": 30
       },
       "202505": {
-        "avg_in": 1073.8,
-        "avg_out": 1038.2,
+        "avg_in": 8246.4,
+        "avg_out": 8679.6,
         "days": 31
       },
       "202506": {
-        "avg_in": 1044.7,
-        "avg_out": 1005.4,
+        "avg_in": 8091.4,
+        "avg_out": 8249.0,
         "days": 30
       },
       "202507": {
-        "avg_in": 897.7,
-        "avg_out": 868.1,
+        "avg_in": 7402.7,
+        "avg_out": 7565.1,
         "days": 31
       },
       "202508": {
-        "avg_in": 1010.2,
-        "avg_out": 965.2,
+        "avg_in": 8451.6,
+        "avg_out": 8641.7,
         "days": 31
       },
       "202509": {
-        "avg_in": 1058.9,
-        "avg_out": 1028.6,
+        "avg_in": 7751.6,
+        "avg_out": 8015.1,
         "days": 30
       },
       "202510": {
-        "avg_in": 1126.5,
-        "avg_out": 1087.2,
+        "avg_in": 8342.3,
+        "avg_out": 8735.0,
         "days": 31
       },
       "202511": {
-        "avg_in": 1117.5,
-        "avg_out": 1095.9,
+        "avg_in": 8760.8,
+        "avg_out": 9038.3,
         "days": 30
       },
       "202512": {
-        "avg_in": 1179.1,
-        "avg_out": 1135.0,
+        "avg_in": 8383.5,
+        "avg_out": 8740.9,
         "days": 31
       },
       "202601": {
-        "avg_in": 1082.5,
-        "avg_out": 1036.4,
+        "avg_in": 7841.5,
+        "avg_out": 8110.3,
         "days": 31
       },
       "202602": {
-        "avg_in": 1010.2,
-        "avg_out": 973.5,
+        "avg_in": 8655.8,
+        "avg_out": 8903.5,
         "days": 28
       },
       "202603": {
-        "avg_in": 1167.3,
-        "avg_out": 1112.5,
+        "avg_in": 8184.0,
+        "avg_out": 8483.8,
         "days": 31
       },
       "202604": {
-        "avg_in": 1143.2,
-        "avg_out": 1087.0,
+        "avg_in": 8108.6,
+        "avg_out": 8482.6,
         "days": 30
       },
       "202605": {
-        "avg_in": 1114.3,
-        "avg_out": 1071.5,
+        "avg_in": 8297.4,
+        "avg_out": 8553.7,
         "days": 31
       },
       "202606": {
-        "avg_in": 1021.0,
-        "avg_out": 973.6,
+        "avg_in": 7585.5,
+        "avg_out": 7853.8,
         "days": 30
       },
       "202607": {
-        "avg_in": 930.6,
-        "avg_out": 898.1,
+        "avg_in": 7618.1,
+        "avg_out": 7836.4,
         "days": 31
       },
       "202608": {
-        "avg_in": 995.2,
-        "avg_out": 947.7,
+        "avg_in": 7973.5,
+        "avg_out": 8146.0,
         "days": 31
       },
       "202609": {
-        "avg_in": 1135.1,
-        "avg_out": 1080.9,
+        "avg_in": 8281.3,
+        "avg_out": 8565.9,
         "days": 30
       },
       "202610": {
-        "avg_in": 1094.3,
-        "avg_out": 1046.5,
+        "avg_in": 8086.8,
+        "avg_out": 8486.9,
         "days": 31
       },
       "202611": {
-        "avg_in": 1141.1,
-        "avg_out": 1095.6,
+        "avg_in": 9068.3,
+        "avg_out": 9333.1,
         "days": 30
       }
     },
@@ -325,30 +325,30 @@
       "recent": {
         "start": "202512",
         "end": "202611",
-        "avg_in": 1084.8,
-        "avg_out": 1038.5,
+        "avg_in": 8168.8,
+        "avg_out": 8453.3,
         "days": 365
       },
       "prior": {
         "start": "202412",
         "end": "202511",
-        "avg_in": 1071.7,
-        "avg_out": 1027.4,
+        "avg_in": 8269.4,
+        "avg_out": 8525.2,
         "days": 365
       },
       "ratio_pct": {
-        "avg_in": 101.2,
-        "avg_out": 101.1
+        "avg_in": 98.8,
+        "avg_out": 99.2
       }
     },
     "ytd": {
       "year": 2026,
-      "avg_in": 1076.3,
-      "avg_out": 1029.7,
+      "avg_in": 8143.5,
+      "avg_out": 8421.4,
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 2294.1
+      "center": 862.7
     }
   },
   "parking": {
@@ -358,44 +358,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 47,
-          "spaces": 1999,
+          "facility_count": 44,
+          "spaces": 1498,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 23,
-          "spaces": 1270,
+          "facility_count": 24,
+          "spaces": 1831,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 12,
-          "spaces": 114,
+          "facility_count": 13,
+          "spaces": 71,
           "moto_spaces": 0
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 47,
-          "spaces": 1999,
+          "facility_count": 44,
+          "spaces": 1498,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 70,
-          "spaces": 3269,
+          "facility_count": 68,
+          "spaces": 3329,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 82,
-          "spaces": 3383,
+          "facility_count": 81,
+          "spaces": 3400,
           "moto_spaces": 0
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 12.06,
-        "2000": 7.73,
-        "3000": 6.45
+        "1000": 11.29,
+        "2000": 7.51,
+        "3000": 6.37
       }
     }
   },

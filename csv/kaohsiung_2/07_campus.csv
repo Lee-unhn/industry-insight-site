@@ -24,8 +24,8 @@ schools.faculty,1441
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
-hospitals.hospital_count,10
-hospitals.acute_beds,3093
+hospitals.hospital_count,9
+hospitals.acute_beds,3053
 hospitals.chronic_beds,167
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
@@ -53,12 +53,11 @@ code,name,category,ring,acute_beds,chronic_beds
 1302050014,財團法人私立高雄醫學大學附設中和紀念醫院,1,2000,1482,0
 1107320017,義大醫療財團法人義大大昌醫院,3,2000,259,0
 1107350015,天主教聖功醫療財團法人聖功醫院,3,2000,196,0
-1502050045,德謙醫院,3,2000,20,0
 0102080026,高雄市立凱旋醫院,2,3000,550,167
 0102080017,高雄市立民生醫院,3,3000,337,0
 1502051426,四季台安醫院,3,3000,49,0
 1507300077,博田國際醫院,3,3000,49,0
-1502050296,文雄醫院,3,3000,40,0
+1502050045,德謙醫院,3,3000,20,0
 
 # table: provenance
 id,agency,dataset,year,url,licence

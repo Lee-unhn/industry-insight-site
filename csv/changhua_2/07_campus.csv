@@ -14,14 +14,13 @@ available,true
 schools.available,true
 schools.ring_m,3000
 schools.ring_label,3 公里
-schools.data_year,
-schools.school_count,0
-schools.students_total,0
-schools.bachelor,0
-schools.master,0
-schools.doctor,0
-schools.faculty,0
-schools.items,
+schools.data_year,114
+schools.school_count,2
+schools.students_total,12188
+schools.bachelor,8702
+schools.master,3170
+schools.doctor,452
+schools.faculty,490
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
@@ -42,14 +41,19 @@ method_notes.hospital_staff_note,醫院員工數：無公開資料。
 method_notes.data_version,2026-12-08
 honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 
+# table: schools.items
+code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+0015,國立彰化師範大學,公立,3000,8735,5194,3089,452,356
+1040,建國科技大學,私立,3000,3453,3508,81,0,134
+
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
 1537010219,成美醫院,3,1000,32,0
-1537010040,信生醫院,3,1000,20,0
 1537010175,冠華醫院,3,1000,20,0
 1537010237,順安醫院,3,1000,20,0
 1137010024,彰化基督教醫療財團法人彰化基督教醫院,1,2000,1066,154
 1137010042,彰化基督教醫療財團法人彰化基督教兒童醫院,1,2000,200,0
+1537010040,信生醫院,3,2000,20,0
 1137010051,彰化基督教醫療財團法人漢銘基督教醫院,3,3000,159,0
 
 # table: provenance

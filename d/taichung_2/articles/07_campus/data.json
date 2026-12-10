@@ -19,13 +19,24 @@
     "ring_m": 3000,
     "ring_label": "3 公里",
     "data_year": "114",
-    "school_count": 1,
-    "students_total": 3048,
-    "bachelor": 2619,
-    "master": 408,
-    "doctor": 21,
-    "faculty": 123,
+    "school_count": 3,
+    "students_total": 23883,
+    "bachelor": 22154,
+    "master": 2928,
+    "doctor": 142,
+    "faculty": 768,
     "items": [
+      {
+        "code": "0050",
+        "name": "國立臺中科技大學",
+        "ownership": "公立",
+        "ring": 1000,
+        "students_total": 15657,
+        "bachelor": 16241,
+        "master": 744,
+        "doctor": 13,
+        "faculty": 440
+      },
       {
         "code": "0049",
         "name": "國立臺灣體育運動大學",
@@ -36,6 +47,17 @@
         "master": 408,
         "doctor": 21,
         "faculty": 123
+      },
+      {
+        "code": "0039",
+        "name": "國立臺中教育大學",
+        "ownership": "公立",
+        "ring": 2000,
+        "students_total": 5178,
+        "bachelor": 3294,
+        "master": 1776,
+        "doctor": 108,
+        "faculty": 205
       }
     ]
   },
@@ -43,9 +65,9 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 12,
-    "acute_beds": 1008,
-    "chronic_beds": 460,
+    "hospital_count": 14,
+    "acute_beds": 1627,
+    "chronic_beds": 560,
     "items": [
       {
         "code": "1517011112",
@@ -78,6 +100,14 @@
         "ring": 1000,
         "acute_beds": 60,
         "chronic_beds": 0
+      },
+      {
+        "code": "0117030010",
+        "name": "衛生福利部臺中醫院",
+        "category": "2",
+        "ring": 2000,
+        "acute_beds": 543,
+        "chronic_beds": 50
       },
       {
         "code": "1303260014",
@@ -120,12 +150,12 @@
         "chronic_beds": 0
       },
       {
-        "code": "1517050084",
-        "name": "新亞東婦產科醫院",
+        "code": "0517050010",
+        "name": "國軍臺中總醫院中清分院附設民眾診療服務處",
         "category": "3",
-        "ring": 2000,
-        "acute_beds": 24,
-        "chronic_beds": 0
+        "ring": 3000,
+        "acute_beds": 76,
+        "chronic_beds": 50
       },
       {
         "code": "1417030017",
@@ -141,6 +171,14 @@
         "category": "3",
         "ring": 3000,
         "acute_beds": 42,
+        "chronic_beds": 0
+      },
+      {
+        "code": "1517050084",
+        "name": "新亞東婦產科醫院",
+        "category": "3",
+        "ring": 3000,
+        "acute_beds": 24,
         "chronic_beds": 0
       }
     ],

@@ -469,12 +469,16 @@
   // 方法說明
   // ---------------------------------------------------------------
   const mn = data.method_notes;
+  // 景點名稱是資料不是說明文：逐筆加「」，名稱本身可能含頓號（如「寶來、不老溫泉區」）
+  const namesOf = (xs) => (Array.isArray(xs) && xs.length ? xs.map((n) => `「${n}」`).join("") : "");
   const mrows = [
     ["商圈邊界", `${ringName(RING.store)}看店家密度比，${ringName(RING.pop)}看居民，${ringName(RING.access)}看景點。距離沿實際道路量。`],
     ["人流來源", data.composition.kind_note],
     ["月別指數", mn.monthly_index_formula],
     ["暑假對照", mn.summer_vs_rest_note],
     ["觀光景點座標", mn.tourism_coord_note],
+    ["未定位景點", namesOf(((tourism.visits || {}).locate || {}).unlocated_names)],
+    ["圈內但當年無人次", (tourism.visits || {}).available ? namesOf(tourism.visits.no_visit_row_names) : ""],
     ["街道等級三檔", mn.streets_method],
     ["重用既有算法", mn.reuse_note],
     ["地圖著作權", mn.osm_attribution],

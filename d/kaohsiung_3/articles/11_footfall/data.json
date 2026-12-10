@@ -69,7 +69,6 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [],
@@ -77,7 +76,8 @@
     "visits": {
       "available": false,
       "note": "景點人次：無公開資料"
-    }
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 4555,
@@ -140,6 +140,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": null,
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

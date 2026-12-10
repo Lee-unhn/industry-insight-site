@@ -44,14 +44,6 @@
         "chronic_beds": 0
       },
       {
-        "code": "0937050014",
-        "name": "員榮醫療社團法人員榮醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 303,
-        "chronic_beds": 0
-      },
-      {
         "code": "0937050024",
         "name": "惠來醫療社團法人宏仁醫院",
         "category": "3",
@@ -73,6 +65,14 @@
         "category": "3",
         "ring": 1000,
         "acute_beds": 20,
+        "chronic_beds": 0
+      },
+      {
+        "code": "0937050014",
+        "name": "員榮醫療社團法人員榮醫院",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 303,
         "chronic_beds": 0
       },
       {

@@ -50,7 +50,7 @@
         "key": "tourism",
         "label": "周邊景點旅客（僅計入 3 公里圈內已定位景點）",
         "kind": "flow",
-        "value": 25221.2,
+        "value": 50894.2,
         "unit": "人次/天（日均）"
       }
     ],
@@ -65,8 +65,8 @@
         "avg_out": 16089.1
       },
       "tourism": {
-        "in_ring_total_annual_visits": 9205728,
-        "in_ring_daily_avg": 25221.2
+        "in_ring_total_annual_visits": 18576382,
+        "in_ring_daily_avg": 50894.2
       }
     }
   },
@@ -302,20 +302,19 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [
       {
-        "name": "駁二藝術特區",
-        "ring": 3000
+        "name": "愛河(五福四路至博愛一路)",
+        "ring": 2000
+      },
+      {
+        "name": "高雄市文化中心",
+        "ring": 2000
       },
       {
         "name": "駁二藝術特區",
-        "ring": 3000
-      },
-      {
-        "name": "高雄市立歷史博物館",
         "ring": 3000
       },
       {
@@ -326,12 +325,37 @@
     "site_count": 4,
     "visits": {
       "available": true,
-      "data_date": "2026-12-08",
       "year": "2024",
-      "matched_site_count": 2,
-      "annual_total": 9205728,
-      "daily_avg": 25221.2
-    }
+      "matched_site_count": 4,
+      "matched_names": [
+        "愛河(五福四路至博愛一路)",
+        "駁二藝術特區",
+        "高雄市文化中心",
+        "高雄市立歷史博物館"
+      ],
+      "annual_total": 18576382,
+      "daily_avg": 50894.2,
+      "no_visit_row_names": [],
+      "locate": {
+        "located": 14,
+        "total": 24,
+        "unlocated_names": [
+          "半屏山園區",
+          "壽山園區",
+          "寶來、不老溫泉區",
+          "旗後山園區",
+          "旗津風景區",
+          "澄清湖",
+          "瑞豐商圈",
+          "茂林遊憩區",
+          "蚵仔寮漁港",
+          "龜山園區"
+        ],
+        "note": "2024 年本縣市有人次的景點中，已查到座標的 14／24 處；未定位者不計入任何圈"
+      },
+      "data_date": "2026-12-08"
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 8027,
@@ -386,6 +410,11 @@
       "unit": "人次/天",
       "label": "臺鐵高雄站日均進站"
     },
+    "tourism_daily": {
+      "value": 50894.2,
+      "unit": "人次/天",
+      "label": "周邊景點日均旅客（僅計入圈內已定位景點）"
+    },
     "major_road_location_factor": {
       "value": 1.41,
       "unit": "倍（相對全圈平均密度）",
@@ -399,6 +428,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": "景點人次只算查得到座標的：2024 年本縣市 24 處有人次的景點，已定位 14 處。",
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

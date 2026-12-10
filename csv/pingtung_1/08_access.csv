@@ -23,7 +23,7 @@ tra.station_name,屏東
 tra.station_lat,22.66905
 tra.station_lon,120.48617
 tra.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 5000／站名 屏東／gps=22.66905 120.48617）
-tra.network_distance_m,1634.3
+tra.network_distance_m,1608.7
 tra.straight_distance_m,1141.4
 tra.data_coverage.min_date,2023-01-01
 tra.data_coverage.max_date,2026-12-01
@@ -201,7 +201,7 @@ tra.ytd.year,2026
 tra.ytd.avg_in,11205.2
 tra.ytd.avg_out,11326.7
 tra.ytd.days,335
-tra.distance_to_centers_m.center,1634.3
+tra.distance_to_centers_m.center,1608.7
 parking.available,false
 parking.note,無公開資料
 bike.available,false

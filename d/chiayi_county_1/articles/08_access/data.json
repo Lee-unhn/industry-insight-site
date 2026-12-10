@@ -45,7 +45,7 @@
       "station_code": "4110",
       "station_name": "後壁",
       "straight_distance_m": 16025.0,
-      "network_distance_m": 16372.0,
+      "network_distance_m": 16347.3,
       "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4110／站名 後壁／gps=23.36626 120.36058）"
     }
   },

@@ -45,7 +45,7 @@
     "station_lat": 24.16449,
     "station_lon": 120.69988,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3280／站名 太原／gps=24.16449 120.69988）",
-    "network_distance_m": 2165.3,
+    "network_distance_m": 2165.2,
     "straight_distance_m": 1953.4,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 2165.3
+      "center": 2165.2
     }
   },
   "parking": {
@@ -358,44 +358,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 22,
+          "facility_count": 19,
           "spaces": 97,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 70,
+          "facility_count": 68,
           "spaces": 2146,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 147,
-          "spaces": 4448,
+          "facility_count": 146,
+          "spaces": 4287,
           "moto_spaces": 0
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 22,
+          "facility_count": 19,
           "spaces": 97,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 92,
+          "facility_count": 87,
           "spaces": 2243,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 239,
-          "spaces": 6691,
+          "facility_count": 233,
+          "spaces": 6530,
           "moto_spaces": 0
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 3.01,
-        "2000": 4.29,
-        "3000": 5.78
+        "1000": 2.6,
+        "2000": 4.05,
+        "3000": 5.63
       }
     }
   },

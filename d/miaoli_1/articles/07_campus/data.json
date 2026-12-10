@@ -31,8 +31,8 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 1,
-    "acute_beds": 502,
+    "hospital_count": 2,
+    "acute_beds": 541,
     "chronic_beds": 288,
     "items": [
       {
@@ -42,6 +42,14 @@
         "ring": 1000,
         "acute_beds": 502,
         "chronic_beds": 288
+      },
+      {
+        "code": "1535040086",
+        "name": "大眾醫院",
+        "category": "3",
+        "ring": 3000,
+        "acute_beds": 39,
+        "chronic_beds": 0
       }
     ],
     "staff": {

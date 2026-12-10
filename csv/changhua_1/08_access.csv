@@ -23,7 +23,7 @@ tra.station_name,員林
 tra.station_lat,23.95947
 tra.station_lon,120.56977
 tra.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3390／站名 員林／gps=23.95947 120.56977）
-tra.network_distance_m,633.1
+tra.network_distance_m,623.6
 tra.straight_distance_m,491.7
 tra.data_coverage.min_date,2023-01-01
 tra.data_coverage.max_date,2026-12-01
@@ -201,7 +201,7 @@ tra.ytd.year,2026
 tra.ytd.avg_in,7518.9
 tra.ytd.avg_out,7692.3
 tra.ytd.days,335
-tra.distance_to_centers_m.center,633.1
+tra.distance_to_centers_m.center,623.6
 parking.available,false
 parking.note,無公開資料
 bike.available,false

@@ -136,3 +136,4 @@ district,district_full,name,tax_units,total_income,mean,median,q1,q3
 id,agency,dataset,year,url,licence
 income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
 segis_pop_yunlin,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（雲林縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
+census_occ_cs,行政院主計總處,2020 人口及住宅普查行業結構（中南部 10 縣市商圈所在行政區）,擷取 2026-12-08,https://census.dgbas.gov.tw/,待查

@@ -22,38 +22,38 @@ tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
 tra.nearest_station.station_code,4430
 tra.nearest_station.station_name,正義
 tra.nearest_station.straight_distance_m,4017.8
-tra.nearest_station.network_distance_m,4832
+tra.nearest_station.network_distance_m,4821
 tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4430／站名 正義／gps=22.63425 120.34245）
 parking.available,true
 parking.data_date,2026-12-08
 parking.note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。
-parking.by_ring.single.1000.facility_count,2
-parking.by_ring.single.1000.spaces,80
-parking.by_ring.single.1000.moto_spaces,34
-parking.by_ring.single.2000.facility_count,13
-parking.by_ring.single.2000.spaces,1598
-parking.by_ring.single.2000.moto_spaces,264
-parking.by_ring.single.3000.facility_count,22
-parking.by_ring.single.3000.spaces,3221
-parking.by_ring.single.3000.moto_spaces,666
-parking.by_ring.cumulative.1000.facility_count,2
-parking.by_ring.cumulative.1000.spaces,80
-parking.by_ring.cumulative.1000.moto_spaces,34
+parking.by_ring.single.1000.facility_count,0
+parking.by_ring.single.1000.spaces,0
+parking.by_ring.single.1000.moto_spaces,0
+parking.by_ring.single.2000.facility_count,15
+parking.by_ring.single.2000.spaces,1678
+parking.by_ring.single.2000.moto_spaces,298
+parking.by_ring.single.3000.facility_count,17
+parking.by_ring.single.3000.spaces,2437
+parking.by_ring.single.3000.moto_spaces,627
+parking.by_ring.cumulative.1000.facility_count,0
+parking.by_ring.cumulative.1000.spaces,0
+parking.by_ring.cumulative.1000.moto_spaces,0
 parking.by_ring.cumulative.2000.facility_count,15
 parking.by_ring.cumulative.2000.spaces,1678
 parking.by_ring.cumulative.2000.moto_spaces,298
-parking.by_ring.cumulative.3000.facility_count,37
-parking.by_ring.cumulative.3000.spaces,4899
-parking.by_ring.cumulative.3000.moto_spaces,964
-parking.density_per_1000_stores.facility.1000,0.44
+parking.by_ring.cumulative.3000.facility_count,32
+parking.by_ring.cumulative.3000.spaces,4115
+parking.by_ring.cumulative.3000.moto_spaces,925
+parking.density_per_1000_stores.facility.1000,0
 parking.density_per_1000_stores.facility.2000,1.42
-parking.density_per_1000_stores.facility.3000,1.78
+parking.density_per_1000_stores.facility.3000,1.54
 bike.available,false
 bike.note,無公開資料
 metro.available,true
 metro.data_date,2026-12-08
 metro.year,2025
-metro.station_count,3
+metro.station_count,4
 metro.note,只有出站人次，沒有進站人次
 bus.available,false
 bus.note,公車站牌座標需申請交通部 TDX 金鑰，無公開資料
@@ -76,6 +76,7 @@ center,鳳山區瑞隆路商圈,22.5998888,120.3303431
 name,ring,exits
 凱旋站,2000,2106982
 前鎮高中站,2000,1538878
+獅甲站,3000,1356236
 草衙站,3000,1874086
 
 # table: provenance

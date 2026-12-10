@@ -45,7 +45,7 @@
       "station_code": "1250",
       "station_name": "竹南",
       "straight_distance_m": 2625.8,
-      "network_distance_m": 4005.1,
+      "network_distance_m": 3998.9,
       "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 1250／站名 竹南／gps=24.68654 120.88041）"
     }
   },

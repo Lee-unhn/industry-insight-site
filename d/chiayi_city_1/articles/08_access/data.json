@@ -45,7 +45,7 @@
     "station_lat": 23.47915,
     "station_lon": 120.44114,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4080／站名 嘉義／gps=23.47915 120.44114）",
-    "network_distance_m": 1374.6,
+    "network_distance_m": 1234.1,
     "straight_distance_m": 971.1,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 1374.6
+      "center": 1234.1
     }
   },
   "parking": {
@@ -358,13 +358,13 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 10,
-          "spaces": 2131,
+          "facility_count": 9,
+          "spaces": 1870,
           "moto_spaces": 697
         },
         "2000": {
-          "facility_count": 13,
-          "spaces": 1932,
+          "facility_count": 14,
+          "spaces": 2193,
           "moto_spaces": 164
         },
         "3000": {
@@ -375,8 +375,8 @@
       },
       "cumulative": {
         "1000": {
-          "facility_count": 10,
-          "spaces": 2131,
+          "facility_count": 9,
+          "spaces": 1870,
           "moto_spaces": 697
         },
         "2000": {
@@ -393,7 +393,7 @@
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 2.24,
+        "1000": 2.02,
         "2000": 2.51,
         "3000": 2.12
       }

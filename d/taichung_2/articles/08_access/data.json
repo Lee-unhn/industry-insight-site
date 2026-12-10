@@ -45,7 +45,7 @@
     "station_lat": 24.13728,
     "station_lon": 120.68691,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3300／站名 臺中／gps=24.13728 120.68691）",
-    "network_distance_m": 1653.2,
+    "network_distance_m": 1610.8,
     "straight_distance_m": 1262.2,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 1653.2
+      "center": 1610.8
     }
   },
   "parking": {
@@ -358,44 +358,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 54,
-          "spaces": 2313,
+          "facility_count": 45,
+          "spaces": 1760,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 119,
-          "spaces": 3201,
+          "facility_count": 125,
+          "spaces": 3597,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 133,
-          "spaces": 2835,
+          "facility_count": 122,
+          "spaces": 2788,
           "moto_spaces": 0
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 54,
-          "spaces": 2313,
+          "facility_count": 45,
+          "spaces": 1760,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 173,
-          "spaces": 5514,
+          "facility_count": 170,
+          "spaces": 5357,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 306,
-          "spaces": 8349,
+          "facility_count": 292,
+          "spaces": 8145,
           "moto_spaces": 0
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 9.45,
-        "2000": 8.89,
-        "3000": 7.05
+        "1000": 7.88,
+        "2000": 8.73,
+        "3000": 6.72
       }
     }
   },

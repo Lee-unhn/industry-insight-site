@@ -65,8 +65,8 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 10,
-    "acute_beds": 3093,
+    "hospital_count": 9,
+    "acute_beds": 3053,
     "chronic_beds": 167,
     "items": [
       {
@@ -102,14 +102,6 @@
         "chronic_beds": 0
       },
       {
-        "code": "1502050045",
-        "name": "德謙醫院",
-        "category": "3",
-        "ring": 2000,
-        "acute_beds": 20,
-        "chronic_beds": 0
-      },
-      {
         "code": "0102080026",
         "name": "高雄市立凱旋醫院",
         "category": "2",
@@ -142,11 +134,11 @@
         "chronic_beds": 0
       },
       {
-        "code": "1502050296",
-        "name": "文雄醫院",
+        "code": "1502050045",
+        "name": "德謙醫院",
         "category": "3",
         "ring": 3000,
-        "acute_beds": 40,
+        "acute_beds": 20,
         "chronic_beds": 0
       }
     ],

@@ -18,14 +18,37 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "data_year": null,
-    "school_count": 0,
-    "students_total": 0,
-    "bachelor": 0,
-    "master": 0,
-    "doctor": 0,
-    "faculty": 0,
-    "items": []
+    "data_year": "114",
+    "school_count": 2,
+    "students_total": 12188,
+    "bachelor": 8702,
+    "master": 3170,
+    "doctor": 452,
+    "faculty": 490,
+    "items": [
+      {
+        "code": "0015",
+        "name": "國立彰化師範大學",
+        "ownership": "公立",
+        "ring": 3000,
+        "students_total": 8735,
+        "bachelor": 5194,
+        "master": 3089,
+        "doctor": 452,
+        "faculty": 356
+      },
+      {
+        "code": "1040",
+        "name": "建國科技大學",
+        "ownership": "私立",
+        "ring": 3000,
+        "students_total": 3453,
+        "bachelor": 3508,
+        "master": 81,
+        "doctor": 0,
+        "faculty": 134
+      }
+    ]
   },
   "hospitals": {
     "available": true,
@@ -41,14 +64,6 @@
         "category": "3",
         "ring": 1000,
         "acute_beds": 32,
-        "chronic_beds": 0
-      },
-      {
-        "code": "1537010040",
-        "name": "信生醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 20,
         "chronic_beds": 0
       },
       {
@@ -81,6 +96,14 @@
         "category": "1",
         "ring": 2000,
         "acute_beds": 200,
+        "chronic_beds": 0
+      },
+      {
+        "code": "1537010040",
+        "name": "信生醫院",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 20,
         "chronic_beds": 0
       },
       {

@@ -45,7 +45,7 @@
     "station_lat": 22.99681,
     "station_lon": 120.21295,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4220／站名 臺南／gps=22.99681 120.21295）",
-    "network_distance_m": 2614.0,
+    "network_distance_m": 2616.5,
     "straight_distance_m": 2055.4,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 2614.0
+      "center": 2616.5
     }
   },
   "parking": {

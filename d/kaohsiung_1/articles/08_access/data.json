@@ -45,7 +45,7 @@
     "station_lat": 22.63946,
     "station_lon": 120.30292,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4400／站名 高雄／gps=22.63946 120.30292）",
-    "network_distance_m": 1786.4,
+    "network_distance_m": 1786.5,
     "straight_distance_m": 1728.0,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 1786.4
+      "center": 1786.5
     }
   },
   "parking": {
@@ -358,44 +358,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 4,
-          "spaces": 673,
-          "moto_spaces": 257
+          "facility_count": 2,
+          "spaces": 167,
+          "moto_spaces": 47
         },
         "2000": {
-          "facility_count": 12,
-          "spaces": 5380,
-          "moto_spaces": 1907
+          "facility_count": 13,
+          "spaces": 4838,
+          "moto_spaces": 1425
         },
         "3000": {
-          "facility_count": 20,
-          "spaces": 5679,
-          "moto_spaces": 1210
+          "facility_count": 19,
+          "spaces": 6377,
+          "moto_spaces": 1816
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 4,
-          "spaces": 673,
-          "moto_spaces": 257
+          "facility_count": 2,
+          "spaces": 167,
+          "moto_spaces": 47
         },
         "2000": {
-          "facility_count": 16,
-          "spaces": 6053,
-          "moto_spaces": 2164
+          "facility_count": 15,
+          "spaces": 5005,
+          "moto_spaces": 1472
         },
         "3000": {
-          "facility_count": 36,
-          "spaces": 11732,
-          "moto_spaces": 3374
+          "facility_count": 34,
+          "spaces": 11382,
+          "moto_spaces": 3288
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 0.5,
-        "2000": 0.63,
-        "3000": 0.86
+        "1000": 0.25,
+        "2000": 0.59,
+        "3000": 0.81
       }
     }
   },

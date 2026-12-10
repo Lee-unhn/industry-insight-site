@@ -41,9 +41,9 @@
       },
       {
         "key": "tra",
-        "label": "臺鐵栗林站進站",
+        "label": "臺鐵豐原站進站",
         "kind": "flow",
-        "value": 1076.3,
+        "value": 8143.5,
         "unit": "人次/天（日均進站，沿用篇⑧）"
       }
     ],
@@ -54,8 +54,8 @@
         "households": 39439
       },
       "tra": {
-        "avg_in": 1076.3,
-        "avg_out": 1029.7
+        "avg_in": 8143.5,
+        "avg_out": 8421.4
       }
     }
   },
@@ -66,8 +66,8 @@
     },
     "tra_seasonal": {
       "01": {
-        "avg_in": 970.8,
-        "avg_out": 920.0,
+        "avg_in": 7741.6,
+        "avg_out": 8017.0,
         "days": 124,
         "months_included": [
           "202301",
@@ -78,8 +78,8 @@
         "n_years": 4
       },
       "02": {
-        "avg_in": 988.2,
-        "avg_out": 939.5,
+        "avg_in": 8264.0,
+        "avg_out": 8461.9,
         "days": 113,
         "months_included": [
           "202302",
@@ -90,8 +90,8 @@
         "n_years": 4
       },
       "03": {
-        "avg_in": 1049.1,
-        "avg_out": 990.9,
+        "avg_in": 7805.1,
+        "avg_out": 8115.5,
         "days": 124,
         "months_included": [
           "202303",
@@ -102,8 +102,8 @@
         "n_years": 4
       },
       "04": {
-        "avg_in": 1057.9,
-        "avg_out": 999.8,
+        "avg_in": 8016.2,
+        "avg_out": 8306.1,
         "days": 120,
         "months_included": [
           "202304",
@@ -114,8 +114,8 @@
         "n_years": 4
       },
       "05": {
-        "avg_in": 1013.3,
-        "avg_out": 970.2,
+        "avg_in": 7738.6,
+        "avg_out": 8080.6,
         "days": 124,
         "months_included": [
           "202305",
@@ -126,8 +126,8 @@
         "n_years": 4
       },
       "06": {
-        "avg_in": 965.5,
-        "avg_out": 924.6,
+        "avg_in": 7594.4,
+        "avg_out": 7843.9,
         "days": 120,
         "months_included": [
           "202306",
@@ -138,8 +138,8 @@
         "n_years": 4
       },
       "07": {
-        "avg_in": 865.7,
-        "avg_out": 834.2,
+        "avg_in": 7372.2,
+        "avg_out": 7541.8,
         "days": 124,
         "months_included": [
           "202307",
@@ -150,8 +150,8 @@
         "n_years": 4
       },
       "08": {
-        "avg_in": 969.7,
-        "avg_out": 916.6,
+        "avg_in": 8060.8,
+        "avg_out": 8255.7,
         "days": 124,
         "months_included": [
           "202308",
@@ -162,8 +162,8 @@
         "n_years": 4
       },
       "09": {
-        "avg_in": 1055.2,
-        "avg_out": 1006.2,
+        "avg_in": 7878.1,
+        "avg_out": 8179.6,
         "days": 120,
         "months_included": [
           "202309",
@@ -174,8 +174,8 @@
         "n_years": 4
       },
       "10": {
-        "avg_in": 1061.0,
-        "avg_out": 1010.6,
+        "avg_in": 7982.6,
+        "avg_out": 8278.9,
         "days": 124,
         "months_included": [
           "202310",
@@ -186,8 +186,8 @@
         "n_years": 4
       },
       "11": {
-        "avg_in": 1092.1,
-        "avg_out": 1048.5,
+        "avg_in": 8848.1,
+        "avg_out": 9171.8,
         "days": 120,
         "months_included": [
           "202311",
@@ -198,8 +198,8 @@
         "n_years": 4
       },
       "12": {
-        "avg_in": 1138.3,
-        "avg_out": 1077.2,
+        "avg_in": 8413.9,
+        "avg_out": 8739.5,
         "days": 93,
         "months_included": [
           "202312",
@@ -211,13 +211,13 @@
     },
     "summer_vs_rest": {
       "summer": {
-        "avg_in": 917.7,
-        "avg_out": 875.4,
+        "avg_in": 7716.5,
+        "avg_out": 7898.8,
         "days": 248
       },
       "rest": {
-        "avg_in": 1037.0,
-        "avg_out": 986.8,
+        "avg_in": 8015.2,
+        "avg_out": 8306.4,
         "days": 1182
       },
       "summer_months_mm": [
@@ -228,70 +228,69 @@
     },
     "weekday_weekend": {
       "weekday": {
-        "avg_in": 1012.8,
-        "avg_out": 964.3,
+        "avg_in": 7099.9,
+        "avg_out": 7593.4,
         "days": 1022
       },
       "weekend": {
-        "avg_in": 1025.2,
-        "avg_out": 975.8,
+        "avg_in": 10117.3,
+        "avg_out": 9836.8,
         "days": 409
       }
     },
     "monthly_indexes": [
       {
         "month": "01",
-        "tra_index": 0.953
+        "tra_index": 0.971
       },
       {
         "month": "02",
-        "tra_index": 0.97
-      },
-      {
-        "month": "03",
-        "tra_index": 1.03
-      },
-      {
-        "month": "04",
-        "tra_index": 1.038
-      },
-      {
-        "month": "05",
-        "tra_index": 0.995
-      },
-      {
-        "month": "06",
-        "tra_index": 0.948
-      },
-      {
-        "month": "07",
-        "tra_index": 0.85
-      },
-      {
-        "month": "08",
-        "tra_index": 0.952
-      },
-      {
-        "month": "09",
         "tra_index": 1.036
       },
       {
+        "month": "03",
+        "tra_index": 0.979
+      },
+      {
+        "month": "04",
+        "tra_index": 1.005
+      },
+      {
+        "month": "05",
+        "tra_index": 0.97
+      },
+      {
+        "month": "06",
+        "tra_index": 0.952
+      },
+      {
+        "month": "07",
+        "tra_index": 0.924
+      },
+      {
+        "month": "08",
+        "tra_index": 1.011
+      },
+      {
+        "month": "09",
+        "tra_index": 0.988
+      },
+      {
         "month": "10",
-        "tra_index": 1.041
+        "tra_index": 1.001
       },
       {
         "month": "11",
-        "tra_index": 1.072
+        "tra_index": 1.109
       },
       {
         "month": "12",
-        "tra_index": 1.117
+        "tra_index": 1.055
       }
     ]
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [],
@@ -299,7 +298,8 @@
     "visits": {
       "available": false,
       "note": "景點人次：無公開資料"
-    }
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 3897,
@@ -350,9 +350,9 @@
   },
   "stat_tiles": {
     "tra_daily": {
-      "value": 1076.3,
+      "value": 8143.5,
       "unit": "人次/天",
-      "label": "臺鐵栗林站日均進站"
+      "label": "臺鐵豐原站日均進站"
     },
     "major_road_location_factor": {
       "value": 0.88,
@@ -367,6 +367,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": null,
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

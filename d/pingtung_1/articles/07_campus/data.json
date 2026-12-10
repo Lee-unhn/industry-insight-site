@@ -18,31 +18,35 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "data_year": null,
-    "school_count": 0,
-    "students_total": 0,
-    "bachelor": 0,
-    "master": 0,
-    "doctor": 0,
-    "faculty": 0,
-    "items": []
+    "data_year": "114",
+    "school_count": 1,
+    "students_total": 8697,
+    "bachelor": 6998,
+    "master": 1644,
+    "doctor": 55,
+    "faculty": 331,
+    "items": [
+      {
+        "code": "0052",
+        "name": "國立屏東大學",
+        "ownership": "公立",
+        "ring": 3000,
+        "students_total": 8697,
+        "bachelor": 6998,
+        "master": 1644,
+        "doctor": 55,
+        "faculty": 331
+      }
+    ]
   },
   "hospitals": {
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 7,
-    "acute_beds": 1654,
+    "hospital_count": 6,
+    "acute_beds": 1244,
     "chronic_beds": 101,
     "items": [
-      {
-        "code": "0143010011",
-        "name": "衛生福利部屏東醫院",
-        "category": "2",
-        "ring": 1000,
-        "acute_beds": 373,
-        "chronic_beds": 75
-      },
       {
         "code": "1143010012",
         "name": "屏基醫療財團法人屏東基督教醫院",
@@ -50,6 +54,14 @@
         "ring": 2000,
         "acute_beds": 442,
         "chronic_beds": 0
+      },
+      {
+        "code": "0143010011",
+        "name": "衛生福利部屏東醫院",
+        "category": "2",
+        "ring": 2000,
+        "acute_beds": 373,
+        "chronic_beds": 75
       },
       {
         "code": "0943010017",
@@ -81,14 +93,6 @@
         "category": "3",
         "ring": 2000,
         "acute_beds": 30,
-        "chronic_beds": 0
-      },
-      {
-        "code": "0643010011",
-        "name": "屏東榮民總醫院",
-        "category": "2",
-        "ring": 3000,
-        "acute_beds": 410,
         "chronic_beds": 0
       }
     ],

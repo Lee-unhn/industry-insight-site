@@ -18,6 +18,8 @@ composition.by_key.residents.population,140974
 composition.by_key.residents.households,61656
 composition.by_key.tra.avg_in,5805.3
 composition.by_key.tra.avg_out,5766.8
+composition.by_key.tourism.in_ring_total_annual_visits,3060636
+composition.by_key.tourism.in_ring_daily_avg,8385.3
 time_dimension.calendar.available,false
 time_dimension.calendar.note,行事曆：無公開資料
 time_dimension.tra_seasonal.10.avg_in,5823.9
@@ -95,13 +97,22 @@ time_dimension.weekday_weekend.weekend.avg_in,6010
 time_dimension.weekday_weekend.weekend.avg_out,6026.9
 time_dimension.weekday_weekend.weekend.days,409
 tourism.available,true
-tourism.poi_data_date,2026-12-08
 tourism.ring_m,3000
 tourism.ring_label,3 公里
-tourism.sites,
-tourism.site_count,0
-tourism.visits.available,false
-tourism.visits.note,景點人次：無公開資料
+tourism.site_count,1
+tourism.visits.available,true
+tourism.visits.year,2024
+tourism.visits.matched_site_count,1
+tourism.visits.matched_names,衛武營國家藝術文化中心
+tourism.visits.annual_total,3060636
+tourism.visits.daily_avg,8385.3
+tourism.visits.no_visit_row_names,
+tourism.visits.locate.located,14
+tourism.visits.locate.total,24
+tourism.visits.locate.unlocated_names,半屏山園區; 壽山園區; 寶來、不老溫泉區; 旗後山園區; 旗津風景區; 澄清湖; 瑞豐商圈; 茂林遊憩區; 蚵仔寮漁港; 龜山園區
+tourism.visits.locate.note,2024 年本縣市有人次的景點中，已查到座標的 14／24 處；未定位者不計入任何圈
+tourism.visits.data_date,2026-12-08
+tourism.poi_data_date,2026-12-08
 streets.ring5_store_count,3485
 streets.classified_store_count,3469
 streets.unclassified_store_count,16
@@ -138,11 +149,15 @@ streets.method,"1 公里圈內道路（drive.graphml OpenStreetMap 道路網）�
 stat_tiles.tra_daily.value,5805.3
 stat_tiles.tra_daily.unit,人次/天
 stat_tiles.tra_daily.label,臺鐵鳳山站日均進站
+stat_tiles.tourism_daily.value,8385.3
+stat_tiles.tourism_daily.unit,人次/天
+stat_tiles.tourism_daily.label,周邊景點日均旅客（僅計入圈內已定位景點）
 stat_tiles.major_road_location_factor.value,1.75
 stat_tiles.major_road_location_factor.unit,倍（相對全圈平均密度）
 stat_tiles.major_road_location_factor.label,臨主要幹道店家密度是全圈平均的幾倍
 stat_tiles.major_road_location_factor.sub,臨巷弄為 0.47 倍（路口車流量調查沒有公開資料，改用道路等級計算）
 honest_notes,路口車流量沒有公開資料，改用道路等級算店家密度比。; 無公開資料的項目：行事曆（寒暑假）、醫院員工數。; 只用一次性公開資料，沒有逐時段的人流曲線。
+method_notes.tourism_coord_note,景點人次只算查得到座標的：2024 年本縣市 24 處有人次的景點，已定位 14 處。
 method_notes.not_available.intersection_traffic_survey,路口車流量沒有公開資料，改用道路等級算店家密度比。
 method_notes.not_available.calendar,行事曆：無公開資料。
 method_notes.not_available.hospital_staff,醫院員工數：無公開資料。
@@ -164,6 +179,7 @@ center,鳳山區中山路商圈,22.6269078,120.3566962
 key,label,kind,value,unit
 residents,住在附近的居民,stock,140974,人（2 公里圈住戶人口，不是當天出現人次）
 tra,臺鐵鳳山站進站,flow,5805.3,人次/天（日均進站，沿用篇⑧）
+tourism,周邊景點旅客（僅計入 3 公里圈內已定位景點）,flow,8385.3,人次/天（日均）
 
 # table: time_dimension.monthly_indexes
 month,tra_index
@@ -180,8 +196,13 @@ month,tra_index
 11,1.078
 12,1.082
 
+# table: tourism.sites
+name,ring
+衛武營國家藝術文化中心,2000
+
 # table: provenance
 id,agency,dataset,year,url,licence
 segis_pop_kaohsiung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（高雄市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
 osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL
 tra,國營臺灣鐵路股份有限公司,臺鐵每日各站點進出站人數,擷取 2026-12-08,https://data.gov.tw/dataset/8792,政府資料開放授權條款-第1版
+tourism_visits_cs,交通部觀光署,歷年國內主要觀光遊憩據點遊客人數月別統計（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/8116,政府資料開放授權條款-第1版

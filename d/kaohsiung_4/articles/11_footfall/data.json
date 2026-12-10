@@ -45,6 +45,13 @@
         "kind": "flow",
         "value": 5805.3,
         "unit": "人次/天（日均進站，沿用篇⑧）"
+      },
+      {
+        "key": "tourism",
+        "label": "周邊景點旅客（僅計入 3 公里圈內已定位景點）",
+        "kind": "flow",
+        "value": 8385.3,
+        "unit": "人次/天（日均）"
       }
     ],
     "kind_note": "存量是住在或待在範圍內的人數。實測流量是當天平均出現人次。兩種不能相加，並列只為對照量級。",
@@ -56,6 +63,10 @@
       "tra": {
         "avg_in": 5805.3,
         "avg_out": 5766.8
+      },
+      "tourism": {
+        "in_ring_total_annual_visits": 3060636,
+        "in_ring_daily_avg": 8385.3
       }
     }
   },
@@ -291,15 +302,45 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "sites": [],
-    "site_count": 0,
+    "sites": [
+      {
+        "name": "衛武營國家藝術文化中心",
+        "ring": 2000
+      }
+    ],
+    "site_count": 1,
     "visits": {
-      "available": false,
-      "note": "景點人次：無公開資料"
-    }
+      "available": true,
+      "year": "2024",
+      "matched_site_count": 1,
+      "matched_names": [
+        "衛武營國家藝術文化中心"
+      ],
+      "annual_total": 3060636,
+      "daily_avg": 8385.3,
+      "no_visit_row_names": [],
+      "locate": {
+        "located": 14,
+        "total": 24,
+        "unlocated_names": [
+          "半屏山園區",
+          "壽山園區",
+          "寶來、不老溫泉區",
+          "旗後山園區",
+          "旗津風景區",
+          "澄清湖",
+          "瑞豐商圈",
+          "茂林遊憩區",
+          "蚵仔寮漁港",
+          "龜山園區"
+        ],
+        "note": "2024 年本縣市有人次的景點中，已查到座標的 14／24 處；未定位者不計入任何圈"
+      },
+      "data_date": "2026-12-08"
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 3485,
@@ -354,6 +395,11 @@
       "unit": "人次/天",
       "label": "臺鐵鳳山站日均進站"
     },
+    "tourism_daily": {
+      "value": 8385.3,
+      "unit": "人次/天",
+      "label": "周邊景點日均旅客（僅計入圈內已定位景點）"
+    },
     "major_road_location_factor": {
       "value": 1.75,
       "unit": "倍（相對全圈平均密度）",
@@ -367,6 +413,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": "景點人次只算查得到座標的：2024 年本縣市 24 處有人次的景點，已定位 14 處。",
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",
@@ -407,6 +454,14 @@
       "dataset": "臺鐵每日各站點進出站人數",
       "year": "擷取 2026-12-08",
       "url": "https://data.gov.tw/dataset/8792",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "tourism_visits_cs",
+      "agency": "交通部觀光署",
+      "dataset": "歷年國內主要觀光遊憩據點遊客人數月別統計（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8116",
       "licence": "政府資料開放授權條款-第1版"
     }
   ]

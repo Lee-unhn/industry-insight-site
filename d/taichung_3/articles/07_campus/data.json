@@ -19,13 +19,24 @@
     "ring_m": 3000,
     "ring_label": "3 公里",
     "data_year": "114",
-    "school_count": 2,
-    "students_total": 10562,
-    "bachelor": 9074,
-    "master": 956,
-    "doctor": 532,
-    "faculty": 629,
+    "school_count": 3,
+    "students_total": 26219,
+    "bachelor": 25315,
+    "master": 1700,
+    "doctor": 545,
+    "faculty": 1069,
     "items": [
+      {
+        "code": "0050",
+        "name": "國立臺中科技大學",
+        "ownership": "公立",
+        "ring": 3000,
+        "students_total": 15657,
+        "bachelor": 16241,
+        "master": 744,
+        "doctor": 13,
+        "faculty": 440
+      },
       {
         "code": "1035",
         "name": "中國醫藥大學",
@@ -55,17 +66,9 @@
     "ring_m": 3000,
     "ring_label": "3 公里",
     "hospital_count": 8,
-    "acute_beds": 509,
-    "chronic_beds": 160,
+    "acute_beds": 528,
+    "chronic_beds": 210,
     "items": [
-      {
-        "code": "1517050084",
-        "name": "新亞東婦產科醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 24,
-        "chronic_beds": 0
-      },
       {
         "code": "1303260014",
         "name": "中國醫藥大學兒童醫院",
@@ -73,6 +76,14 @@
         "ring": 2000,
         "acute_beds": 216,
         "chronic_beds": 0
+      },
+      {
+        "code": "0517050010",
+        "name": "國軍臺中總醫院中清分院附設民眾診療服務處",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 76,
+        "chronic_beds": 50
       },
       {
         "code": "1517051107",
@@ -99,19 +110,19 @@
         "chronic_beds": 160
       },
       {
+        "code": "1517050084",
+        "name": "新亞東婦產科醫院",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 24,
+        "chronic_beds": 0
+      },
+      {
         "code": "1517081141",
         "name": "博愛外科醫院",
         "category": "3",
         "ring": 2000,
         "acute_beds": 20,
-        "chronic_beds": 0
-      },
-      {
-        "code": "1517021074",
-        "name": "臺安醫院",
-        "category": "3",
-        "ring": 3000,
-        "acute_beds": 57,
         "chronic_beds": 0
       },
       {

@@ -18,14 +18,26 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "data_year": null,
-    "school_count": 0,
-    "students_total": 0,
-    "bachelor": 0,
-    "master": 0,
-    "doctor": 0,
-    "faculty": 0,
-    "items": []
+    "data_year": "114",
+    "school_count": 1,
+    "students_total": 10450,
+    "bachelor": 7024,
+    "master": 2995,
+    "doctor": 431,
+    "faculty": 410,
+    "items": [
+      {
+        "code": "0023",
+        "name": "國立雲林科技大學",
+        "ownership": "公立",
+        "ring": 2000,
+        "students_total": 10450,
+        "bachelor": 7024,
+        "master": 2995,
+        "doctor": 431,
+        "faculty": 410
+      }
+    ]
   },
   "hospitals": {
     "available": true,
@@ -44,19 +56,19 @@
         "chronic_beds": 40
       },
       {
-        "code": "1539010048",
-        "name": "洪揚醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 61,
-        "chronic_beds": 0
-      },
-      {
         "code": "1539010057",
         "name": "安生醫院",
         "category": "3",
         "ring": 1000,
         "acute_beds": 40,
+        "chronic_beds": 0
+      },
+      {
+        "code": "1539010048",
+        "name": "洪揚醫院",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 61,
         "chronic_beds": 0
       },
       {

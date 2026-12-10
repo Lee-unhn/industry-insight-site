@@ -45,7 +45,7 @@
     "station_lat": 23.71184,
     "station_lon": 120.54099,
     "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3470／站名 斗六／gps=23.71184 120.54099）",
-    "network_distance_m": 1163.8,
+    "network_distance_m": 1163.7,
     "straight_distance_m": 541.2,
     "data_coverage": {
       "min_date": "2023-01-01",
@@ -348,7 +348,7 @@
       "days": 335
     },
     "distance_to_centers_m": {
-      "center": 1163.8
+      "center": 1163.7
     }
   },
   "parking": {
@@ -358,31 +358,31 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 19,
-          "spaces": 1710,
+          "facility_count": 17,
+          "spaces": 1636,
           "moto_spaces": 426
         },
         "2000": {
-          "facility_count": 9,
-          "spaces": 1328,
-          "moto_spaces": 390
+          "facility_count": 10,
+          "spaces": 845,
+          "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 5,
-          "spaces": 850,
-          "moto_spaces": 0
+          "facility_count": 6,
+          "spaces": 1407,
+          "moto_spaces": 390
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 19,
-          "spaces": 1710,
+          "facility_count": 17,
+          "spaces": 1636,
           "moto_spaces": 426
         },
         "2000": {
-          "facility_count": 28,
-          "spaces": 3038,
-          "moto_spaces": 816
+          "facility_count": 27,
+          "spaces": 2481,
+          "moto_spaces": 426
         },
         "3000": {
           "facility_count": 33,
@@ -393,8 +393,8 @@
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 7.06,
-        "2000": 5.53,
+        "1000": 6.32,
+        "2000": 5.34,
         "3000": 5.59
       }
     }

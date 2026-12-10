@@ -22,7 +22,7 @@ tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
 tra.nearest_station.station_code,3436
 tra.nearest_station.station_name,車埕
 tra.nearest_station.straight_distance_m,18322.7
-tra.nearest_station.network_distance_m,21176.5
+tra.nearest_station.network_distance_m,21121.5
 tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3436／站名 車埕／gps=23.83263 120.86572）
 parking.available,false
 parking.note,無公開資料

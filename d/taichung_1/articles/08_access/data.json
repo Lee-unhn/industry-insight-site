@@ -56,44 +56,44 @@
     "by_ring": {
       "single": {
         "1000": {
-          "facility_count": 44,
-          "spaces": 881,
+          "facility_count": 36,
+          "spaces": 653,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 97,
-          "spaces": 3078,
+          "facility_count": 94,
+          "spaces": 3256,
           "moto_spaces": 0
         },
         "3000": {
           "facility_count": 170,
-          "spaces": 5986,
+          "spaces": 5291,
           "moto_spaces": 0
         }
       },
       "cumulative": {
         "1000": {
-          "facility_count": 44,
-          "spaces": 881,
+          "facility_count": 36,
+          "spaces": 653,
           "moto_spaces": 0
         },
         "2000": {
-          "facility_count": 141,
-          "spaces": 3959,
+          "facility_count": 130,
+          "spaces": 3909,
           "moto_spaces": 0
         },
         "3000": {
-          "facility_count": 311,
-          "spaces": 9945,
+          "facility_count": 300,
+          "spaces": 9200,
           "moto_spaces": 0
         }
       }
     },
     "density_per_1000_stores": {
       "facility": {
-        "1000": 5.47,
-        "2000": 5.19,
-        "3000": 6.01
+        "1000": 4.47,
+        "2000": 4.78,
+        "3000": 5.8
       }
     }
   },

@@ -15,17 +15,17 @@ schools.available,true
 schools.ring_m,3000
 schools.ring_label,3 公里
 schools.data_year,114
-schools.school_count,1
-schools.students_total,6538
-schools.bachelor,5364
-schools.master,830
-schools.doctor,344
-schools.faculty,527
+schools.school_count,2
+schools.students_total,13848
+schools.bachelor,9237
+schools.master,3825
+schools.doctor,786
+schools.faculty,793
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
-hospitals.hospital_count,17
-hospitals.acute_beds,3504
+hospitals.hospital_count,16
+hospitals.acute_beds,3464
 hospitals.chronic_beds,264
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
@@ -43,24 +43,24 @@ honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 
 # table: schools.items
 code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+0014,國立高雄師範大學,公立,3000,7310,3873,2995,442,266
 1019,高雄醫學大學,私立,3000,6538,5364,830,344,527
 
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
-1507330039,忠孝泌尿專科醫院,3,1000,20,0
 0902080013,阮綜合醫療社團法人阮綜合醫院,2,2000,503,97
 1502050170,祐生醫院,3,2000,67,0
 1502061208,新華醫院,3,2000,50,0
 1507330011,七賢脊椎外科醫院,3,2000,49,0
 1507340053,重仁骨科醫院,3,2000,47,0
-1502070118,健新醫院,3,2000,46,0
 1502060112,原祿骨科醫院,3,2000,20,0
+1507330039,忠孝泌尿專科醫院,3,2000,20,0
 1502051337,謝外科醫院,3,2000,20,0
 1302050014,財團法人私立高雄醫學大學附設中和紀念醫院,1,3000,1482,0
 0102080026,高雄市立凱旋醫院,2,3000,550,167
 0102080017,高雄市立民生醫院,3,3000,337,0
 1107350015,天主教聖功醫療財團法人聖功醫院,3,3000,196,0
-1502050296,文雄醫院,3,3000,40,0
+1502070118,健新醫院,3,3000,46,0
 1502090209,吳昆哲婦產小兒科醫院,3,3000,37,0
 1502050045,德謙醫院,3,3000,20,0
 1507360028,新正薪醫院,3,3000,20,0

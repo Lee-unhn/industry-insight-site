@@ -19,13 +19,24 @@
     "ring_m": 3000,
     "ring_label": "3 公里",
     "data_year": "114",
-    "school_count": 1,
-    "students_total": 6538,
-    "bachelor": 5364,
-    "master": 830,
-    "doctor": 344,
-    "faculty": 527,
+    "school_count": 2,
+    "students_total": 13848,
+    "bachelor": 9237,
+    "master": 3825,
+    "doctor": 786,
+    "faculty": 793,
     "items": [
+      {
+        "code": "0014",
+        "name": "國立高雄師範大學",
+        "ownership": "公立",
+        "ring": 3000,
+        "students_total": 7310,
+        "bachelor": 3873,
+        "master": 2995,
+        "doctor": 442,
+        "faculty": 266
+      },
       {
         "code": "1019",
         "name": "高雄醫學大學",
@@ -43,18 +54,10 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 17,
-    "acute_beds": 3504,
+    "hospital_count": 16,
+    "acute_beds": 3464,
     "chronic_beds": 264,
     "items": [
-      {
-        "code": "1507330039",
-        "name": "忠孝泌尿專科醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 20,
-        "chronic_beds": 0
-      },
       {
         "code": "0902080013",
         "name": "阮綜合醫療社團法人阮綜合醫院",
@@ -96,16 +99,16 @@
         "chronic_beds": 0
       },
       {
-        "code": "1502070118",
-        "name": "健新醫院",
+        "code": "1502060112",
+        "name": "原祿骨科醫院",
         "category": "3",
         "ring": 2000,
-        "acute_beds": 46,
+        "acute_beds": 20,
         "chronic_beds": 0
       },
       {
-        "code": "1502060112",
-        "name": "原祿骨科醫院",
+        "code": "1507330039",
+        "name": "忠孝泌尿專科醫院",
         "category": "3",
         "ring": 2000,
         "acute_beds": 20,
@@ -152,11 +155,11 @@
         "chronic_beds": 0
       },
       {
-        "code": "1502050296",
-        "name": "文雄醫院",
+        "code": "1502070118",
+        "name": "健新醫院",
         "category": "3",
         "ring": 3000,
-        "acute_beds": 40,
+        "acute_beds": 46,
         "chronic_beds": 0
       },
       {

@@ -31,9 +31,9 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 8,
-    "acute_beds": 2022,
-    "chronic_beds": 277,
+    "hospital_count": 7,
+    "acute_beds": 1250,
+    "chronic_beds": 177,
     "items": [
       {
         "code": "1522011115",
@@ -41,14 +41,6 @@
         "category": "3",
         "ring": 1000,
         "acute_beds": 283,
-        "chronic_beds": 0
-      },
-      {
-        "code": "0922020022",
-        "name": "慶昇醫療社團法人慶昇醫院",
-        "category": "3",
-        "ring": 1000,
-        "acute_beds": 100,
         "chronic_beds": 0
       },
       {
@@ -60,19 +52,11 @@
         "chronic_beds": 43
       },
       {
-        "code": "0922020031",
-        "name": "祥太醫療社團法人祥太醫院",
+        "code": "0922020022",
+        "name": "慶昇醫療社團法人慶昇醫院",
         "category": "3",
-        "ring": 1000,
-        "acute_beds": 0,
-        "chronic_beds": 84
-      },
-      {
-        "code": "1122010021",
-        "name": "天主教中華聖母修女會醫療財團法人天主教聖馬爾定醫院",
-        "category": "2",
         "ring": 2000,
-        "acute_beds": 442,
+        "acute_beds": 100,
         "chronic_beds": 0
       },
       {
@@ -84,12 +68,20 @@
         "chronic_beds": 0
       },
       {
-        "code": "1122010012",
-        "name": "戴德森醫療財團法人嘉義基督教醫院",
+        "code": "0922020031",
+        "name": "祥太醫療社團法人祥太醫院",
+        "category": "3",
+        "ring": 2000,
+        "acute_beds": 0,
+        "chronic_beds": 84
+      },
+      {
+        "code": "1122010021",
+        "name": "天主教中華聖母修女會醫療財團法人天主教聖馬爾定醫院",
         "category": "2",
         "ring": 3000,
-        "acute_beds": 772,
-        "chronic_beds": 100
+        "acute_beds": 442,
+        "chronic_beds": 0
       },
       {
         "code": "0122020517",

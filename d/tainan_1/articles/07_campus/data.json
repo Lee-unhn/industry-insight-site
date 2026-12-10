@@ -70,14 +70,6 @@
     "chronic_beds": 73,
     "items": [
       {
-        "code": "0121050011",
-        "name": "衛生福利部臺南醫院",
-        "category": "2",
-        "ring": 1000,
-        "acute_beds": 570,
-        "chronic_beds": 73
-      },
-      {
         "code": "1521051160",
         "name": "永和醫院",
         "category": "3",
@@ -100,6 +92,14 @@
         "ring": 1000,
         "acute_beds": 20,
         "chronic_beds": 0
+      },
+      {
+        "code": "0121050011",
+        "name": "衛生福利部臺南醫院",
+        "category": "2",
+        "ring": 2000,
+        "acute_beds": 570,
+        "chronic_beds": 73
       },
       {
         "code": "1121010018",

@@ -1109,6 +1109,14 @@
       "year": "擷取 2026-12-08",
       "url": "https://data.gov.tw/dataset/18681",
       "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "census_occ_cs",
+      "agency": "行政院主計總處",
+      "dataset": "2020 人口及住宅普查行業結構（中南部 10 縣市商圈所在行政區）",
+      "year": "擷取 2026-12-08",
+      "url": "https://census.dgbas.gov.tw/",
+      "licence": "待查"
     }
   ]
 }

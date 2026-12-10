@@ -14,19 +14,18 @@ available,true
 schools.available,true
 schools.ring_m,3000
 schools.ring_label,3 公里
-schools.data_year,
-schools.school_count,0
-schools.students_total,0
-schools.bachelor,0
-schools.master,0
-schools.doctor,0
-schools.faculty,0
-schools.items,
+schools.data_year,114
+schools.school_count,1
+schools.students_total,8697
+schools.bachelor,6998
+schools.master,1644
+schools.doctor,55
+schools.faculty,331
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
-hospitals.hospital_count,7
-hospitals.acute_beds,1654
+hospitals.hospital_count,6
+hospitals.acute_beds,1244
 hospitals.chronic_beds,101
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
@@ -42,15 +41,18 @@ method_notes.hospital_staff_note,醫院員工數：無公開資料。
 method_notes.data_version,2026-12-08
 honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 
+# table: schools.items
+code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+0052,國立屏東大學,公立,3000,8697,6998,1644,55,331
+
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
-0143010011,衛生福利部屏東醫院,2,1000,373,75
 1143010012,屏基醫療財團法人屏東基督教醫院,2,2000,442,0
+0143010011,衛生福利部屏東醫院,2,2000,373,75
 0943010017,寶建醫療社團法人寶建醫院,2,2000,310,26
 0943010044,復興醫療社團法人復興醫院,3,2000,46,0
 0943010026,安和醫療社團法人安和醫院,3,2000,43,0
 0943010035,優生醫療社團法人優生醫院,3,2000,30,0
-0643010011,屏東榮民總醫院,2,3000,410,0
 
 # table: provenance
 id,agency,dataset,year,url,licence

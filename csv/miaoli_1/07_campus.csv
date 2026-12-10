@@ -25,8 +25,8 @@ schools.items,
 hospitals.available,true
 hospitals.ring_m,3000
 hospitals.ring_label,3 公里
-hospitals.hospital_count,1
-hospitals.acute_beds,502
+hospitals.hospital_count,2
+hospitals.acute_beds,541
 hospitals.chronic_beds,288
 hospitals.staff.available,false
 hospitals.staff.note,無公開資料
@@ -45,6 +45,7 @@ honest_notes,醫院員工數：無公開資料，本篇只列病床數。
 # table: hospitals.items
 code,name,category,ring,acute_beds,chronic_beds
 1135050020,為恭醫療財團法人為恭紀念醫院,2,1000,502,288
+1535040086,大眾醫院,3,3000,39,0
 
 # table: provenance
 id,agency,dataset,year,url,licence

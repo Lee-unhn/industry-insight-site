@@ -18,22 +18,34 @@
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "data_year": null,
-    "school_count": 0,
-    "students_total": 0,
-    "bachelor": 0,
-    "master": 0,
-    "doctor": 0,
-    "faculty": 0,
-    "items": []
+    "data_year": "114",
+    "school_count": 1,
+    "students_total": 5178,
+    "bachelor": 3294,
+    "master": 1776,
+    "doctor": 108,
+    "faculty": 205,
+    "items": [
+      {
+        "code": "0039",
+        "name": "國立臺中教育大學",
+        "ownership": "公立",
+        "ring": 3000,
+        "students_total": 5178,
+        "bachelor": 3294,
+        "master": 1776,
+        "doctor": 108,
+        "faculty": 205
+      }
+    ]
   },
   "hospitals": {
     "available": true,
     "ring_m": 3000,
     "ring_label": "3 公里",
-    "hospital_count": 11,
-    "acute_beds": 1400,
-    "chronic_beds": 460,
+    "hospital_count": 12,
+    "acute_beds": 1730,
+    "chronic_beds": 560,
     "items": [
       {
         "code": "0917050027",
@@ -44,19 +56,19 @@
         "chronic_beds": 160
       },
       {
+        "code": "0117030010",
+        "name": "衛生福利部臺中醫院",
+        "category": "2",
+        "ring": 3000,
+        "acute_beds": 543,
+        "chronic_beds": 50
+      },
+      {
         "code": "0917070029",
         "name": "林新醫療社團法人林新醫院",
         "category": "2",
         "ring": 3000,
         "acute_beds": 537,
-        "chronic_beds": 0
-      },
-      {
-        "code": "1517011112",
-        "name": "澄清綜合醫院",
-        "category": "2",
-        "ring": 3000,
-        "acute_beds": 289,
         "chronic_beds": 0
       },
       {
@@ -66,6 +78,14 @@
         "ring": 3000,
         "acute_beds": 216,
         "chronic_beds": 0
+      },
+      {
+        "code": "0517050010",
+        "name": "國軍臺中總醫院中清分院附設民眾診療服務處",
+        "category": "3",
+        "ring": 3000,
+        "acute_beds": 76,
+        "chronic_beds": 50
       },
       {
         "code": "1517051107",

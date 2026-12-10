@@ -302,7 +302,6 @@
   },
   "tourism": {
     "available": true,
-    "poi_data_date": "2026-12-08",
     "ring_m": 3000,
     "ring_label": "3 公里",
     "sites": [
@@ -314,12 +313,35 @@
     "site_count": 1,
     "visits": {
       "available": true,
-      "data_date": "2026-12-08",
       "year": "2024",
       "matched_site_count": 1,
+      "matched_names": [
+        "屏菸1936文化基地"
+      ],
       "annual_total": 249900,
-      "daily_avg": 684.7
-    }
+      "daily_avg": 684.7,
+      "no_visit_row_names": [],
+      "locate": {
+        "located": 21,
+        "total": 32,
+        "unlocated_names": [
+          "8大森林樂園",
+          "三地門遊憩區",
+          "佳樂水",
+          "勝利星村創意生活園區",
+          "台電南部展示館",
+          "墾丁海水浴場",
+          "大鵬灣遊憩區",
+          "小琉球遊憩區",
+          "屏東酒廠(內埔)",
+          "看海美術館旅服中心",
+          "臺灣原住民文化園區"
+        ],
+        "note": "2024 年本縣市有人次的景點中，已查到座標的 21／32 處；未定位者不計入任何圈"
+      },
+      "data_date": "2026-12-08"
+    },
+    "poi_data_date": "2026-12-08"
   },
   "streets": {
     "ring5_store_count": 2537,
@@ -374,6 +396,11 @@
       "unit": "人次/天",
       "label": "臺鐵屏東站日均進站"
     },
+    "tourism_daily": {
+      "value": 684.7,
+      "unit": "人次/天",
+      "label": "周邊景點日均旅客（僅計入圈內已定位景點）"
+    },
     "major_road_location_factor": {
       "value": 1.33,
       "unit": "倍（相對全圈平均密度）",
@@ -387,6 +414,7 @@
     "只用一次性公開資料，沒有逐時段的人流曲線。"
   ],
   "method_notes": {
+    "tourism_coord_note": "景點人次只算查得到座標的：2024 年本縣市 32 處有人次的景點，已定位 21 處。",
     "not_available": {
       "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
       "calendar": "行事曆：無公開資料。",

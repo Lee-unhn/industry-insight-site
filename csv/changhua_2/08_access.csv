@@ -23,7 +23,7 @@ tra.station_name,彰化
 tra.station_lat,24.08177
 tra.station_lon,120.53854
 tra.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3360／站名 彰化／gps=24.08177 120.53854）
-tra.network_distance_m,492.8
+tra.network_distance_m,492.9
 tra.straight_distance_m,382.7
 tra.data_coverage.min_date,2023-01-01
 tra.data_coverage.max_date,2026-12-01
@@ -201,7 +201,7 @@ tra.ytd.year,2026
 tra.ytd.avg_in,13344
 tra.ytd.avg_out,13572.1
 tra.ytd.days,335
-tra.distance_to_centers_m.center,492.8
+tra.distance_to_centers_m.center,492.9
 parking.available,false
 parking.note,無公開資料
 bike.available,false
