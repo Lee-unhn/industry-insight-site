@@ -1,0 +1,134 @@
+# table: meta
+field,value
+meta.article_no,1
+meta.title,頭份市建國路商圈輪廓：路網距離圈、店家總量與分布
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-09
+meta.rings_used,1000; 2000; 3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.ring_roles.store,1000
+meta.ring_roles.population,2000
+meta.ring_roles.access,3000
+meta.district_id,miaoli_1
+meta.district_name,苗栗縣頭份市建國路商圈
+join.total_count,31586
+join.matched_count,29550
+join.unmatched_count,2036
+join.join_rate_pct,93.6
+join.unmatched_pct,6.4
+ring_area_km2.1000,1.492502
+ring_area_km2.2000,6.462193
+ring_area_km2.3000,12.162579
+store_counts.single.1000,1708
+store_counts.single.2000,2855
+store_counts.single.3000,1444
+store_counts.cumulative.1000,1708
+store_counts.cumulative.2000,4563
+store_counts.cumulative.3000,6007
+restaurant_retail.industry_labels.56,餐飲業
+restaurant_retail.industry_labels.47-48,零售業
+restaurant_retail.single.1000.total,1708
+restaurant_retail.single.1000.restaurant,345
+restaurant_retail.single.1000.retail,472
+restaurant_retail.single.1000.restaurant_pct,20.2
+restaurant_retail.single.1000.retail_pct,27.6
+restaurant_retail.single.2000.total,2855
+restaurant_retail.single.2000.restaurant,382
+restaurant_retail.single.2000.retail,736
+restaurant_retail.single.2000.restaurant_pct,13.4
+restaurant_retail.single.2000.retail_pct,25.8
+restaurant_retail.single.3000.total,1444
+restaurant_retail.single.3000.restaurant,127
+restaurant_retail.single.3000.retail,321
+restaurant_retail.single.3000.restaurant_pct,8.8
+restaurant_retail.single.3000.retail_pct,22.2
+restaurant_retail.cumulative.1000.total,1708
+restaurant_retail.cumulative.1000.restaurant,345
+restaurant_retail.cumulative.1000.retail,472
+restaurant_retail.cumulative.1000.restaurant_pct,20.2
+restaurant_retail.cumulative.1000.retail_pct,27.6
+restaurant_retail.cumulative.2000.total,4563
+restaurant_retail.cumulative.2000.restaurant,727
+restaurant_retail.cumulative.2000.retail,1208
+restaurant_retail.cumulative.2000.restaurant_pct,15.9
+restaurant_retail.cumulative.2000.retail_pct,26.5
+restaurant_retail.cumulative.3000.total,6007
+restaurant_retail.cumulative.3000.restaurant,854
+restaurant_retail.cumulative.3000.retail,1529
+restaurant_retail.cumulative.3000.restaurant_pct,14.2
+restaurant_retail.cumulative.3000.retail_pct,25.5
+density.ring5_store_count,1708
+density.ring5_area_km2,1.492502
+density.ring5_density_per_km2,1144.4
+density.city_store_count,31586
+density.city_area_km2,1826.75
+density.city_area_source,內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總
+density.city_density_per_km2,17.29
+density.density_ratio_vs_city,66.2
+org_type_by_ring.1000.total,1708
+org_type_by_ring.1000.公司.count,166
+org_type_by_ring.1000.公司.pct,9.7
+org_type_by_ring.1000.有限公司.count,354
+org_type_by_ring.1000.有限公司.pct,20.7
+org_type_by_ring.1000.獨資.count,1058
+org_type_by_ring.1000.獨資.pct,61.9
+org_type_by_ring.1000.其他.count,130
+org_type_by_ring.1000.其他.pct,7.6
+org_type_by_ring.2000.total,2855
+org_type_by_ring.2000.公司.count,212
+org_type_by_ring.2000.公司.pct,7.4
+org_type_by_ring.2000.有限公司.count,713
+org_type_by_ring.2000.有限公司.pct,25
+org_type_by_ring.2000.獨資.count,1766
+org_type_by_ring.2000.獨資.pct,61.9
+org_type_by_ring.2000.其他.count,164
+org_type_by_ring.2000.其他.pct,5.7
+org_type_by_ring.3000.total,1444
+org_type_by_ring.3000.公司.count,154
+org_type_by_ring.3000.公司.pct,10.7
+org_type_by_ring.3000.有限公司.count,412
+org_type_by_ring.3000.有限公司.pct,28.5
+org_type_by_ring.3000.獨資.count,801
+org_type_by_ring.3000.獨資.pct,55.5
+org_type_by_ring.3000.其他.count,77
+org_type_by_ring.3000.其他.pct,5.3
+honest_notes,"全縣 31,586 家中有 2,036 家地址比對不到，未計入地圖與依圈統計; 密度網格只涵蓋 3 公里圈; 公開頁不顯示逐店店名或點位"
+method_notes.isochrone_method,在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋
+method_notes.centers_count,1
+method_notes.ring_use.1000,店家分析
+method_notes.ring_use.2000,居住人口
+method_notes.ring_use.3000,可及性參考
+method_notes.join_method,稅籍營業地址對苗栗縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對
+method_notes.join_rate_pct,93.6
+method_notes.unmatched_pct,6.4
+method_notes.unmatched_note,未落點的店不進地圖，也不進依圈統計
+method_notes.data_version,2026-12-08
+method_notes.osm_attribution,© OpenStreetMap contributors (ODbL)
+
+# table: meta.centers
+id,name,lat,lon
+center,頭份市建國路商圈,24.6911492,120.9059006
+
+# table: top12_industry_mid_ring5
+code,name,count
+5611,餐館,286
+5631,飲料店,56
+4729,其他食品、飲料及菸草製品零售業,55
+4871,電子購物及郵購業,53
+9622,美容美體業,52
+9621,美髮業,48
+4332,冷凍、空調及管道工程業,45
+4732,服裝及其配件零售業,37
+9324,遊戲場,36
+4331,機電、電信及電路設備安裝業,34
+4340,建物完工裝修工程業,33
+9690,其他個人服務業,29
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tax_reg,財政部財政資訊中心,全國營業(稅籍)登記資料集,擷取 2026-12-08,https://data.gov.tw/dataset/9400,政府資料開放授權條款-第1版
+addr_points_miaoli,苗栗縣政府,苗栗縣迄114年6月30日門牌點位維護系統門牌座標資料,擷取 2026-12-08,https://data.gov.tw/dataset/174162,政府資料開放授權條款-第1版
+industry_codes,財政部,稅務行業標準分類,擷取 2026-12-08,https://data.gov.tw/dataset/28483,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

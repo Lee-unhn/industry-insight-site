@@ -1,0 +1,276 @@
+# table: meta
+field,value
+meta.article_no,5
+meta.title,居住人口結構：年齡、性別、戶數
+meta.data_date,2026-12-08
+meta.census_period,113Y12M
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000; 3000
+meta.ring_m,1000; 2000; 3000
+meta.primary_ring,2000
+meta.ring_roles.store,1000
+meta.ring_roles.pop,2000
+meta.ring_roles.access,3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.district_id,taichung_5
+meta.district_name,臺中市豐原區中正路商圈
+ring_area_km2.1000,2.45
+ring_area_km2.2000,8.74
+ring_area_km2.3000,16.42
+rings.1000.area_weighted.population,40308
+rings.1000.area_weighted.households,15363
+rings.1000.area_weighted.male,19326
+rings.1000.area_weighted.female,20983
+rings.1000.area_weighted.sex_ratio,92.1
+rings.1000.area_weighted.avg_household_size,2.62
+rings.1000.area_weighted.minstat_count,286
+rings.1000.area_weighted.age_bands.age_0_14.label,0-14 歲
+rings.1000.area_weighted.age_bands.age_0_14.count,6363
+rings.1000.area_weighted.age_bands.age_0_14.male,3337
+rings.1000.area_weighted.age_bands.age_0_14.female,3026
+rings.1000.area_weighted.age_bands.age_0_14.pct,15.8
+rings.1000.area_weighted.age_bands.age_15_64.label,15-64 歲
+rings.1000.area_weighted.age_bands.age_15_64.count,26250
+rings.1000.area_weighted.age_bands.age_15_64.male,12626
+rings.1000.area_weighted.age_bands.age_15_64.female,13623
+rings.1000.area_weighted.age_bands.age_15_64.pct,65.1
+rings.1000.area_weighted.age_bands.age_65_up.label,65 歲以上
+rings.1000.area_weighted.age_bands.age_65_up.count,7696
+rings.1000.area_weighted.age_bands.age_65_up.male,3363
+rings.1000.area_weighted.age_bands.age_65_up.female,4333
+rings.1000.area_weighted.age_bands.age_65_up.pct,19.1
+rings.1000.centroid.population,40352
+rings.1000.centroid.households,15527
+rings.1000.centroid.male,19367
+rings.1000.centroid.female,20985
+rings.1000.centroid.sex_ratio,92.3
+rings.1000.centroid.avg_household_size,2.6
+rings.1000.centroid.minstat_count,229
+rings.1000.centroid.age_bands.age_0_14.label,0-14 歲
+rings.1000.centroid.age_bands.age_0_14.count,6390
+rings.1000.centroid.age_bands.age_0_14.male,3344
+rings.1000.centroid.age_bands.age_0_14.female,3046
+rings.1000.centroid.age_bands.age_0_14.pct,15.8
+rings.1000.centroid.age_bands.age_15_64.label,15-64 歲
+rings.1000.centroid.age_bands.age_15_64.count,26291
+rings.1000.centroid.age_bands.age_15_64.male,12663
+rings.1000.centroid.age_bands.age_15_64.female,13628
+rings.1000.centroid.age_bands.age_15_64.pct,65.2
+rings.1000.centroid.age_bands.age_65_up.label,65 歲以上
+rings.1000.centroid.age_bands.age_65_up.count,7671
+rings.1000.centroid.age_bands.age_65_up.male,3360
+rings.1000.centroid.age_bands.age_65_up.female,4311
+rings.1000.centroid.age_bands.age_65_up.pct,19
+rings.1000.diff.population_diff,-44
+rings.1000.diff.population_diff_pct,-0.1
+rings.1000.diff.households_diff,-164
+rings.1000.diff.households_diff_pct,-1.1
+rings.2000.area_weighted.population,106853
+rings.2000.area_weighted.households,39439
+rings.2000.area_weighted.male,51801
+rings.2000.area_weighted.female,55053
+rings.2000.area_weighted.sex_ratio,94.1
+rings.2000.area_weighted.avg_household_size,2.71
+rings.2000.area_weighted.minstat_count,717
+rings.2000.area_weighted.age_bands.age_0_14.label,0-14 歲
+rings.2000.area_weighted.age_bands.age_0_14.count,14989
+rings.2000.area_weighted.age_bands.age_0_14.male,7814
+rings.2000.area_weighted.age_bands.age_0_14.female,7175
+rings.2000.area_weighted.age_bands.age_0_14.pct,14
+rings.2000.area_weighted.age_bands.age_15_64.label,15-64 歲
+rings.2000.area_weighted.age_bands.age_15_64.count,72334
+rings.2000.area_weighted.age_bands.age_15_64.male,35336
+rings.2000.area_weighted.age_bands.age_15_64.female,36997
+rings.2000.area_weighted.age_bands.age_15_64.pct,67.7
+rings.2000.area_weighted.age_bands.age_65_up.label,65 歲以上
+rings.2000.area_weighted.age_bands.age_65_up.count,19531
+rings.2000.area_weighted.age_bands.age_65_up.male,8651
+rings.2000.area_weighted.age_bands.age_65_up.female,10880
+rings.2000.area_weighted.age_bands.age_65_up.pct,18.3
+rings.2000.centroid.population,106106
+rings.2000.centroid.households,39147
+rings.2000.centroid.male,51415
+rings.2000.centroid.female,54691
+rings.2000.centroid.sex_ratio,94
+rings.2000.centroid.avg_household_size,2.71
+rings.2000.centroid.minstat_count,608
+rings.2000.centroid.age_bands.age_0_14.label,0-14 歲
+rings.2000.centroid.age_bands.age_0_14.count,14905
+rings.2000.centroid.age_bands.age_0_14.male,7772
+rings.2000.centroid.age_bands.age_0_14.female,7133
+rings.2000.centroid.age_bands.age_0_14.pct,14
+rings.2000.centroid.age_bands.age_15_64.label,15-64 歲
+rings.2000.centroid.age_bands.age_15_64.count,71762
+rings.2000.centroid.age_bands.age_15_64.male,35062
+rings.2000.centroid.age_bands.age_15_64.female,36700
+rings.2000.centroid.age_bands.age_15_64.pct,67.6
+rings.2000.centroid.age_bands.age_65_up.label,65 歲以上
+rings.2000.centroid.age_bands.age_65_up.count,19439
+rings.2000.centroid.age_bands.age_65_up.male,8581
+rings.2000.centroid.age_bands.age_65_up.female,10858
+rings.2000.centroid.age_bands.age_65_up.pct,18.3
+rings.2000.diff.population_diff,747
+rings.2000.diff.population_diff_pct,0.7
+rings.2000.diff.households_diff,292
+rings.2000.diff.households_diff_pct,0.7
+rings.3000.area_weighted.population,146164
+rings.3000.area_weighted.households,53263
+rings.3000.area_weighted.male,71312
+rings.3000.area_weighted.female,74851
+rings.3000.area_weighted.sex_ratio,95.3
+rings.3000.area_weighted.avg_household_size,2.74
+rings.3000.area_weighted.minstat_count,989
+rings.3000.area_weighted.age_bands.age_0_14.label,0-14 歲
+rings.3000.area_weighted.age_bands.age_0_14.count,19210
+rings.3000.area_weighted.age_bands.age_0_14.male,9969
+rings.3000.area_weighted.age_bands.age_0_14.female,9241
+rings.3000.area_weighted.age_bands.age_0_14.pct,13.1
+rings.3000.area_weighted.age_bands.age_15_64.label,15-64 歲
+rings.3000.area_weighted.age_bands.age_15_64.count,100401
+rings.3000.area_weighted.age_bands.age_15_64.male,49526
+rings.3000.area_weighted.age_bands.age_15_64.female,50875
+rings.3000.area_weighted.age_bands.age_15_64.pct,68.7
+rings.3000.area_weighted.age_bands.age_65_up.label,65 歲以上
+rings.3000.area_weighted.age_bands.age_65_up.count,26553
+rings.3000.area_weighted.age_bands.age_65_up.male,11817
+rings.3000.area_weighted.age_bands.age_65_up.female,14735
+rings.3000.area_weighted.age_bands.age_65_up.pct,18.2
+rings.3000.centroid.population,143899
+rings.3000.centroid.households,52495
+rings.3000.centroid.male,70137
+rings.3000.centroid.female,73762
+rings.3000.centroid.sex_ratio,95.1
+rings.3000.centroid.avg_household_size,2.74
+rings.3000.centroid.minstat_count,837
+rings.3000.centroid.age_bands.age_0_14.label,0-14 歲
+rings.3000.centroid.age_bands.age_0_14.count,18969
+rings.3000.centroid.age_bands.age_0_14.male,9852
+rings.3000.centroid.age_bands.age_0_14.female,9117
+rings.3000.centroid.age_bands.age_0_14.pct,13.2
+rings.3000.centroid.age_bands.age_15_64.label,15-64 歲
+rings.3000.centroid.age_bands.age_15_64.count,98795
+rings.3000.centroid.age_bands.age_15_64.male,48698
+rings.3000.centroid.age_bands.age_15_64.female,50097
+rings.3000.centroid.age_bands.age_15_64.pct,68.7
+rings.3000.centroid.age_bands.age_65_up.label,65 歲以上
+rings.3000.centroid.age_bands.age_65_up.count,26135
+rings.3000.centroid.age_bands.age_65_up.male,11587
+rings.3000.centroid.age_bands.age_65_up.female,14548
+rings.3000.centroid.age_bands.age_65_up.pct,18.2
+rings.3000.diff.population_diff,2265
+rings.3000.diff.population_diff_pct,1.6
+rings.3000.diff.households_diff,768
+rings.3000.diff.households_diff_pct,1.5
+districts.city.name,臺中市全市
+districts.city.population,2859409
+districts.city.households,1107585
+districts.city.male,1395920
+districts.city.female,1463489
+districts.city.sex_ratio,95.4
+districts.city.avg_household_size,2.58
+districts.city.minstat_count,17218
+districts.city.age_bands.age_0_14.label,0-14 歲
+districts.city.age_bands.age_0_14.count,372554
+districts.city.age_bands.age_0_14.male,193122
+districts.city.age_bands.age_0_14.female,179432
+districts.city.age_bands.age_0_14.pct,13
+districts.city.age_bands.age_15_64.label,15-64 歲
+districts.city.age_bands.age_15_64.count,2012954
+districts.city.age_bands.age_15_64.male,989848
+districts.city.age_bands.age_15_64.female,1023106
+districts.city.age_bands.age_15_64.pct,70.4
+districts.city.age_bands.age_65_up.label,65 歲以上
+districts.city.age_bands.age_65_up.count,473901
+districts.city.age_bands.age_65_up.male,212950
+districts.city.age_bands.age_65_up.female,260951
+districts.city.age_bands.age_65_up.pct,16.6
+districts.town_66000090.name,豐原區
+districts.town_66000090.population,163059
+districts.town_66000090.households,58403
+districts.town_66000090.male,79993
+districts.town_66000090.female,83066
+districts.town_66000090.sex_ratio,96.3
+districts.town_66000090.avg_household_size,2.79
+districts.town_66000090.minstat_count,979
+districts.town_66000090.age_bands.age_0_14.label,0-14 歲
+districts.town_66000090.age_bands.age_0_14.count,21499
+districts.town_66000090.age_bands.age_0_14.male,11190
+districts.town_66000090.age_bands.age_0_14.female,10309
+districts.town_66000090.age_bands.age_0_14.pct,13.2
+districts.town_66000090.age_bands.age_15_64.label,15-64 歲
+districts.town_66000090.age_bands.age_15_64.count,111601
+districts.town_66000090.age_bands.age_15_64.male,55359
+districts.town_66000090.age_bands.age_15_64.female,56242
+districts.town_66000090.age_bands.age_15_64.pct,68.4
+districts.town_66000090.age_bands.age_65_up.label,65 歲以上
+districts.town_66000090.age_bands.age_65_up.count,29959
+districts.town_66000090.age_bands.age_65_up.male,13444
+districts.town_66000090.age_bands.age_65_up.female,16515
+districts.town_66000090.age_bands.age_65_up.pct,18.4
+age_pyramid.granularity,一級發布區（CODE1）
+age_pyramid.district_label,豐原區（涵蓋豐原區的一級發布區聚合，非 2 公里圈）
+age_pyramid.note,五歲年齡組資料只發布到一級發布區，無法對到距離圈幾何，退回涵蓋豐原區的一級發布區聚合並標明（規格 #3 圖 E）
+age_pyramid.n_code1_areas,477
+age_pyramid.total_population,163059
+method_notes.primary_ring,2000
+method_notes.ring_use.1000,店家分析
+method_notes.ring_use.2000,居住人口
+method_notes.ring_use.3000,可及性參考
+method_notes.area_weighted_method,依每個統計區落在圈內的面積比例，分配人口、戶數、性別與年齡
+method_notes.centroid_method,統計區的代表點落在圈內，就整區算進該圈，不拆分
+method_notes.method_diff_note,兩法人口差距：1 公里圈 -0.1%、2 公里圈 +0.7%、3 公里圈 +1.6%
+method_notes.household_data_caveat,戶數取自同一份人口統計，另以人工抽樣交叉核對
+method_notes.age_pyramid_granularity,一級發布區
+method_notes.age_pyramid_note,五歲年齡組只發布到一級發布區，改用涵蓋豐原區的一級發布區合計
+method_notes.district_prefix_map.中區,A6601
+method_notes.district_prefix_map.北區,A6605
+method_notes.district_prefix_map.北屯區,A6608
+method_notes.district_prefix_map.南區,A6603
+method_notes.district_prefix_map.南屯區,A6607
+method_notes.district_prefix_map.大里區,A6628
+method_notes.district_prefix_map.太平區,A6627
+method_notes.district_prefix_map.東區,A6602
+method_notes.district_prefix_map.潭子區,A6617
+method_notes.district_prefix_map.神岡區,A6616
+method_notes.district_prefix_map.西區,A6604
+method_notes.district_prefix_map.西屯區,A6606
+method_notes.district_prefix_map.豐原區,A6609
+method_notes.data_period,113Y12M
+method_notes.data_version,2026-12-08
+honest_notes,人口與戶數是統計估計，不是逐戶普查的計數。; 面積加權法按交集面積拆分，質心落圈法整區算入或算出。; 年齡金字塔只到一級發布區，改用涵蓋豐原區的合計代表。
+
+# table: meta.centers
+id,name,lat,lon
+center,豐原區中正路商圈,24.24941,120.7203287
+
+# table: age_pyramid.bands
+label,total,male,female
+0-4,5256,2746,2510
+5-9,7881,4113,3768
+10-14,8362,4331,4031
+15-19,7662,3938,3724
+20-24,8961,4658,4303
+25-29,10991,5696,5295
+30-34,11204,5807,5397
+35-39,11209,5713,5496
+40-44,13886,6837,7049
+45-49,13513,6536,6977
+50-54,11081,5331,5750
+55-59,11484,5469,6015
+60-64,11610,5374,6236
+65-69,10768,4962,5806
+70-74,8549,3882,4667
+75-79,4677,2167,2510
+80-84,3143,1366,1777
+85-89,1902,736,1166
+90-94,739,264,475
+95-99,160,59,101
+100+,21,8,13
+
+# table: provenance
+id,agency,dataset,year,url,licence
+segis_pop_taichung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（臺中市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
+segis_age3_taichung,內政部（社會經濟資料服務平臺）,統計區三段年齡組性別人口統計（最小統計區）（臺中市）,擷取 2026-12-08,https://data.gov.tw/dataset/18370,政府資料開放授權條款-第1版
+segis_age5_taichung,內政部（社會經濟資料服務平臺）,統計區五歲年齡組性別人口統計（一級發布區）（臺中市）,擷取 2026-12-08,https://data.gov.tw/dataset/18369,政府資料開放授權條款-第1版

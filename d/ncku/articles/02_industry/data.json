@@ -1,0 +1,955 @@
+{
+  "meta": {
+    "article_no": 2,
+    "title": "業種結構：餐飲／零售細分行業占比",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "ncku",
+    "district_name": "成大商圈"
+  },
+  "scope": {
+    "ring5_total_stores": 3332,
+    "city_total_stores": 135816,
+    "restaurant_count_ring5": 653,
+    "retail_count_ring5": 971,
+    "restaurant_count_city": 17661,
+    "retail_count_city": 34400,
+    "restaurant_pct_of_ring5": 19.6,
+    "retail_pct_of_ring5": 29.1,
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    }
+  },
+  "restaurant_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 450,
+      "pct_of_category": 68.9,
+      "per_1000_stores": 135.05
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 171,
+      "pct_of_category": 26.2,
+      "per_1000_stores": 51.32
+    },
+    {
+      "code": "5612",
+      "name": "餐食攤販",
+      "count": 26,
+      "pct_of_category": 4.0,
+      "per_1000_stores": 7.8
+    },
+    {
+      "code": "5632",
+      "name": "飲料攤販",
+      "count": 5,
+      "pct_of_category": 0.8,
+      "per_1000_stores": 1.5
+    },
+    {
+      "code": "5620",
+      "name": "外燴及團膳承包業",
+      "count": 1,
+      "pct_of_category": 0.2,
+      "per_1000_stores": 0.3
+    }
+  ],
+  "retail_mid_ring5": [
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 160,
+      "pct_of_category": 16.5,
+      "per_1000_stores": 48.02
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 141,
+      "pct_of_category": 14.5,
+      "per_1000_stores": 42.32
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 110,
+      "pct_of_category": 11.3,
+      "per_1000_stores": 33.01
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 51,
+      "pct_of_category": 5.3,
+      "per_1000_stores": 15.31
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 43,
+      "pct_of_category": 4.4,
+      "per_1000_stores": 12.91
+    },
+    {
+      "code": "4719",
+      "name": "其他綜合商品零售業",
+      "count": 34,
+      "pct_of_category": 3.5,
+      "per_1000_stores": 10.2
+    },
+    {
+      "code": "4763",
+      "name": "玩具及娛樂用品零售業",
+      "count": 33,
+      "pct_of_category": 3.4,
+      "per_1000_stores": 9.9
+    },
+    {
+      "code": "4831",
+      "name": "電腦及其週邊設備、軟體零售業",
+      "count": 32,
+      "pct_of_category": 3.3,
+      "per_1000_stores": 9.6
+    },
+    {
+      "code": "4761",
+      "name": "書籍及文具零售業",
+      "count": 31,
+      "pct_of_category": 3.2,
+      "per_1000_stores": 9.3
+    },
+    {
+      "code": "4711",
+      "name": "連鎖便利商店",
+      "count": 27,
+      "pct_of_category": 2.8,
+      "per_1000_stores": 8.1
+    },
+    {
+      "code": "4832",
+      "name": "通訊設備零售業",
+      "count": 25,
+      "pct_of_category": 2.6,
+      "per_1000_stores": 7.5
+    },
+    {
+      "code": "4722",
+      "name": "肉品零售業",
+      "count": 23,
+      "pct_of_category": 2.4,
+      "per_1000_stores": 6.9
+    },
+    {
+      "code": "4739",
+      "name": "其他服飾品零售業",
+      "count": 23,
+      "pct_of_category": 2.4,
+      "per_1000_stores": 6.9
+    },
+    {
+      "code": "4744",
+      "name": "鐘錶及眼鏡零售業",
+      "count": 22,
+      "pct_of_category": 2.3,
+      "per_1000_stores": 6.6
+    },
+    {
+      "code": "4749",
+      "name": "其他家用器具及用品零售業",
+      "count": 20,
+      "pct_of_category": 2.1,
+      "per_1000_stores": 6.0
+    },
+    {
+      "code": "4752",
+      "name": "化粧品零售業",
+      "count": 20,
+      "pct_of_category": 2.1,
+      "per_1000_stores": 6.0
+    },
+    {
+      "code": "4741",
+      "name": "家用電器零售業",
+      "count": 18,
+      "pct_of_category": 1.9,
+      "per_1000_stores": 5.4
+    },
+    {
+      "code": "4721",
+      "name": "蔬果零售業",
+      "count": 17,
+      "pct_of_category": 1.8,
+      "per_1000_stores": 5.1
+    },
+    {
+      "code": "4733",
+      "name": "鞋類零售業",
+      "count": 16,
+      "pct_of_category": 1.6,
+      "per_1000_stores": 4.8
+    },
+    {
+      "code": "4745",
+      "name": "珠寶及貴金屬製品零售業",
+      "count": 16,
+      "pct_of_category": 1.6,
+      "per_1000_stores": 4.8
+    },
+    {
+      "code": "4842",
+      "name": "機車零售業",
+      "count": 15,
+      "pct_of_category": 1.5,
+      "per_1000_stores": 4.5
+    },
+    {
+      "code": "4843",
+      "name": "汽機車零配件及用品零售業",
+      "count": 15,
+      "pct_of_category": 1.5,
+      "per_1000_stores": 4.5
+    },
+    {
+      "code": "4851",
+      "name": "花卉零售業",
+      "count": 15,
+      "pct_of_category": 1.5,
+      "per_1000_stores": 4.5
+    },
+    {
+      "code": "4810",
+      "name": "建材零售業",
+      "count": 9,
+      "pct_of_category": 0.9,
+      "per_1000_stores": 2.7
+    },
+    {
+      "code": "4762",
+      "name": "運動用品及器材零售業",
+      "count": 7,
+      "pct_of_category": 0.7,
+      "per_1000_stores": 2.1
+    },
+    {
+      "code": "4829",
+      "name": "其他燃料及相關產品零售業",
+      "count": 7,
+      "pct_of_category": 0.7,
+      "per_1000_stores": 2.1
+    },
+    {
+      "code": "4712",
+      "name": "百貨公司",
+      "count": 6,
+      "pct_of_category": 0.6,
+      "per_1000_stores": 1.8
+    },
+    {
+      "code": "4723",
+      "name": "水產品零售業",
+      "count": 5,
+      "pct_of_category": 0.5,
+      "per_1000_stores": 1.5
+    },
+    {
+      "code": "4742",
+      "name": "家具零售業",
+      "count": 4,
+      "pct_of_category": 0.4,
+      "per_1000_stores": 1.2
+    },
+    {
+      "code": "4743",
+      "name": "家飾品零售業",
+      "count": 4,
+      "pct_of_category": 0.4,
+      "per_1000_stores": 1.2
+    },
+    {
+      "code": "4872",
+      "name": "直銷業",
+      "count": 4,
+      "pct_of_category": 0.4,
+      "per_1000_stores": 1.2
+    },
+    {
+      "code": "4731",
+      "name": "布疋零售業",
+      "count": 3,
+      "pct_of_category": 0.3,
+      "per_1000_stores": 0.9
+    },
+    {
+      "code": "4833",
+      "name": "視聽設備零售業",
+      "count": 3,
+      "pct_of_category": 0.3,
+      "per_1000_stores": 0.9
+    },
+    {
+      "code": "4853",
+      "name": "中古商品零售業",
+      "count": 3,
+      "pct_of_category": 0.3,
+      "per_1000_stores": 0.9
+    },
+    {
+      "code": "4764",
+      "name": "影音光碟零售業",
+      "count": 2,
+      "pct_of_category": 0.2,
+      "per_1000_stores": 0.6
+    },
+    {
+      "code": "4821",
+      "name": "加油及加氣站",
+      "count": 2,
+      "pct_of_category": 0.2,
+      "per_1000_stores": 0.6
+    },
+    {
+      "code": "4841",
+      "name": "汽車零售業",
+      "count": 2,
+      "pct_of_category": 0.2,
+      "per_1000_stores": 0.6
+    },
+    {
+      "code": "4861",
+      "name": "食品、飲料及菸草製品之零售攤販",
+      "count": 1,
+      "pct_of_category": 0.1,
+      "per_1000_stores": 0.3
+    },
+    {
+      "code": "4862",
+      "name": "紡織品、服裝及鞋類之零售攤販",
+      "count": 1,
+      "pct_of_category": 0.1,
+      "per_1000_stores": 0.3
+    },
+    {
+      "code": "4879",
+      "name": "未分類其他非店面零售業",
+      "count": 1,
+      "pct_of_category": 0.1,
+      "per_1000_stores": 0.3
+    },
+    {
+      "code": "4869",
+      "name": "其他零售攤販",
+      "count": 0,
+      "pct_of_category": 0.0,
+      "per_1000_stores": 0.0
+    }
+  ],
+  "lq": {
+    "threshold_concentrated": 1.3,
+    "threshold_scarce": 0.7,
+    "min_count": 5,
+    "n_not_computed": 14,
+    "restaurant": [
+      {
+        "code": "5632",
+        "name": "飲料攤販",
+        "ring5_count": 5,
+        "city_count": 107,
+        "ring5_share_pct": 0.766,
+        "city_share_pct": 0.606,
+        "lq": 1.26,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "5631",
+        "name": "飲料店",
+        "ring5_count": 171,
+        "city_count": 3875,
+        "ring5_share_pct": 26.187,
+        "city_share_pct": 21.941,
+        "lq": 1.19,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "5611",
+        "name": "餐館",
+        "ring5_count": 450,
+        "city_count": 12126,
+        "ring5_share_pct": 68.913,
+        "city_share_pct": 68.66,
+        "lq": 1.0,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "5612",
+        "name": "餐食攤販",
+        "ring5_count": 26,
+        "city_count": 1245,
+        "ring5_share_pct": 3.982,
+        "city_share_pct": 7.049,
+        "lq": 0.56,
+        "label": "相對稀少"
+      },
+      {
+        "code": "5620",
+        "name": "外燴及團膳承包業",
+        "ring5_count": 1,
+        "city_count": 308,
+        "ring5_share_pct": 0.153,
+        "city_share_pct": 1.744,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      }
+    ],
+    "retail": [
+      {
+        "code": "4732",
+        "name": "服裝及其配件零售業",
+        "ring5_count": 160,
+        "city_count": 1701,
+        "ring5_share_pct": 16.478,
+        "city_share_pct": 4.945,
+        "lq": 3.33,
+        "label": "相對集中"
+      },
+      {
+        "code": "4712",
+        "name": "百貨公司",
+        "ring5_count": 6,
+        "city_count": 65,
+        "ring5_share_pct": 0.618,
+        "city_share_pct": 0.189,
+        "lq": 3.27,
+        "label": "相對集中"
+      },
+      {
+        "code": "4763",
+        "name": "玩具及娛樂用品零售業",
+        "ring5_count": 33,
+        "city_count": 397,
+        "ring5_share_pct": 3.399,
+        "city_share_pct": 1.154,
+        "lq": 2.94,
+        "label": "相對集中"
+      },
+      {
+        "code": "4831",
+        "name": "電腦及其週邊設備、軟體零售業",
+        "ring5_count": 32,
+        "city_count": 407,
+        "ring5_share_pct": 3.296,
+        "city_share_pct": 1.183,
+        "lq": 2.79,
+        "label": "相對集中"
+      },
+      {
+        "code": "4733",
+        "name": "鞋類零售業",
+        "ring5_count": 16,
+        "city_count": 248,
+        "ring5_share_pct": 1.648,
+        "city_share_pct": 0.721,
+        "lq": 2.29,
+        "label": "相對集中"
+      },
+      {
+        "code": "4761",
+        "name": "書籍及文具零售業",
+        "ring5_count": 31,
+        "city_count": 559,
+        "ring5_share_pct": 3.193,
+        "city_share_pct": 1.625,
+        "lq": 1.96,
+        "label": "相對集中"
+      },
+      {
+        "code": "4739",
+        "name": "其他服飾品零售業",
+        "ring5_count": 23,
+        "city_count": 429,
+        "ring5_share_pct": 2.369,
+        "city_share_pct": 1.247,
+        "lq": 1.9,
+        "label": "相對集中"
+      },
+      {
+        "code": "4832",
+        "name": "通訊設備零售業",
+        "ring5_count": 25,
+        "city_count": 554,
+        "ring5_share_pct": 2.575,
+        "city_share_pct": 1.61,
+        "lq": 1.6,
+        "label": "相對集中"
+      },
+      {
+        "code": "4745",
+        "name": "珠寶及貴金屬製品零售業",
+        "ring5_count": 16,
+        "city_count": 365,
+        "ring5_share_pct": 1.648,
+        "city_share_pct": 1.061,
+        "lq": 1.55,
+        "label": "相對集中"
+      },
+      {
+        "code": "4744",
+        "name": "鐘錶及眼鏡零售業",
+        "ring5_count": 22,
+        "city_count": 560,
+        "ring5_share_pct": 2.266,
+        "city_share_pct": 1.628,
+        "lq": 1.39,
+        "label": "相對集中"
+      },
+      {
+        "code": "4722",
+        "name": "肉品零售業",
+        "ring5_count": 23,
+        "city_count": 674,
+        "ring5_share_pct": 2.369,
+        "city_share_pct": 1.959,
+        "lq": 1.21,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4719",
+        "name": "其他綜合商品零售業",
+        "ring5_count": 34,
+        "city_count": 1035,
+        "ring5_share_pct": 3.502,
+        "city_share_pct": 3.009,
+        "lq": 1.16,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4752",
+        "name": "化粧品零售業",
+        "ring5_count": 20,
+        "city_count": 635,
+        "ring5_share_pct": 2.06,
+        "city_share_pct": 1.846,
+        "lq": 1.12,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4842",
+        "name": "機車零售業",
+        "ring5_count": 15,
+        "city_count": 544,
+        "ring5_share_pct": 1.545,
+        "city_share_pct": 1.581,
+        "lq": 0.98,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4851",
+        "name": "花卉零售業",
+        "ring5_count": 15,
+        "city_count": 562,
+        "ring5_share_pct": 1.545,
+        "city_share_pct": 1.634,
+        "lq": 0.95,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4871",
+        "name": "電子購物及郵購業",
+        "ring5_count": 141,
+        "city_count": 5307,
+        "ring5_share_pct": 14.521,
+        "city_share_pct": 15.427,
+        "lq": 0.94,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4751",
+        "name": "藥品及醫療用品零售業",
+        "ring5_count": 43,
+        "city_count": 1646,
+        "ring5_share_pct": 4.428,
+        "city_share_pct": 4.785,
+        "lq": 0.93,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4852",
+        "name": "其他全新商品零售業",
+        "ring5_count": 51,
+        "city_count": 2076,
+        "ring5_share_pct": 5.252,
+        "city_share_pct": 6.035,
+        "lq": 0.87,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4829",
+        "name": "其他燃料及相關產品零售業",
+        "ring5_count": 7,
+        "city_count": 287,
+        "ring5_share_pct": 0.721,
+        "city_share_pct": 0.834,
+        "lq": 0.86,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4762",
+        "name": "運動用品及器材零售業",
+        "ring5_count": 7,
+        "city_count": 309,
+        "ring5_share_pct": 0.721,
+        "city_share_pct": 0.898,
+        "lq": 0.8,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4729",
+        "name": "其他食品、飲料及菸草製品零售業",
+        "ring5_count": 110,
+        "city_count": 5301,
+        "ring5_share_pct": 11.329,
+        "city_share_pct": 15.41,
+        "lq": 0.74,
+        "label": "接近全市平均"
+      },
+      {
+        "code": "4741",
+        "name": "家用電器零售業",
+        "ring5_count": 18,
+        "city_count": 937,
+        "ring5_share_pct": 1.854,
+        "city_share_pct": 2.724,
+        "lq": 0.68,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4711",
+        "name": "連鎖便利商店",
+        "ring5_count": 27,
+        "city_count": 1714,
+        "ring5_share_pct": 2.781,
+        "city_share_pct": 4.983,
+        "lq": 0.56,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4721",
+        "name": "蔬果零售業",
+        "ring5_count": 17,
+        "city_count": 1408,
+        "ring5_share_pct": 1.751,
+        "city_share_pct": 4.093,
+        "lq": 0.43,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4749",
+        "name": "其他家用器具及用品零售業",
+        "ring5_count": 20,
+        "city_count": 1633,
+        "ring5_share_pct": 2.06,
+        "city_share_pct": 4.747,
+        "lq": 0.43,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4843",
+        "name": "汽機車零配件及用品零售業",
+        "ring5_count": 15,
+        "city_count": 1260,
+        "ring5_share_pct": 1.545,
+        "city_share_pct": 3.663,
+        "lq": 0.42,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4810",
+        "name": "建材零售業",
+        "ring5_count": 9,
+        "city_count": 828,
+        "ring5_share_pct": 0.927,
+        "city_share_pct": 2.407,
+        "lq": 0.39,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4723",
+        "name": "水產品零售業",
+        "ring5_count": 5,
+        "city_count": 586,
+        "ring5_share_pct": 0.515,
+        "city_share_pct": 1.703,
+        "lq": 0.3,
+        "label": "相對稀少"
+      },
+      {
+        "code": "4731",
+        "name": "布疋零售業",
+        "ring5_count": 3,
+        "city_count": 171,
+        "ring5_share_pct": 0.309,
+        "city_share_pct": 0.497,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4742",
+        "name": "家具零售業",
+        "ring5_count": 4,
+        "city_count": 358,
+        "ring5_share_pct": 0.412,
+        "city_share_pct": 1.041,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4743",
+        "name": "家飾品零售業",
+        "ring5_count": 4,
+        "city_count": 330,
+        "ring5_share_pct": 0.412,
+        "city_share_pct": 0.959,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4764",
+        "name": "影音光碟零售業",
+        "ring5_count": 2,
+        "city_count": 19,
+        "ring5_share_pct": 0.206,
+        "city_share_pct": 0.055,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4821",
+        "name": "加油及加氣站",
+        "ring5_count": 2,
+        "city_count": 286,
+        "ring5_share_pct": 0.206,
+        "city_share_pct": 0.831,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4833",
+        "name": "視聽設備零售業",
+        "ring5_count": 3,
+        "city_count": 42,
+        "ring5_share_pct": 0.309,
+        "city_share_pct": 0.122,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4841",
+        "name": "汽車零售業",
+        "ring5_count": 2,
+        "city_count": 398,
+        "ring5_share_pct": 0.206,
+        "city_share_pct": 1.157,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4853",
+        "name": "中古商品零售業",
+        "ring5_count": 3,
+        "city_count": 93,
+        "ring5_share_pct": 0.309,
+        "city_share_pct": 0.27,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4861",
+        "name": "食品、飲料及菸草製品之零售攤販",
+        "ring5_count": 1,
+        "city_count": 145,
+        "ring5_share_pct": 0.103,
+        "city_share_pct": 0.422,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4862",
+        "name": "紡織品、服裝及鞋類之零售攤販",
+        "ring5_count": 1,
+        "city_count": 71,
+        "ring5_share_pct": 0.103,
+        "city_share_pct": 0.206,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4869",
+        "name": "其他零售攤販",
+        "ring5_count": 0,
+        "city_count": 97,
+        "ring5_share_pct": 0.0,
+        "city_share_pct": 0.282,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4872",
+        "name": "直銷業",
+        "ring5_count": 4,
+        "city_count": 223,
+        "ring5_share_pct": 0.412,
+        "city_share_pct": 0.648,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      },
+      {
+        "code": "4879",
+        "name": "未分類其他非店面零售業",
+        "ring5_count": 1,
+        "city_count": 140,
+        "ring5_share_pct": 0.103,
+        "city_share_pct": 0.407,
+        "lq": null,
+        "label": "圈內不足 5 家（不計算區位商數）"
+      }
+    ],
+    "most_concentrated": {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "ring5_count": 160,
+      "city_count": 1701,
+      "ring5_share_pct": 16.478,
+      "city_share_pct": 4.945,
+      "lq": 3.33,
+      "label": "相對集中"
+    },
+    "most_scarce": {
+      "code": "4723",
+      "name": "水產品零售業",
+      "ring5_count": 5,
+      "city_count": 586,
+      "ring5_share_pct": 0.515,
+      "city_share_pct": 1.703,
+      "lq": 0.3,
+      "label": "相對稀少"
+    }
+  },
+  "top_ring_compare_restaurant": {
+    "rows": [
+      {
+        "code": "5611",
+        "name": "餐館",
+        "count_1000": 450,
+        "pct_1000": 68.9,
+        "count_2000": 1454,
+        "pct_2000": 67.2,
+        "count_3000": 1796,
+        "pct_3000": 70.9
+      },
+      {
+        "code": "5631",
+        "name": "飲料店",
+        "count_1000": 171,
+        "pct_1000": 26.2,
+        "count_2000": 591,
+        "pct_2000": 27.3,
+        "count_3000": 581,
+        "pct_3000": 22.9
+      },
+      {
+        "code": "5612",
+        "name": "餐食攤販",
+        "count_1000": 26,
+        "pct_1000": 4.0,
+        "count_2000": 98,
+        "pct_2000": 4.5,
+        "count_3000": 119,
+        "pct_3000": 4.7
+      },
+      {
+        "code": "5632",
+        "name": "飲料攤販",
+        "count_1000": 5,
+        "pct_1000": 0.8,
+        "count_2000": 8,
+        "pct_2000": 0.4,
+        "count_3000": 11,
+        "pct_3000": 0.4
+      },
+      {
+        "code": "5620",
+        "name": "外燴及團膳承包業",
+        "count_1000": 1,
+        "pct_1000": 0.2,
+        "count_2000": 14,
+        "pct_2000": 0.6,
+        "count_3000": 26,
+        "pct_3000": 1.0
+      }
+    ],
+    "n_requested": 8,
+    "n_available": 5,
+    "truncated_note": "全市此細類僅 5 種，三圈對照全部列出",
+    "ring_totals": {
+      "1000": 653,
+      "2000": 2165,
+      "3000": 2533
+    }
+  },
+  "honest_notes": [
+    "圈內少於 5 家的細類共 14 種，不計算區位商數",
+    "家數少時，區位商數容易因幾家之差大幅變動",
+    "區位商數比的是業種結構，不代表整體店數多寡"
+  ],
+  "method_notes": {
+    "ring_scope": "細類家數與區位商數用 1 公里圈，三圈對照表另列 2 公里／3 公里圈",
+    "mid_level_definition": "稅務行業標準分類的 4 碼細類",
+    "lq_formula": "區位商數＝細類在 1 公里圈的占比 ÷ 該細類在全市的占比；占比以同大類家數為底",
+    "lq_threshold_concentrated": "區位商數高於 1.3 為「相對集中」",
+    "lq_threshold_scarce": "區位商數低於 0.7 為「相對稀少」",
+    "lq_threshold_normal": "介於 0.7 與 1.3 之間為「接近全市平均」",
+    "lq_min_count": "1 公里圈內少於 5 家的細類不計算區位商數",
+    "top_ring_compare_note": "全市此細類僅 5 種，三圈對照全部列出",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points",
+      "agency": "臺南市政府",
+      "dataset": "臺南市門牌坐標資料-僅供參考",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/120044",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

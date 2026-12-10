@@ -1,0 +1,941 @@
+{
+  "meta": {
+    "article_no": 8,
+    "title": "到達人流：臺鐵、捷運、停車場、單車站",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 3000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "taichung_3",
+    "district_name": "臺中市北區崇德路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "北區崇德路商圈",
+        "lat": 24.1671181,
+        "lon": 120.6808415
+      }
+    ]
+  },
+  "store_counts": {
+    "single": {
+      "1000": 7300,
+      "2000": 14168,
+      "3000": 19900
+    },
+    "cumulative": {
+      "1000": 7300,
+      "2000": 21468,
+      "3000": 41368
+    }
+  },
+  "tra": {
+    "available": true,
+    "station_code": "3280",
+    "station_name": "太原",
+    "station_lat": 24.16449,
+    "station_lon": 120.69988,
+    "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3280／站名 太原／gps=24.16449 120.69988）",
+    "network_distance_m": 2165.3,
+    "straight_distance_m": 1953.4,
+    "data_coverage": {
+      "min_date": "2023-01-01",
+      "max_date": "2026-12-01",
+      "days_count": 1431,
+      "months_count": 48,
+      "years_covered": 4
+    },
+    "yearly": {
+      "2023": {
+        "year": 2023,
+        "avg_in": 2171.0,
+        "avg_out": 2130.7,
+        "days": 365,
+        "complete_year": true
+      },
+      "2024": {
+        "year": 2024,
+        "avg_in": 2357.0,
+        "avg_out": 2323.5,
+        "days": 366,
+        "complete_year": true
+      },
+      "2025": {
+        "year": 2025,
+        "avg_in": 2444.5,
+        "avg_out": 2413.7,
+        "days": 365,
+        "complete_year": true
+      },
+      "2026": {
+        "year": 2026,
+        "avg_in": 2361.2,
+        "avg_out": 2335.0,
+        "days": 335,
+        "complete_year": false
+      }
+    },
+    "weekday_weekend_by_year": {
+      "2023": {
+        "weekday": {
+          "avg_in": 1968.3,
+          "avg_out": 1953.1,
+          "days": 260
+        },
+        "weekend": {
+          "avg_in": 2672.8,
+          "avg_out": 2570.3,
+          "days": 105
+        }
+      },
+      "2024": {
+        "weekday": {
+          "avg_in": 2110.5,
+          "avg_out": 2100.9,
+          "days": 262
+        },
+        "weekend": {
+          "avg_in": 2978.0,
+          "avg_out": 2884.0,
+          "days": 104
+        }
+      },
+      "2025": {
+        "weekday": {
+          "avg_in": 2187.9,
+          "avg_out": 2171.3,
+          "days": 261
+        },
+        "weekend": {
+          "avg_in": 3088.7,
+          "avg_out": 3022.0,
+          "days": 104
+        }
+      },
+      "2026": {
+        "weekday": {
+          "avg_in": 2174.9,
+          "avg_out": 2164.1,
+          "days": 239
+        },
+        "weekend": {
+          "avg_in": 2824.9,
+          "avg_out": 2760.4,
+          "days": 96
+        }
+      }
+    },
+    "monthly_36": {
+      "202312": {
+        "avg_in": 2416.0,
+        "avg_out": 2425.3,
+        "days": 31
+      },
+      "202401": {
+        "avg_in": 2286.6,
+        "avg_out": 2249.8,
+        "days": 31
+      },
+      "202402": {
+        "avg_in": 2383.3,
+        "avg_out": 2359.8,
+        "days": 29
+      },
+      "202403": {
+        "avg_in": 2407.0,
+        "avg_out": 2398.1,
+        "days": 31
+      },
+      "202404": {
+        "avg_in": 2396.9,
+        "avg_out": 2360.3,
+        "days": 30
+      },
+      "202405": {
+        "avg_in": 2344.6,
+        "avg_out": 2322.0,
+        "days": 31
+      },
+      "202406": {
+        "avg_in": 2355.7,
+        "avg_out": 2321.2,
+        "days": 30
+      },
+      "202407": {
+        "avg_in": 2114.2,
+        "avg_out": 2070.5,
+        "days": 31
+      },
+      "202408": {
+        "avg_in": 2348.3,
+        "avg_out": 2301.7,
+        "days": 31
+      },
+      "202409": {
+        "avg_in": 2368.1,
+        "avg_out": 2325.3,
+        "days": 30
+      },
+      "202410": {
+        "avg_in": 2261.5,
+        "avg_out": 2239.2,
+        "days": 31
+      },
+      "202411": {
+        "avg_in": 2500.0,
+        "avg_out": 2452.2,
+        "days": 30
+      },
+      "202412": {
+        "avg_in": 2526.0,
+        "avg_out": 2489.0,
+        "days": 31
+      },
+      "202501": {
+        "avg_in": 2416.1,
+        "avg_out": 2357.6,
+        "days": 31
+      },
+      "202502": {
+        "avg_in": 2495.1,
+        "avg_out": 2454.1,
+        "days": 28
+      },
+      "202503": {
+        "avg_in": 2512.7,
+        "avg_out": 2464.8,
+        "days": 31
+      },
+      "202504": {
+        "avg_in": 2519.3,
+        "avg_out": 2497.8,
+        "days": 30
+      },
+      "202505": {
+        "avg_in": 2492.9,
+        "avg_out": 2476.0,
+        "days": 31
+      },
+      "202506": {
+        "avg_in": 2405.9,
+        "avg_out": 2394.9,
+        "days": 30
+      },
+      "202507": {
+        "avg_in": 2208.6,
+        "avg_out": 2186.2,
+        "days": 31
+      },
+      "202508": {
+        "avg_in": 2393.3,
+        "avg_out": 2357.7,
+        "days": 31
+      },
+      "202509": {
+        "avg_in": 2355.7,
+        "avg_out": 2317.2,
+        "days": 30
+      },
+      "202510": {
+        "avg_in": 2484.9,
+        "avg_out": 2463.0,
+        "days": 31
+      },
+      "202511": {
+        "avg_in": 2525.2,
+        "avg_out": 2497.7,
+        "days": 30
+      },
+      "202512": {
+        "avg_in": 2530.6,
+        "avg_out": 2503.0,
+        "days": 31
+      },
+      "202601": {
+        "avg_in": 2386.8,
+        "avg_out": 2363.7,
+        "days": 31
+      },
+      "202602": {
+        "avg_in": 2465.2,
+        "avg_out": 2449.7,
+        "days": 28
+      },
+      "202603": {
+        "avg_in": 2494.1,
+        "avg_out": 2459.0,
+        "days": 31
+      },
+      "202604": {
+        "avg_in": 2511.1,
+        "avg_out": 2481.6,
+        "days": 30
+      },
+      "202605": {
+        "avg_in": 2490.1,
+        "avg_out": 2464.1,
+        "days": 31
+      },
+      "202606": {
+        "avg_in": 2283.9,
+        "avg_out": 2267.7,
+        "days": 30
+      },
+      "202607": {
+        "avg_in": 2201.5,
+        "avg_out": 2155.7,
+        "days": 31
+      },
+      "202608": {
+        "avg_in": 2335.2,
+        "avg_out": 2295.8,
+        "days": 31
+      },
+      "202609": {
+        "avg_in": 2343.3,
+        "avg_out": 2325.7,
+        "days": 30
+      },
+      "202610": {
+        "avg_in": 2175.7,
+        "avg_out": 2169.8,
+        "days": 31
+      },
+      "202611": {
+        "avg_in": 2307.1,
+        "avg_out": 2275.0,
+        "days": 30
+      }
+    },
+    "monthly_36_range": {
+      "start": "202312",
+      "end": "202611",
+      "count": 36
+    },
+    "rolling12": {
+      "recent": {
+        "start": "202512",
+        "end": "202611",
+        "avg_in": 2376.5,
+        "avg_out": 2350.2,
+        "days": 365
+      },
+      "prior": {
+        "start": "202412",
+        "end": "202511",
+        "avg_in": 2444.2,
+        "avg_out": 2412.5,
+        "days": 365
+      },
+      "ratio_pct": {
+        "avg_in": 97.2,
+        "avg_out": 97.4
+      }
+    },
+    "ytd": {
+      "year": 2026,
+      "avg_in": 2361.2,
+      "avg_out": 2335.0,
+      "days": 335
+    },
+    "distance_to_centers_m": {
+      "center": 2165.3
+    }
+  },
+  "parking": {
+    "available": true,
+    "data_date": "2026-12-08",
+    "note": "各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。",
+    "by_ring": {
+      "single": {
+        "1000": {
+          "facility_count": 22,
+          "spaces": 97,
+          "moto_spaces": 0
+        },
+        "2000": {
+          "facility_count": 70,
+          "spaces": 2146,
+          "moto_spaces": 0
+        },
+        "3000": {
+          "facility_count": 147,
+          "spaces": 4448,
+          "moto_spaces": 0
+        }
+      },
+      "cumulative": {
+        "1000": {
+          "facility_count": 22,
+          "spaces": 97,
+          "moto_spaces": 0
+        },
+        "2000": {
+          "facility_count": 92,
+          "spaces": 2243,
+          "moto_spaces": 0
+        },
+        "3000": {
+          "facility_count": 239,
+          "spaces": 6691,
+          "moto_spaces": 0
+        }
+      }
+    },
+    "density_per_1000_stores": {
+      "facility": {
+        "1000": 3.01,
+        "2000": 4.29,
+        "3000": 5.78
+      }
+    }
+  },
+  "bike": {
+    "available": false,
+    "note": "無公開資料"
+  },
+  "metro": {
+    "available": true,
+    "data_date": "2026-12-08",
+    "year": null,
+    "station_count": 96,
+    "items": [
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 93639
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 101423
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 108261
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 94919
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 101777
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 103148
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 97088
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 103194
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 105221
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 121444
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": null
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 91948
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 110979
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 113685
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 114931
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 105265
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 114991
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 115773
+      },
+      {
+        "name": "文心崇德站",
+        "ring": 1000,
+        "exits": 109969
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 56898
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 61349
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 64131
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 57383
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 61989
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 61941
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 58674
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 62436
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 63440
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 67991
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 58729
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 68507
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 64803
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 69062
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 64101
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 63518
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 64745
+      },
+      {
+        "name": "四維國小站",
+        "ring": 2000,
+        "exits": 64769
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 85876
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 92960
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 98019
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 86995
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 98189
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 98635
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 90346
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 97731
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 100372
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 106335
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": null
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 101890
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 109161
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 102502
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 106277
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 97626
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 107704
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 108544
+      },
+      {
+        "name": "文心中清站",
+        "ring": 2000,
+        "exits": 104971
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 63836
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 68477
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 78405
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 58086
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 67154
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 68419
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 55570
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 61274
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 72384
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 82825
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": null
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 53732
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 77300
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 71927
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 74837
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 67606
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 59970
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 64009
+      },
+      {
+        "name": "文華高中站",
+        "ring": 3000,
+        "exits": 74723
+      }
+    ],
+    "note": "只有出站人次，沒有進站人次"
+  },
+  "bus": {
+    "available": false,
+    "note": "公車站牌座標需申請交通部 TDX 金鑰，無公開資料"
+  },
+  "method_notes": {
+    "tra_note": "最近臺鐵站依路網距離挑，3 公里內才取進出站人數；比較只取完整月。",
+    "tra_partial_months": "2026-12（1 天）",
+    "parking_note": "各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。",
+    "bike_note": "單車站：無公開資料。",
+    "metro_note": "只有出站人次。",
+    "bus_note": "公車站牌：無公開資料。",
+    "isochrone_method": "OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。",
+    "osm_attribution": "底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "無公開資料的項目：公車站牌、單車站。",
+    "停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。",
+    "台鐵人次是整個車站的進站旅客，不是專為本商圈而來。"
+  ],
+  "provenance": [
+    {
+      "id": "tra_stations_meta",
+      "agency": "",
+      "dataset": "臺鐵車站基本資料（全國）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/33425",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "tra",
+      "agency": "國營臺灣鐵路股份有限公司",
+      "dataset": "臺鐵每日各站點進出站人數",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8792",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

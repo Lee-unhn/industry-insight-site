@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "article_no": 8,
+    "title": "到達人流：臺鐵、捷運、停車場、單車站",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 3000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "kaohsiung_1",
+    "district_name": "高雄市新興區六合二路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "新興區六合二路商圈",
+        "lat": 22.6239232,
+        "lon": 120.303277
+      }
+    ]
+  },
+  "store_counts": {
+    "single": {
+      "1000": 8027,
+      "2000": 17490,
+      "3000": 16494
+    },
+    "cumulative": {
+      "1000": 8027,
+      "2000": 25517,
+      "3000": 42011
+    }
+  },
+  "tra": {
+    "available": true,
+    "station_code": "4400",
+    "station_name": "高雄",
+    "station_lat": 22.63946,
+    "station_lon": 120.30292,
+    "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4400／站名 高雄／gps=22.63946 120.30292）",
+    "network_distance_m": 1786.4,
+    "straight_distance_m": 1728.0,
+    "data_coverage": {
+      "min_date": "2023-01-01",
+      "max_date": "2026-12-01",
+      "days_count": 1431,
+      "months_count": 48,
+      "years_covered": 4
+    },
+    "yearly": {
+      "2023": {
+        "year": 2023,
+        "avg_in": 13561.8,
+        "avg_out": 13601.5,
+        "days": 365,
+        "complete_year": true
+      },
+      "2024": {
+        "year": 2024,
+        "avg_in": 15102.2,
+        "avg_out": 15023.9,
+        "days": 366,
+        "complete_year": true
+      },
+      "2025": {
+        "year": 2025,
+        "avg_in": 15951.2,
+        "avg_out": 15869.2,
+        "days": 365,
+        "complete_year": true
+      },
+      "2026": {
+        "year": 2026,
+        "avg_in": 16197.8,
+        "avg_out": 16089.1,
+        "days": 335,
+        "complete_year": false
+      }
+    },
+    "weekday_weekend_by_year": {
+      "2023": {
+        "weekday": {
+          "avg_in": 12351.8,
+          "avg_out": 12503.6,
+          "days": 260
+        },
+        "weekend": {
+          "avg_in": 16558.0,
+          "avg_out": 16320.0,
+          "days": 105
+        }
+      },
+      "2024": {
+        "weekday": {
+          "avg_in": 13677.5,
+          "avg_out": 13722.3,
+          "days": 262
+        },
+        "weekend": {
+          "avg_in": 18691.3,
+          "avg_out": 18303.1,
+          "days": 104
+        }
+      },
+      "2025": {
+        "weekday": {
+          "avg_in": 14494.4,
+          "avg_out": 14532.3,
+          "days": 261
+        },
+        "weekend": {
+          "avg_in": 19607.3,
+          "avg_out": 19224.5,
+          "days": 104
+        }
+      },
+      "2026": {
+        "weekday": {
+          "avg_in": 14908.9,
+          "avg_out": 14899.3,
+          "days": 239
+        },
+        "weekend": {
+          "avg_in": 19406.6,
+          "avg_out": 19051.1,
+          "days": 96
+        }
+      }
+    },
+    "monthly_36": {
+      "202312": {
+        "avg_in": 15504.0,
+        "avg_out": 15670.6,
+        "days": 31
+      },
+      "202401": {
+        "avg_in": 14574.5,
+        "avg_out": 14401.2,
+        "days": 31
+      },
+      "202402": {
+        "avg_in": 16868.5,
+        "avg_out": 16603.5,
+        "days": 29
+      },
+      "202403": {
+        "avg_in": 14938.1,
+        "avg_out": 14967.0,
+        "days": 31
+      },
+      "202404": {
+        "avg_in": 14899.8,
+        "avg_out": 14859.7,
+        "days": 30
+      },
+      "202405": {
+        "avg_in": 14075.7,
+        "avg_out": 13976.3,
+        "days": 31
+      },
+      "202406": {
+        "avg_in": 15045.1,
+        "avg_out": 14974.8,
+        "days": 30
+      },
+      "202407": {
+        "avg_in": 13952.0,
+        "avg_out": 13887.9,
+        "days": 31
+      },
+      "202408": {
+        "avg_in": 15349.2,
+        "avg_out": 15247.8,
+        "days": 31
+      },
+      "202409": {
+        "avg_in": 15162.3,
+        "avg_out": 15109.0,
+        "days": 30
+      },
+      "202410": {
+        "avg_in": 13836.8,
+        "avg_out": 13816.6,
+        "days": 31
+      },
+      "202411": {
+        "avg_in": 15885.5,
+        "avg_out": 15839.0,
+        "days": 30
+      },
+      "202412": {
+        "avg_in": 16771.1,
+        "avg_out": 16728.1,
+        "days": 31
+      },
+      "202501": {
+        "avg_in": 16852.8,
+        "avg_out": 16545.3,
+        "days": 31
+      },
+      "202502": {
+        "avg_in": 16842.6,
+        "avg_out": 16752.8,
+        "days": 28
+      },
+      "202503": {
+        "avg_in": 16221.6,
+        "avg_out": 16103.6,
+        "days": 31
+      },
+      "202504": {
+        "avg_in": 16380.2,
+        "avg_out": 16280.3,
+        "days": 30
+      },
+      "202505": {
+        "avg_in": 16073.2,
+        "avg_out": 16047.6,
+        "days": 31
+      },
+      "202506": {
+        "avg_in": 15216.5,
+        "avg_out": 15162.6,
+        "days": 30
+      },
+      "202507": {
+        "avg_in": 14230.7,
+        "avg_out": 14169.9,
+        "days": 31
+      },
+      "202508": {
+        "avg_in": 15490.0,
+        "avg_out": 15399.7,
+        "days": 31
+      },
+      "202509": {
+        "avg_in": 14828.9,
+        "avg_out": 14747.6,
+        "days": 30
+      },
+      "202510": {
+        "avg_in": 16463.7,
+        "avg_out": 16487.1,
+        "days": 31
+      },
+      "202511": {
+        "avg_in": 15877.4,
+        "avg_out": 15861.0,
+        "days": 30
+      },
+      "202512": {
+        "avg_in": 16974.7,
+        "avg_out": 16913.0,
+        "days": 31
+      },
+      "202601": {
+        "avg_in": 15261.9,
+        "avg_out": 15117.9,
+        "days": 31
+      },
+      "202602": {
+        "avg_in": 17643.6,
+        "avg_out": 17390.1,
+        "days": 28
+      },
+      "202603": {
+        "avg_in": 16096.9,
+        "avg_out": 15999.9,
+        "days": 31
+      },
+      "202604": {
+        "avg_in": 16239.3,
+        "avg_out": 16196.3,
+        "days": 30
+      },
+      "202605": {
+        "avg_in": 16099.0,
+        "avg_out": 16033.2,
+        "days": 31
+      },
+      "202606": {
+        "avg_in": 14646.0,
+        "avg_out": 14617.9,
+        "days": 30
+      },
+      "202607": {
+        "avg_in": 15917.5,
+        "avg_out": 15876.9,
+        "days": 31
+      },
+      "202608": {
+        "avg_in": 15615.2,
+        "avg_out": 15434.4,
+        "days": 31
+      },
+      "202609": {
+        "avg_in": 16376.1,
+        "avg_out": 16202.6,
+        "days": 30
+      },
+      "202610": {
+        "avg_in": 17036.2,
+        "avg_out": 16986.1,
+        "days": 31
+      },
+      "202611": {
+        "avg_in": 17465.8,
+        "avg_out": 17323.1,
+        "days": 30
+      }
+    },
+    "monthly_36_range": {
+      "start": "202312",
+      "end": "202611",
+      "count": 36
+    },
+    "rolling12": {
+      "recent": {
+        "start": "202512",
+        "end": "202611",
+        "avg_in": 16270.9,
+        "avg_out": 16165.3,
+        "days": 365
+      },
+      "prior": {
+        "start": "202412",
+        "end": "202511",
+        "avg_in": 15933.9,
+        "avg_out": 15853.5,
+        "days": 365
+      },
+      "ratio_pct": {
+        "avg_in": 102.1,
+        "avg_out": 102.0
+      }
+    },
+    "ytd": {
+      "year": 2026,
+      "avg_in": 16197.8,
+      "avg_out": 16089.1,
+      "days": 335
+    },
+    "distance_to_centers_m": {
+      "center": 1786.4
+    }
+  },
+  "parking": {
+    "available": true,
+    "data_date": "2026-12-08",
+    "note": "各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。",
+    "by_ring": {
+      "single": {
+        "1000": {
+          "facility_count": 4,
+          "spaces": 673,
+          "moto_spaces": 257
+        },
+        "2000": {
+          "facility_count": 12,
+          "spaces": 5380,
+          "moto_spaces": 1907
+        },
+        "3000": {
+          "facility_count": 20,
+          "spaces": 5679,
+          "moto_spaces": 1210
+        }
+      },
+      "cumulative": {
+        "1000": {
+          "facility_count": 4,
+          "spaces": 673,
+          "moto_spaces": 257
+        },
+        "2000": {
+          "facility_count": 16,
+          "spaces": 6053,
+          "moto_spaces": 2164
+        },
+        "3000": {
+          "facility_count": 36,
+          "spaces": 11732,
+          "moto_spaces": 3374
+        }
+      }
+    },
+    "density_per_1000_stores": {
+      "facility": {
+        "1000": 0.5,
+        "2000": 0.63,
+        "3000": 0.86
+      }
+    }
+  },
+  "bike": {
+    "available": false,
+    "note": "無公開資料"
+  },
+  "metro": {
+    "available": true,
+    "data_date": "2026-12-08",
+    "year": "2025",
+    "station_count": 11,
+    "items": [
+      {
+        "name": "中央公園站",
+        "ring": 1000,
+        "exits": 2936368
+      },
+      {
+        "name": "美麗島站",
+        "ring": 1000,
+        "exits": 3503256
+      },
+      {
+        "name": "三多商圈站",
+        "ring": 2000,
+        "exits": 4145978
+      },
+      {
+        "name": "信義國小站",
+        "ring": 2000,
+        "exits": 1142448
+      },
+      {
+        "name": "市議會站",
+        "ring": 2000,
+        "exits": 1303099
+      },
+      {
+        "name": "文化中心站",
+        "ring": 2000,
+        "exits": 1143580
+      },
+      {
+        "name": "高雄車站",
+        "ring": 2000,
+        "exits": 5522095
+      },
+      {
+        "name": "五塊厝站",
+        "ring": 3000,
+        "exits": 819455
+      },
+      {
+        "name": "後驛站",
+        "ring": 3000,
+        "exits": 2046373
+      },
+      {
+        "name": "獅甲站",
+        "ring": 3000,
+        "exits": 1356236
+      },
+      {
+        "name": "鹽埕埔站",
+        "ring": 3000,
+        "exits": 1574792
+      }
+    ],
+    "note": "只有出站人次，沒有進站人次"
+  },
+  "bus": {
+    "available": false,
+    "note": "公車站牌座標需申請交通部 TDX 金鑰，無公開資料"
+  },
+  "method_notes": {
+    "tra_note": "最近臺鐵站依路網距離挑，3 公里內才取進出站人數；比較只取完整月。",
+    "tra_partial_months": "2026-12（1 天）",
+    "parking_note": "各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。",
+    "bike_note": "單車站：無公開資料。",
+    "metro_note": "只有出站人次。",
+    "bus_note": "公車站牌：無公開資料。",
+    "isochrone_method": "OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。",
+    "osm_attribution": "底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "無公開資料的項目：公車站牌、單車站。",
+    "停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。",
+    "台鐵人次是整個車站的進站旅客，不是專為本商圈而來。"
+  ],
+  "provenance": [
+    {
+      "id": "tra_stations_meta",
+      "agency": "",
+      "dataset": "臺鐵車站基本資料（全國）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/33425",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "tra",
+      "agency": "國營臺灣鐵路股份有限公司",
+      "dataset": "臺鐵每日各站點進出站人數",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8792",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

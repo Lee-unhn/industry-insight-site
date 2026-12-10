@@ -1,0 +1,137 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,西屯區
+meta.city,臺中市
+district_stats.西屯區.n,39
+district_stats.西屯區.tax_units_sum,76141
+district_stats.西屯區.total_income_sum,86333066
+district_stats.西屯區.weighted_mean,1133.9
+district_stats.西屯區.mean_of_median,585.8
+district_stats.西屯區.median_of_median,544
+district_stats.西屯區.q1_of_median,503.5
+district_stats.西屯區.q3_of_median,635.5
+district_stats.西屯區.mean_of_q1,267.6
+district_stats.西屯區.mean_of_q3,1237.2
+district_stats.西屯區.n_raw_including_aggregates,41
+district_stats.西屯區.n_aggregate_rows_excluded,2
+district_stats.ring10.n,39
+district_stats.ring10.tax_units_sum,76141
+district_stats.ring10.total_income_sum,86333066
+district_stats.ring10.weighted_mean,1133.9
+district_stats.ring10.mean_of_median,585.8
+district_stats.ring10.median_of_median,544
+district_stats.ring10.q1_of_median,503.5
+district_stats.ring10.q3_of_median,635.5
+district_stats.ring10.mean_of_q1,267.6
+district_stats.ring10.mean_of_q3,1237.2
+district_stats.ring10.n_raw_including_aggregates,41
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,625
+district_stats.city.tax_units_sum,840205
+district_stats.city.total_income_sum,695530343
+district_stats.city.weighted_mean,827.8
+district_stats.city.mean_of_median,471.5
+district_stats.city.median_of_median,453
+district_stats.city.q1_of_median,412
+district_stats.city.q3_of_median,510
+district_stats.city.mean_of_q1,226.1
+district_stats.city.mean_of_q3,915.9
+district_stats.city.n_raw_including_aggregates,685
+district_stats.city.n_aggregate_rows_excluded,60
+district_stats.city_rest.n,586
+district_stats.city_rest.tax_units_sum,764064
+district_stats.city_rest.total_income_sum,609197277
+district_stats.city_rest.weighted_mean,797.3
+district_stats.city_rest.mean_of_median,463.9
+district_stats.city_rest.median_of_median,449
+district_stats.city_rest.q1_of_median,410
+district_stats.city_rest.q3_of_median,501
+district_stats.city_rest.mean_of_q1,223.3
+district_stats.city_rest.mean_of_q3,894.5
+district_stats.city_rest.n_raw_including_aggregates,644
+district_stats.city_rest.n_aggregate_rows_excluded,58
+ring_coverage.西屯區.n_minstat_areas,993
+ring_coverage.西屯區.total_pop,236652
+ring_coverage.西屯區.pop_in_ring10,87370
+ring_coverage.西屯區.coverage_pct,36.9
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.西屯區.total,144600
+census_occupation.districts.西屯區.農業.n,1088
+census_occupation.districts.西屯區.農業.pct,0.8
+census_occupation.districts.西屯區.工業.n,49080
+census_occupation.districts.西屯區.工業.pct,33.9
+census_occupation.districts.西屯區.服務業.n,94432
+census_occupation.districts.西屯區.服務業.pct,65.3
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 36.9%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+西屯區,臺中市西屯區,惠來里,7284,15710797,2157,1050,406,2504
+西屯區,臺中市西屯區,福林里,3460,4847836,1401,804,338,1742
+西屯區,臺中市西屯區,西墩里,2636,3913506,1485,785,345,1832
+西屯區,臺中市西屯區,龍潭里,396,614427,1552,777,366,2004
+西屯區,臺中市西屯區,潮洋里,2731,3985665,1459,774,315,1687
+西屯區,臺中市西屯區,林厝里,1280,1707017,1334,706,298,1622
+西屯區,臺中市西屯區,永安里,5038,6202702,1231,692,306,1470
+西屯區,臺中市西屯區,福安里,1311,1653788,1261,666,297,1460
+西屯區,臺中市西屯區,上安里,2259,2396482,1061,663,291,1337
+西屯區,臺中市西屯區,西安里,2313,2380002,1029,641,278,1260
+西屯區,臺中市西屯區,福恩里,2081,2256980,1085,630,287,1292
+西屯區,臺中市西屯區,福雅里,2375,2682673,1130,630,292,1346
+西屯區,臺中市西屯區,福瑞里,1161,1129014,972,603,283,1226
+西屯區,臺中市西屯區,至善里,1809,1799317,995,581,268,1223
+西屯區,臺中市西屯區,上石里,2094,1998205,954,574,273,1158
+西屯區,臺中市西屯區,上德里,1624,1472737,907,572,268,1144
+西屯區,臺中市西屯區,何南里,1758,1619438,921,563,263,1153
+西屯區,臺中市西屯區,福聯里,1258,1340151,1065,563,263,1213
+西屯區,臺中市西屯區,何成里,2951,2725144,923,554,256,1152
+西屯區,臺中市西屯區,何德里,1410,1200485,851,544,244,1074
+西屯區,臺中市西屯區,逢福里,2042,1902694,932,541,264,1182
+西屯區,臺中市西屯區,何安里,2019,1877027,930,534,239,1129
+西屯區,臺中市西屯區,西平里,1844,1701637,923,530,235,1168
+西屯區,臺中市西屯區,逢甲里,1806,1608884,891,526,242,1077
+西屯區,臺中市西屯區,福中里,1258,1036918,824,519,246,945
+西屯區,臺中市西屯區,港尾里,1827,1592373,872,518,246,1040
+西屯區,臺中市西屯區,大河里,1392,1359766,977,515,257,1042
+西屯區,臺中市西屯區,何福里,1569,1310541,835,513,238,1032
+西屯區,臺中市西屯區,何仁里,2263,1943615,859,510,235,1040
+西屯區,臺中市西屯區,何源里,2431,1994774,821,497,234,992
+西屯區,臺中市西屯區,大鵬里,1605,1234278,769,493,224,968
+西屯區,臺中市西屯區,鵬程里,814,619732,761,493,228,919
+西屯區,臺中市西屯區,大石里,689,511655,743,491,235,1012
+西屯區,臺中市西屯區,廣福里,710,545343,768,476,219,953
+西屯區,臺中市西屯區,協和里,1673,1355124,810,475,236,988
+西屯區,臺中市西屯區,福和里,1600,1375148,859,472,234,969
+西屯區,臺中市西屯區,何明里,1283,1022335,797,467,245,950
+西屯區,臺中市西屯區,何厝里,1132,905559,800,460,235,975
+西屯區,臺中市西屯區,大福里,955,799297,837,445,207,972
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_taichung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（臺中市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

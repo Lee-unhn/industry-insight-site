@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "鳳山區瑞隆路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "kaohsiung_3",
+    "district_name": "高雄市鳳山區瑞隆路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "鳳山區瑞隆路商圈",
+        "lat": 22.5998888,
+        "lon": 120.3303431
+      }
+    ]
+  },
+  "join": {
+    "total_count": 197625,
+    "matched_count": 183194,
+    "unmatched_count": 14431,
+    "join_rate_pct": 92.7,
+    "unmatched_pct": 7.3
+  },
+  "ring_area_km2": {
+    "1000": 2.617507,
+    "2000": 8.671412,
+    "3000": 18.984059
+  },
+  "store_counts": {
+    "single": {
+      "1000": 4555,
+      "2000": 6024,
+      "3000": 10154
+    },
+    "cumulative": {
+      "1000": 4555,
+      "2000": 10579,
+      "3000": 20733
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 4555,
+        "restaurant": 726,
+        "retail": 1234,
+        "restaurant_pct": 15.9,
+        "retail_pct": 27.1
+      },
+      "2000": {
+        "total": 6024,
+        "restaurant": 553,
+        "retail": 1470,
+        "restaurant_pct": 9.2,
+        "retail_pct": 24.4
+      },
+      "3000": {
+        "total": 10154,
+        "restaurant": 1137,
+        "retail": 2428,
+        "restaurant_pct": 11.2,
+        "retail_pct": 23.9
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 4555,
+        "restaurant": 726,
+        "retail": 1234,
+        "restaurant_pct": 15.9,
+        "retail_pct": 27.1
+      },
+      "2000": {
+        "total": 10579,
+        "restaurant": 1279,
+        "retail": 2704,
+        "restaurant_pct": 12.1,
+        "retail_pct": 25.6
+      },
+      "3000": {
+        "total": 20733,
+        "restaurant": 2416,
+        "retail": 5132,
+        "restaurant_pct": 11.7,
+        "retail_pct": 24.8
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 517
+    },
+    {
+      "code": "4340",
+      "name": "建物完工裝修工程業",
+      "count": 237
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 225
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 206
+    },
+    {
+      "code": "4331",
+      "name": "機電、電信及電路設備安裝業",
+      "count": 139
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 128
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 125
+    },
+    {
+      "code": "4390",
+      "name": "其他專門營造業",
+      "count": 87
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 79
+    },
+    {
+      "code": "4332",
+      "name": "冷凍、空調及管道工程業",
+      "count": 76
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 69
+    },
+    {
+      "code": "5612",
+      "name": "餐食攤販",
+      "count": 69
+    }
+  ],
+  "density": {
+    "ring5_store_count": 4555,
+    "ring5_area_km2": 2.617507,
+    "ring5_density_per_km2": 1740.2,
+    "city_store_count": 197625,
+    "city_area_km2": 2998.49,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 65.91,
+    "density_ratio_vs_city": 26.4
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 4555,
+      "公司": {
+        "count": 245,
+        "pct": 5.4
+      },
+      "有限公司": {
+        "count": 1122,
+        "pct": 24.6
+      },
+      "獨資": {
+        "count": 2977,
+        "pct": 65.4
+      },
+      "其他": {
+        "count": 211,
+        "pct": 4.6
+      }
+    },
+    "2000": {
+      "total": 6024,
+      "公司": {
+        "count": 398,
+        "pct": 6.6
+      },
+      "有限公司": {
+        "count": 1994,
+        "pct": 33.1
+      },
+      "獨資": {
+        "count": 3411,
+        "pct": 56.6
+      },
+      "其他": {
+        "count": 221,
+        "pct": 3.7
+      }
+    },
+    "3000": {
+      "total": 10154,
+      "公司": {
+        "count": 1073,
+        "pct": 10.6
+      },
+      "有限公司": {
+        "count": 3365,
+        "pct": 33.1
+      },
+      "獨資": {
+        "count": 5267,
+        "pct": 51.9
+      },
+      "其他": {
+        "count": 449,
+        "pct": 4.4
+      }
+    }
+  },
+  "honest_notes": [
+    "全市 197,625 家中有 14,431 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對高雄市門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 92.7,
+    "unmatched_pct": 7.3,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_kaohsiung",
+      "agency": "高雄市政府",
+      "dataset": "高雄市115年門牌坐標資料-TWD97",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/177859",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

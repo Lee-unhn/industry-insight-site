@@ -1,0 +1,125 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,朴子市
+meta.city,嘉義縣
+district_stats.朴子市.n,27
+district_stats.朴子市.tax_units_sum,9638
+district_stats.朴子市.total_income_sum,7219943
+district_stats.朴子市.weighted_mean,749.1
+district_stats.朴子市.mean_of_median,476.7
+district_stats.朴子市.median_of_median,453
+district_stats.朴子市.q1_of_median,405
+district_stats.朴子市.q3_of_median,521.5
+district_stats.朴子市.mean_of_q1,241.6
+district_stats.朴子市.mean_of_q3,842.7
+district_stats.朴子市.n_raw_including_aggregates,29
+district_stats.朴子市.n_aggregate_rows_excluded,2
+district_stats.ring10.n,27
+district_stats.ring10.tax_units_sum,9638
+district_stats.ring10.total_income_sum,7219943
+district_stats.ring10.weighted_mean,749.1
+district_stats.ring10.mean_of_median,476.7
+district_stats.ring10.median_of_median,453
+district_stats.ring10.q1_of_median,405
+district_stats.ring10.q3_of_median,521.5
+district_stats.ring10.mean_of_q1,241.6
+district_stats.ring10.mean_of_q3,842.7
+district_stats.ring10.n_raw_including_aggregates,29
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,357
+district_stats.city.tax_units_sum,104112
+district_stats.city.total_income_sum,67941756
+district_stats.city.weighted_mean,652.6
+district_stats.city.mean_of_median,438.7
+district_stats.city.median_of_median,435
+district_stats.city.q1_of_median,400
+district_stats.city.q3_of_median,471
+district_stats.city.mean_of_q1,220.4
+district_stats.city.mean_of_q3,786.2
+district_stats.city.n_raw_including_aggregates,395
+district_stats.city.n_aggregate_rows_excluded,38
+district_stats.city_rest.n,330
+district_stats.city_rest.tax_units_sum,94474
+district_stats.city_rest.total_income_sum,60721813
+district_stats.city_rest.weighted_mean,642.7
+district_stats.city_rest.mean_of_median,435.6
+district_stats.city_rest.median_of_median,434
+district_stats.city_rest.q1_of_median,398.2
+district_stats.city_rest.q3_of_median,467.8
+district_stats.city_rest.mean_of_q1,218.7
+district_stats.city_rest.mean_of_q3,781.6
+district_stats.city_rest.n_raw_including_aggregates,366
+district_stats.city_rest.n_aggregate_rows_excluded,36
+ring_coverage.朴子市.n_minstat_areas,424
+ring_coverage.朴子市.total_pop,40382
+ring_coverage.朴子市.pop_in_ring10,19910
+ring_coverage.朴子市.coverage_pct,49.3
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.朴子市.total,18733
+census_occupation.districts.朴子市.農業.n,3463
+census_occupation.districts.朴子市.農業.pct,18.5
+census_occupation.districts.朴子市.工業.n,4618
+census_occupation.districts.朴子市.工業.pct,24.7
+census_occupation.districts.朴子市.服務業.n,10652
+census_occupation.districts.朴子市.服務業.pct,56.9
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 49.3%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+朴子市,嘉義縣朴子市,仁和里,859,1116437,1300,926,496,1406
+朴子市,嘉義縣朴子市,大葛里,900,772741,859,605,280,1129
+朴子市,嘉義縣朴子市,文化里,521,376942,723,543,290,937
+朴子市,嘉義縣朴子市,竹圍里,1383,1007476,728,538,243,950
+朴子市,嘉義縣朴子市,開元里,99,68354,690,531,220,842
+朴子市,嘉義縣朴子市,博厚里,269,206087,766,528,250,1046
+朴子市,嘉義縣朴子市,安福里,538,394942,734,523,258,961
+朴子市,嘉義縣朴子市,平和里,756,558427,739,520,266,979
+朴子市,嘉義縣朴子市,順安里,35,19938,570,503,325,692
+朴子市,嘉義縣朴子市,双溪里,126,87933,698,489,290,837
+朴子市,嘉義縣朴子市,德興里,222,150498,678,488,205,818
+朴子市,嘉義縣朴子市,內厝里,292,196131,672,485,237,853
+朴子市,嘉義縣朴子市,大鄉里,912,608187,667,470,243,852
+朴子市,嘉義縣朴子市,順天里,163,110312,677,453,200,894
+朴子市,嘉義縣朴子市,永和里,694,437123,630,438,219,811
+朴子市,嘉義縣朴子市,松華里,209,138881,665,436,248,824
+朴子市,嘉義縣朴子市,中正里,160,114809,718,431,211,810
+朴子市,嘉義縣朴子市,溪口里,143,72368,506,410,190,653
+朴子市,嘉義縣朴子市,崁後里,111,64633,582,409,241,661
+朴子市,嘉義縣朴子市,崁前里,140,84070,601,407,205,702
+朴子市,嘉義縣朴子市,德家里,145,74612,515,403,225,628
+朴子市,嘉義縣朴子市,新庄里,156,88813,569,403,194,757
+朴子市,嘉義縣朴子市,竹村里,274,174463,637,401,212,770
+朴子市,嘉義縣朴子市,佳禾里,161,83042,516,397,181,611
+朴子市,嘉義縣朴子市,梅華里,164,96138,586,389,181,769
+朴子市,嘉義縣朴子市,南竹里,68,41823,615,385,200,855
+朴子市,嘉義縣朴子市,新寮里,138,74763,542,360,213,705
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_chiayi_county,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（嘉義縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

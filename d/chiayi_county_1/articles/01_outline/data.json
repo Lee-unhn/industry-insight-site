@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "朴子市海通路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "chiayi_county_1",
+    "district_name": "嘉義縣朴子市海通路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "朴子市海通路商圈",
+        "lat": 23.4641149,
+        "lon": 120.2452838
+      }
+    ]
+  },
+  "join": {
+    "total_count": 25737,
+    "matched_count": 23873,
+    "unmatched_count": 1864,
+    "join_rate_pct": 92.8,
+    "unmatched_pct": 7.2
+  },
+  "ring_area_km2": {
+    "1000": 2.30422,
+    "2000": 5.465402,
+    "3000": 10.934343
+  },
+  "store_counts": {
+    "single": {
+      "1000": 1550,
+      "2000": 215,
+      "3000": 306
+    },
+    "cumulative": {
+      "1000": 1550,
+      "2000": 1765,
+      "3000": 2071
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 1550,
+        "restaurant": 284,
+        "retail": 578,
+        "restaurant_pct": 18.3,
+        "retail_pct": 37.3
+      },
+      "2000": {
+        "total": 215,
+        "restaurant": 8,
+        "retail": 49,
+        "restaurant_pct": 3.7,
+        "retail_pct": 22.8
+      },
+      "3000": {
+        "total": 306,
+        "restaurant": 15,
+        "retail": 60,
+        "restaurant_pct": 4.9,
+        "retail_pct": 19.6
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 1550,
+        "restaurant": 284,
+        "retail": 578,
+        "restaurant_pct": 18.3,
+        "retail_pct": 37.3
+      },
+      "2000": {
+        "total": 1765,
+        "restaurant": 292,
+        "retail": 627,
+        "restaurant_pct": 16.5,
+        "retail_pct": 35.5
+      },
+      "3000": {
+        "total": 2071,
+        "restaurant": 307,
+        "retail": 687,
+        "restaurant_pct": 14.8,
+        "retail_pct": 33.2
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 185
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 80
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 64
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 61
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 58
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 48
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 44
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 42
+    },
+    {
+      "code": "4331",
+      "name": "機電、電信及電路設備安裝業",
+      "count": 32
+    },
+    {
+      "code": "5612",
+      "name": "餐食攤販",
+      "count": 31
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 28
+    },
+    {
+      "code": "9324",
+      "name": "遊戲場",
+      "count": 24
+    }
+  ],
+  "density": {
+    "ring5_store_count": 1550,
+    "ring5_area_km2": 2.30422,
+    "ring5_density_per_km2": 672.7,
+    "city_store_count": 25737,
+    "city_area_km2": 1952.75,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 13.18,
+    "density_ratio_vs_city": 51.0
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 1550,
+      "公司": {
+        "count": 81,
+        "pct": 5.2
+      },
+      "有限公司": {
+        "count": 167,
+        "pct": 10.8
+      },
+      "獨資": {
+        "count": 1217,
+        "pct": 78.5
+      },
+      "其他": {
+        "count": 85,
+        "pct": 5.5
+      }
+    },
+    "2000": {
+      "total": 215,
+      "公司": {
+        "count": 23,
+        "pct": 10.7
+      },
+      "有限公司": {
+        "count": 50,
+        "pct": 23.3
+      },
+      "獨資": {
+        "count": 127,
+        "pct": 59.1
+      },
+      "其他": {
+        "count": 15,
+        "pct": 7.0
+      }
+    },
+    "3000": {
+      "total": 306,
+      "公司": {
+        "count": 16,
+        "pct": 5.2
+      },
+      "有限公司": {
+        "count": 56,
+        "pct": 18.3
+      },
+      "獨資": {
+        "count": 216,
+        "pct": 70.6
+      },
+      "其他": {
+        "count": 18,
+        "pct": 5.9
+      }
+    }
+  },
+  "honest_notes": [
+    "全縣 25,737 家中有 1,864 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對嘉義縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 92.8,
+    "unmatched_pct": 7.2,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_chiayi_county",
+      "agency": "嘉義縣政府",
+      "dataset": "嘉義縣門牌位置",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/172873",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

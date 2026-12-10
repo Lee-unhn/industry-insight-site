@@ -1,0 +1,957 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "彰化市"
+    ],
+    "city": "彰化縣"
+  },
+  "villages": [
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "下廍里",
+      "tax_units": 1865,
+      "total_income": 1760113,
+      "mean": 944,
+      "median": 578,
+      "q1": 268,
+      "q3": 1139
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "忠孝里",
+      "tax_units": 439,
+      "total_income": 415123,
+      "mean": 946,
+      "median": 557,
+      "q1": 257,
+      "q3": 1162
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "光華里",
+      "tax_units": 263,
+      "total_income": 246747,
+      "mean": 938,
+      "median": 556,
+      "q1": 233,
+      "q3": 1215
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "光復里",
+      "tax_units": 237,
+      "total_income": 256235,
+      "mean": 1081,
+      "median": 553,
+      "q1": 213,
+      "q3": 1220
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "向陽里",
+      "tax_units": 2150,
+      "total_income": 2053234,
+      "mean": 955,
+      "median": 550,
+      "q1": 249,
+      "q3": 1119
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "阿夷里",
+      "tax_units": 3117,
+      "total_income": 2520216,
+      "mean": 809,
+      "median": 548,
+      "q1": 251,
+      "q3": 1031
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "民生里",
+      "tax_units": 464,
+      "total_income": 458737,
+      "mean": 989,
+      "median": 541,
+      "q1": 249,
+      "q3": 1112
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "延平里",
+      "tax_units": 3488,
+      "total_income": 3117331,
+      "mean": 894,
+      "median": 539,
+      "q1": 253,
+      "q3": 1074
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "西勢里",
+      "tax_units": 1383,
+      "total_income": 1164230,
+      "mean": 842,
+      "median": 538,
+      "q1": 248,
+      "q3": 1107
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "信義里",
+      "tax_units": 257,
+      "total_income": 242446,
+      "mean": 943,
+      "median": 535,
+      "q1": 229,
+      "q3": 1151
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "西興里",
+      "tax_units": 1187,
+      "total_income": 979511,
+      "mean": 825,
+      "median": 535,
+      "q1": 230,
+      "q3": 1030
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "延和里",
+      "tax_units": 1877,
+      "total_income": 1698304,
+      "mean": 905,
+      "median": 528,
+      "q1": 250,
+      "q3": 1070
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "新興里",
+      "tax_units": 1898,
+      "total_income": 1583247,
+      "mean": 834,
+      "median": 528,
+      "q1": 243,
+      "q3": 1048
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "建寶里",
+      "tax_units": 761,
+      "total_income": 607010,
+      "mean": 798,
+      "median": 527,
+      "q1": 219,
+      "q3": 1025
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "永福里",
+      "tax_units": 291,
+      "total_income": 264615,
+      "mean": 909,
+      "median": 526,
+      "q1": 232,
+      "q3": 1165
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "長樂里",
+      "tax_units": 326,
+      "total_income": 295232,
+      "mean": 906,
+      "median": 524,
+      "q1": 218,
+      "q3": 1000
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "興北里",
+      "tax_units": 588,
+      "total_income": 447845,
+      "mean": 762,
+      "median": 522,
+      "q1": 262,
+      "q3": 963
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "大同里",
+      "tax_units": 320,
+      "total_income": 252889,
+      "mean": 790,
+      "median": 522,
+      "q1": 246,
+      "q3": 993
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "卦山里",
+      "tax_units": 857,
+      "total_income": 714389,
+      "mean": 834,
+      "median": 518,
+      "q1": 242,
+      "q3": 1038
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "陽明里",
+      "tax_units": 588,
+      "total_income": 492572,
+      "mean": 838,
+      "median": 515,
+      "q1": 236,
+      "q3": 1015
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "成功里",
+      "tax_units": 549,
+      "total_income": 472491,
+      "mean": 861,
+      "median": 512,
+      "q1": 230,
+      "q3": 1043
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "忠權里",
+      "tax_units": 1144,
+      "total_income": 937553,
+      "mean": 820,
+      "median": 511,
+      "q1": 243,
+      "q3": 1008
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "南瑶里",
+      "tax_units": 2851,
+      "total_income": 2383170,
+      "mean": 836,
+      "median": 509,
+      "q1": 229,
+      "q3": 1007
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "光南里",
+      "tax_units": 510,
+      "total_income": 485202,
+      "mean": 951,
+      "median": 509,
+      "q1": 247,
+      "q3": 1045
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "西安里",
+      "tax_units": 954,
+      "total_income": 749603,
+      "mean": 786,
+      "median": 506,
+      "q1": 232,
+      "q3": 944
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "龍山里",
+      "tax_units": 680,
+      "total_income": 575320,
+      "mean": 846,
+      "median": 503,
+      "q1": 223,
+      "q3": 1083
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "新華里",
+      "tax_units": 525,
+      "total_income": 402518,
+      "mean": 767,
+      "median": 500,
+      "q1": 230,
+      "q3": 1009
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "介壽里",
+      "tax_units": 744,
+      "total_income": 563335,
+      "mean": 757,
+      "median": 493,
+      "q1": 240,
+      "q3": 978
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "中山里",
+      "tax_units": 248,
+      "total_income": 206065,
+      "mean": 831,
+      "median": 491,
+      "q1": 261,
+      "q3": 1182
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "崙平里",
+      "tax_units": 1832,
+      "total_income": 1385693,
+      "mean": 756,
+      "median": 488,
+      "q1": 221,
+      "q3": 978
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "富貴里",
+      "tax_units": 276,
+      "total_income": 220079,
+      "mean": 797,
+      "median": 488,
+      "q1": 226,
+      "q3": 966
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "萬安里",
+      "tax_units": 1331,
+      "total_income": 1033463,
+      "mean": 776,
+      "median": 484,
+      "q1": 237,
+      "q3": 971
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "南興里",
+      "tax_units": 2994,
+      "total_income": 2334262,
+      "mean": 780,
+      "median": 484,
+      "q1": 243,
+      "q3": 982
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "東興里",
+      "tax_units": 564,
+      "total_income": 527221,
+      "mean": 935,
+      "median": 483,
+      "q1": 210,
+      "q3": 1004
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "茄南里",
+      "tax_units": 1016,
+      "total_income": 760579,
+      "mean": 749,
+      "median": 477,
+      "q1": 227,
+      "q3": 857
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "安溪里",
+      "tax_units": 638,
+      "total_income": 421260,
+      "mean": 660,
+      "median": 476,
+      "q1": 236,
+      "q3": 846
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "華陽里",
+      "tax_units": 549,
+      "total_income": 435377,
+      "mean": 793,
+      "median": 473,
+      "q1": 211,
+      "q3": 896
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "華北里",
+      "tax_units": 509,
+      "total_income": 359271,
+      "mean": 706,
+      "median": 472,
+      "q1": 229,
+      "q3": 895
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "福安里",
+      "tax_units": 393,
+      "total_income": 299134,
+      "mean": 761,
+      "median": 472,
+      "q1": 245,
+      "q3": 934
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "和調里",
+      "tax_units": 914,
+      "total_income": 696996,
+      "mean": 763,
+      "median": 466,
+      "q1": 217,
+      "q3": 917
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "復興里",
+      "tax_units": 1421,
+      "total_income": 971982,
+      "mean": 684,
+      "median": 456,
+      "q1": 211,
+      "q3": 859
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "彰安里",
+      "tax_units": 997,
+      "total_income": 831227,
+      "mean": 834,
+      "median": 452,
+      "q1": 214,
+      "q3": 941
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "平和里",
+      "tax_units": 1592,
+      "total_income": 1205941,
+      "mean": 758,
+      "median": 452,
+      "q1": 226,
+      "q3": 956
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "萬壽里",
+      "tax_units": 250,
+      "total_income": 202793,
+      "mean": 811,
+      "median": 451,
+      "q1": 255,
+      "q3": 945
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "竹中里",
+      "tax_units": 518,
+      "total_income": 357891,
+      "mean": 691,
+      "median": 450,
+      "q1": 238,
+      "q3": 917
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "香山里",
+      "tax_units": 1180,
+      "total_income": 848898,
+      "mean": 719,
+      "median": 450,
+      "q1": 214,
+      "q3": 857
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "中央里",
+      "tax_units": 252,
+      "total_income": 176808,
+      "mean": 702,
+      "median": 448,
+      "q1": 209,
+      "q3": 931
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "東芳里",
+      "tax_units": 1145,
+      "total_income": 791913,
+      "mean": 692,
+      "median": 447,
+      "q1": 227,
+      "q3": 854
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "莿桐里",
+      "tax_units": 1104,
+      "total_income": 792820,
+      "mean": 718,
+      "median": 446,
+      "q1": 224,
+      "q3": 850
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "快官里",
+      "tax_units": 365,
+      "total_income": 288361,
+      "mean": 790,
+      "median": 443,
+      "q1": 185,
+      "q3": 850
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "大竹里",
+      "tax_units": 1111,
+      "total_income": 771452,
+      "mean": 694,
+      "median": 442,
+      "q1": 217,
+      "q3": 846
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "五權里",
+      "tax_units": 1461,
+      "total_income": 1021124,
+      "mean": 699,
+      "median": 440,
+      "q1": 215,
+      "q3": 888
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "田中里",
+      "tax_units": 261,
+      "total_income": 164695,
+      "mean": 631,
+      "median": 439,
+      "q1": 227,
+      "q3": 775
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "南美里",
+      "tax_units": 661,
+      "total_income": 452254,
+      "mean": 684,
+      "median": 438,
+      "q1": 205,
+      "q3": 811
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "中庄里",
+      "tax_units": 792,
+      "total_income": 547630,
+      "mean": 691,
+      "median": 428,
+      "q1": 207,
+      "q3": 869
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "文化里",
+      "tax_units": 386,
+      "total_income": 293289,
+      "mean": 760,
+      "median": 427,
+      "q1": 210,
+      "q3": 862
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "永生里",
+      "tax_units": 380,
+      "total_income": 286512,
+      "mean": 754,
+      "median": 426,
+      "q1": 224,
+      "q3": 834
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "福山里",
+      "tax_units": 2151,
+      "total_income": 1400634,
+      "mean": 651,
+      "median": 424,
+      "q1": 208,
+      "q3": 805
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "中正里",
+      "tax_units": 473,
+      "total_income": 398574,
+      "mean": 843,
+      "median": 422,
+      "q1": 214,
+      "q3": 1034
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "牛埔里",
+      "tax_units": 980,
+      "total_income": 610550,
+      "mean": 623,
+      "median": 422,
+      "q1": 220,
+      "q3": 759
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "民權里",
+      "tax_units": 325,
+      "total_income": 230163,
+      "mean": 708,
+      "median": 421,
+      "q1": 196,
+      "q3": 868
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "茄苳里",
+      "tax_units": 290,
+      "total_income": 182085,
+      "mean": 628,
+      "median": 415,
+      "q1": 210,
+      "q3": 794
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "國聖里",
+      "tax_units": 873,
+      "total_income": 581020,
+      "mean": 666,
+      "median": 412,
+      "q1": 208,
+      "q3": 783
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "磚磘里",
+      "tax_units": 1113,
+      "total_income": 729429,
+      "mean": 655,
+      "median": 411,
+      "q1": 197,
+      "q3": 807
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "古夷里",
+      "tax_units": 770,
+      "total_income": 439925,
+      "mean": 571,
+      "median": 408,
+      "q1": 187,
+      "q3": 762
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "桃源里",
+      "tax_units": 672,
+      "total_income": 463419,
+      "mean": 690,
+      "median": 396,
+      "q1": 187,
+      "q3": 741
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "竹巷里",
+      "tax_units": 248,
+      "total_income": 134337,
+      "mean": 542,
+      "median": 392,
+      "q1": 209,
+      "q3": 688
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "石牌里",
+      "tax_units": 288,
+      "total_income": 171924,
+      "mean": 597,
+      "median": 384,
+      "q1": 228,
+      "q3": 741
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "台鳳里",
+      "tax_units": 1400,
+      "total_income": 829453,
+      "mean": 592,
+      "median": 383,
+      "q1": 204,
+      "q3": 749
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "南安里",
+      "tax_units": 703,
+      "total_income": 390137,
+      "mean": 555,
+      "median": 379,
+      "q1": 173,
+      "q3": 663
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "寶廍里",
+      "tax_units": 382,
+      "total_income": 240042,
+      "mean": 628,
+      "median": 366,
+      "q1": 184,
+      "q3": 804
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "福田里",
+      "tax_units": 387,
+      "total_income": 219856,
+      "mean": 568,
+      "median": 355,
+      "q1": 171,
+      "q3": 696
+    },
+    {
+      "district": "彰化市",
+      "district_full": "彰化縣彰化市",
+      "name": "三村里",
+      "tax_units": 353,
+      "total_income": 223572,
+      "mean": 633,
+      "median": 353,
+      "q1": 166,
+      "q3": 692
+    }
+  ],
+  "district_stats": {
+    "彰化市": {
+      "n": 73,
+      "tax_units_sum": 66861,
+      "total_income_sum": 52069328,
+      "weighted_mean": 778.8,
+      "mean_of_median": 471.4,
+      "median_of_median": 473.0,
+      "q1_of_median": 428.0,
+      "q3_of_median": 518.0,
+      "mean_of_q1": 223.8,
+      "mean_of_q3": 937.7,
+      "n_raw_including_aggregates": 75,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 73,
+      "tax_units_sum": 66861,
+      "total_income_sum": 52069328,
+      "weighted_mean": 778.8,
+      "mean_of_median": 471.4,
+      "median_of_median": 473.0,
+      "q1_of_median": 428.0,
+      "q3_of_median": 518.0,
+      "mean_of_q1": 223.8,
+      "mean_of_q3": 937.7,
+      "n_raw_including_aggregates": 75,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 591,
+      "tax_units_sum": 322182,
+      "total_income_sum": 219581985,
+      "weighted_mean": 681.5,
+      "mean_of_median": 426.9,
+      "median_of_median": 421.0,
+      "q1_of_median": 392.0,
+      "q3_of_median": 455.0,
+      "mean_of_q1": 210.8,
+      "mean_of_q3": 788.1,
+      "n_raw_including_aggregates": 645,
+      "n_aggregate_rows_excluded": 54
+    },
+    "city_rest": {
+      "n": 518,
+      "tax_units_sum": 255321,
+      "total_income_sum": 167512657,
+      "weighted_mean": 656.1,
+      "mean_of_median": 420.6,
+      "median_of_median": 414.0,
+      "q1_of_median": 389.2,
+      "q3_of_median": 446.8,
+      "mean_of_q1": 209.0,
+      "mean_of_q3": 767.0,
+      "n_raw_including_aggregates": 570,
+      "n_aggregate_rows_excluded": 52
+    }
+  },
+  "ring_coverage": {
+    "彰化市": {
+      "n_minstat_areas": 1391,
+      "total_pop": 223698,
+      "pop_in_ring10": 101502,
+      "coverage_pct": 45.4
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "彰化市": {
+        "total": 107967,
+        "農業": {
+          "n": 1516,
+          "pct": 1.4
+        },
+        "工業": {
+          "n": 46144,
+          "pct": 42.7
+        },
+        "服務業": {
+          "n": 60307,
+          "pct": 55.9
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 45.4%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_changhua",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（彰化縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

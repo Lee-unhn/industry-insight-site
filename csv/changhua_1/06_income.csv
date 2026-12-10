@@ -1,0 +1,139 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,員林市
+meta.city,彰化縣
+district_stats.員林市.n,41
+district_stats.員林市.tax_units_sum,34408
+district_stats.員林市.total_income_sum,26061735
+district_stats.員林市.weighted_mean,757.4
+district_stats.員林市.mean_of_median,470
+district_stats.員林市.median_of_median,461
+district_stats.員林市.q1_of_median,425
+district_stats.員林市.q3_of_median,509
+district_stats.員林市.mean_of_q1,229.5
+district_stats.員林市.mean_of_q3,899.3
+district_stats.員林市.n_raw_including_aggregates,43
+district_stats.員林市.n_aggregate_rows_excluded,2
+district_stats.ring10.n,41
+district_stats.ring10.tax_units_sum,34408
+district_stats.ring10.total_income_sum,26061735
+district_stats.ring10.weighted_mean,757.4
+district_stats.ring10.mean_of_median,470
+district_stats.ring10.median_of_median,461
+district_stats.ring10.q1_of_median,425
+district_stats.ring10.q3_of_median,509
+district_stats.ring10.mean_of_q1,229.5
+district_stats.ring10.mean_of_q3,899.3
+district_stats.ring10.n_raw_including_aggregates,43
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,591
+district_stats.city.tax_units_sum,322182
+district_stats.city.total_income_sum,219581985
+district_stats.city.weighted_mean,681.5
+district_stats.city.mean_of_median,426.9
+district_stats.city.median_of_median,421
+district_stats.city.q1_of_median,392
+district_stats.city.q3_of_median,455
+district_stats.city.mean_of_q1,210.8
+district_stats.city.mean_of_q3,788.1
+district_stats.city.n_raw_including_aggregates,645
+district_stats.city.n_aggregate_rows_excluded,54
+district_stats.city_rest.n,550
+district_stats.city_rest.tax_units_sum,287774
+district_stats.city_rest.total_income_sum,193520250
+district_stats.city_rest.weighted_mean,672.5
+district_stats.city_rest.mean_of_median,423.7
+district_stats.city_rest.median_of_median,419
+district_stats.city_rest.q1_of_median,391
+district_stats.city_rest.q3_of_median,451.8
+district_stats.city_rest.mean_of_q1,209.5
+district_stats.city_rest.mean_of_q3,779.8
+district_stats.city_rest.n_raw_including_aggregates,602
+district_stats.city_rest.n_aggregate_rows_excluded,52
+ring_coverage.員林市.n_minstat_areas,599
+ring_coverage.員林市.total_pop,122592
+ring_coverage.員林市.pop_in_ring10,77840
+ring_coverage.員林市.coverage_pct,63.5
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.員林市.total,54362
+census_occupation.districts.員林市.農業.n,1864
+census_occupation.districts.員林市.農業.pct,3.4
+census_occupation.districts.員林市.工業.n,20331
+census_occupation.districts.員林市.工業.pct,37.4
+census_occupation.districts.員林市.服務業.n,32167
+census_occupation.districts.員林市.服務業.pct,59.2
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 63.5%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+員林市,彰化縣員林市,三信里,890,894278,1005,589,259,1168
+員林市,彰化縣員林市,仁美里,827,743316,899,573,269,1142
+員林市,彰化縣員林市,三多里,1141,1266967,1110,571,264,1140
+員林市,彰化縣員林市,中山里,184,157264,855,562,323,1042
+員林市,彰化縣員林市,三條里,1026,925620,902,560,269,1132
+員林市,彰化縣員林市,南平里,2142,1808524,844,556,269,1092
+員林市,彰化縣員林市,新興里,229,207229,905,556,265,1121
+員林市,彰化縣員林市,三愛里,1127,897995,797,543,253,1010
+員林市,彰化縣員林市,溝皂里,987,754353,764,531,262,1006
+員林市,彰化縣員林市,三和里,2227,1866364,838,526,253,1033
+員林市,彰化縣員林市,仁愛里,504,451003,895,509,251,1180
+員林市,彰化縣員林市,忠孝里,784,615641,785,507,217,1014
+員林市,彰化縣員林市,三橋里,1024,799622,781,501,257,963
+員林市,彰化縣員林市,南興里,1628,1225803,753,500,251,929
+員林市,彰化縣員林市,萬年里,1305,1033750,792,499,234,977
+員林市,彰化縣員林市,東和里,301,227833,757,496,230,988
+員林市,彰化縣員林市,中正里,1032,849212,823,492,241,943
+員林市,彰化縣員林市,中央里,632,460396,728,487,227,862
+員林市,彰化縣員林市,惠來里,2010,1521251,757,487,237,932
+員林市,彰化縣員林市,大饒里,1119,814844,728,483,241,910
+員林市,彰化縣員林市,新生里,1446,1085095,750,461,220,916
+員林市,彰化縣員林市,源潭里,502,349222,696,455,238,909
+員林市,彰化縣員林市,三義里,867,593868,685,447,215,825
+員林市,彰化縣員林市,中東里,497,324994,654,446,215,762
+員林市,彰化縣員林市,民生里,783,515417,658,441,210,806
+員林市,彰化縣員林市,浮圳里,662,423674,640,439,214,825
+員林市,彰化縣員林市,光明里,241,165507,687,435,215,748
+員林市,彰化縣員林市,振興里,782,454277,581,432,222,729
+員林市,彰化縣員林市,和平里,953,667504,700,432,221,871
+員林市,彰化縣員林市,黎明里,545,403477,740,425,218,872
+員林市,彰化縣員林市,大埔里,623,357692,574,425,207,746
+員林市,彰化縣員林市,崙雅里,697,447144,642,425,209,810
+員林市,彰化縣員林市,西東里,559,347752,622,424,212,800
+員林市,彰化縣員林市,出水里,491,326174,664,413,199,721
+員林市,彰化縣員林市,林厝里,800,470857,589,412,205,730
+員林市,彰化縣員林市,東北里,652,371618,570,400,194,760
+員林市,彰化縣員林市,湖水里,294,187544,638,384,166,790
+員林市,彰化縣員林市,鎮興里,528,288956,547,379,209,703
+員林市,彰化縣員林市,大明里,690,388318,563,375,181,709
+員林市,彰化縣員林市,大峯里,178,89217,501,354,171,600
+員林市,彰化縣員林市,南東里,499,282163,565,340,195,654
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_changhua,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（彰化縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

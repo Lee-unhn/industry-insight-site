@@ -1,0 +1,2177 @@
+{
+  "meta": {
+    "article_no": 9,
+    "title": "店面租金與不動產：實價登錄",
+    "data_date": "2026-12-08",
+    "sale_data_date": "2026-12-08",
+    "addr_points_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "season_note": "內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 58.2% 落在民國 115 年",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "map_ring": 3000,
+    "layer_short": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈（累計）",
+      "dist_east": "北區",
+      "city": "臺中市全市"
+    },
+    "layer_tag_label": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈",
+      "ring15": "3 公里圈",
+      "dist_east": "北區（圈外）",
+      "other": "其他行政區"
+    },
+    "sparse_ring_layers": [
+      "ring5"
+    ]
+  },
+  "layers": {
+    "ring5": "1 公里圈（單圈，店家分析核心圈）",
+    "ring10": "2 公里圈（累計 1 公里＋2 公里，與篇①一致）",
+    "dist_east": "北區（全區，鄉鎮市區欄直接篩選，不需地址落點）",
+    "city": "臺中市（全市，鄉鎮市區欄直接篩選，不需地址落點）"
+  },
+  "rent_shop": {
+    "ring5": {
+      "n": 2,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 13,
+      "stats_available": true,
+      "n_valid_price": 13,
+      "per_ping": {
+        "median": 1163.6,
+        "q1": 882.6,
+        "q3": 1352.1
+      },
+      "total": {
+        "median": 32000.0
+      },
+      "area_ping": {
+        "median": 25.99
+      }
+    },
+    "dist_east": {
+      "n": 12,
+      "stats_available": true,
+      "n_valid_price": 12,
+      "per_ping": {
+        "median": 1191.7,
+        "q1": 772.7,
+        "q3": 1391.7
+      },
+      "total": {
+        "median": 36500.0
+      },
+      "area_ping": {
+        "median": 43.7
+      }
+    },
+    "city": {
+      "n": 103,
+      "stats_available": true,
+      "n_valid_price": 103,
+      "per_ping": {
+        "median": 1011.6,
+        "q1": 732.2,
+        "q3": 1512.4
+      },
+      "total": {
+        "median": 36000.0
+      },
+      "area_ping": {
+        "median": 40.85
+      }
+    }
+  },
+  "sale_shop": {
+    "ring5": {
+      "n": 12,
+      "stats_available": true,
+      "n_valid_price": 12,
+      "per_ping": {
+        "median": 256882.6,
+        "q1": 226024.8,
+        "q3": 275513.2
+      },
+      "total": {
+        "median": 6715000.0
+      },
+      "area_ping": {
+        "median": 22.33
+      }
+    },
+    "ring10": {
+      "n": 27,
+      "stats_available": true,
+      "n_valid_price": 25,
+      "per_ping": {
+        "median": 241514.0,
+        "q1": 172687.6,
+        "q3": 278158.7
+      },
+      "total": {
+        "median": 8000000.0
+      },
+      "area_ping": {
+        "median": 27.32
+      }
+    },
+    "dist_east": {
+      "n": 22,
+      "stats_available": true,
+      "n_valid_price": 22,
+      "per_ping": {
+        "median": 191069.4,
+        "q1": 150562.0,
+        "q3": 261076.8
+      },
+      "total": {
+        "median": 10050000.0
+      },
+      "area_ping": {
+        "median": 40.65
+      }
+    },
+    "city": {
+      "n": 194,
+      "stats_available": true,
+      "n_valid_price": 189,
+      "per_ping": {
+        "median": 284082.6,
+        "q1": 209924.0,
+        "q3": 433289.2
+      },
+      "total": {
+        "median": 12165000.0
+      },
+      "area_ping": {
+        "median": 39.86
+      }
+    }
+  },
+  "rent_residential": {
+    "ring5": {
+      "n": 496,
+      "stats_available": true,
+      "per_ping_median": 758.7
+    },
+    "ring10": {
+      "n": 1178,
+      "stats_available": true,
+      "per_ping_median": 757.0
+    },
+    "dist_east": {
+      "n": 910,
+      "stats_available": true,
+      "per_ping_median": 757.0
+    },
+    "city": {
+      "n": 8735,
+      "stats_available": true,
+      "per_ping_median": 710.7
+    }
+  },
+  "join_stats": {
+    "rent_all": {
+      "total_count": 9028,
+      "matched_count": 8834,
+      "unmatched_count": 194,
+      "join_rate_pct": 97.9,
+      "unmatched_pct": 2.1
+    },
+    "sale_all": {
+      "total_count": 10692,
+      "matched_count": 7894,
+      "unmatched_count": 2798,
+      "join_rate_pct": 73.8,
+      "unmatched_pct": 26.2
+    },
+    "rent_shop": {
+      "total_count": 103,
+      "matched_count": 99,
+      "unmatched_count": 4,
+      "join_rate_pct": 96.1,
+      "unmatched_pct": 3.9
+    },
+    "sale_shop": {
+      "total_count": 194,
+      "matched_count": 189,
+      "unmatched_count": 5,
+      "join_rate_pct": 97.4,
+      "unmatched_pct": 2.6
+    }
+  },
+  "scatter_rent_shop": [
+    {
+      "per_ping": 1133.9,
+      "area_ping": 50.14,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1081.0,
+      "area_ping": 12.03,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 932.2,
+      "area_ping": 15.03,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 750.4,
+      "area_ping": 59.86,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1510.7,
+      "area_ping": 25.59,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 2267.8,
+      "area_ping": 33.07,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 826.4,
+      "area_ping": 27.87,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1107.4,
+      "area_ping": 39.78,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1246.3,
+      "area_ping": 22.45,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1712.4,
+      "area_ping": 24.52,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1150.4,
+      "area_ping": 30.89,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1345.5,
+      "area_ping": 25.99,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 724.0,
+      "area_ping": 60.81,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 3282.6,
+      "area_ping": 9.6,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 3279.3,
+      "area_ping": 3.2,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 492.6,
+      "area_ping": 58.31,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 624.8,
+      "area_ping": 38.61,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 671.1,
+      "area_ping": 43.12,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 829.8,
+      "area_ping": 56.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 588.4,
+      "area_ping": 71.27,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1375.2,
+      "area_ping": 13.69,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 843.0,
+      "area_ping": 51.1,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1163.6,
+      "area_ping": 44.62,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 651.2,
+      "area_ping": 58.45,
+      "layer_tag": "dist_east"
+    },
+    {
+      "per_ping": 1352.1,
+      "area_ping": 51.8,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 1795.0,
+      "area_ping": 75.17,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1514.0,
+      "area_ping": 12.55,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 671.1,
+      "area_ping": 126.81,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 522.3,
+      "area_ping": 76.38,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 3137.2,
+      "area_ping": 47.81,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 552.1,
+      "area_ping": 76.28,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 879.3,
+      "area_ping": 39.85,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 909.1,
+      "area_ping": 14.28,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1811.6,
+      "area_ping": 16.56,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 4201.7,
+      "area_ping": 68.73,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 677.7,
+      "area_ping": 89.84,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 628.1,
+      "area_ping": 66.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1262.8,
+      "area_ping": 47.7,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 886.0,
+      "area_ping": 33.81,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 558.7,
+      "area_ping": 116.22,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1606.6,
+      "area_ping": 15.69,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 3233.1,
+      "area_ping": 92.78,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 1682.6,
+      "area_ping": 17.82,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1021.5,
+      "area_ping": 41.11,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 766.9,
+      "area_ping": 46.6,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1011.6,
+      "area_ping": 18.81,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 1735.5,
+      "area_ping": 40.85,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1018.2,
+      "area_ping": 44.15,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1553.7,
+      "area_ping": 108.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 555.4,
+      "area_ping": 32.43,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1933.9,
+      "area_ping": 12.95,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 2214.9,
+      "area_ping": 29.34,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 429.8,
+      "area_ping": 74.29,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 882.6,
+      "area_ping": 36.31,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 647.9,
+      "area_ping": 30.82,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 852.9,
+      "area_ping": 41.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 624.8,
+      "area_ping": 71.84,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1047.9,
+      "area_ping": 157.53,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 714.0,
+      "area_ping": 63.11,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1229.8,
+      "area_ping": 24.4,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 727.3,
+      "area_ping": 65.85,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 975.2,
+      "area_ping": 25.66,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1358.7,
+      "area_ping": 11.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 2039.7,
+      "area_ping": 9.8,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 905.8,
+      "area_ping": 42.99,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1150.4,
+      "area_ping": 200.8,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 829.8,
+      "area_ping": 101.4,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1461.2,
+      "area_ping": 21.9,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 750.4,
+      "area_ping": 53.31,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1114.0,
+      "area_ping": 14.8,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 2601.7,
+      "area_ping": 19.67,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 991.7,
+      "area_ping": 18.15,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 968.6,
+      "area_ping": 54.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 694.2,
+      "area_ping": 43.13,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1081.0,
+      "area_ping": 16.64,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1209.9,
+      "area_ping": 22.51,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 800.0,
+      "area_ping": 37.47,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 849.6,
+      "area_ping": 21.74,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 667.8,
+      "area_ping": 14.97,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1884.3,
+      "area_ping": 74.32,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 720.7,
+      "area_ping": 83.25,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 790.1,
+      "area_ping": 44.29,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 1732.2,
+      "area_ping": 323.12,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 614.9,
+      "area_ping": 45.6,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1256.2,
+      "area_ping": 15.13,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 717.4,
+      "area_ping": 33.49,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 790.1,
+      "area_ping": 49.42,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 952.1,
+      "area_ping": 41.97,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 343.8,
+      "area_ping": 43.57,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 730.6,
+      "area_ping": 20.51,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1117.4,
+      "area_ping": 17.46,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1008.3,
+      "area_ping": 52.64,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 2505.8,
+      "area_ping": 17.95,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1834.7,
+      "area_ping": 43.62,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1127.3,
+      "area_ping": 19.54,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 2125.6,
+      "area_ping": 51.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 743.8,
+      "area_ping": 60.51,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1365.3,
+      "area_ping": 24.2,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1712.4,
+      "area_ping": 29.45,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 733.9,
+      "area_ping": 20.49,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 2975.2,
+      "area_ping": 77.29,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 581.8,
+      "area_ping": 34.45,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1983.5,
+      "area_ping": 18.15,
+      "layer_tag": "other"
+    }
+  ],
+  "scatter_sale_shop": [
+    {
+      "per_ping": 353233.0,
+      "area_ping": 8.21,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 691738.8,
+      "area_ping": 13.73,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 208109.1,
+      "area_ping": 32.58,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 211299.2,
+      "area_ping": 9.47,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 292386.8,
+      "area_ping": 54.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 410234.7,
+      "area_ping": 11.13,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 370753.7,
+      "area_ping": 15.16,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 277702.5,
+      "area_ping": 18.0,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 120962.0,
+      "area_ping": 26.87,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 278158.7,
+      "area_ping": 17.44,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 319662.8,
+      "area_ping": 25.65,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 264638.0,
+      "area_ping": 20.59,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 182538.8,
+      "area_ping": 10.96,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 373067.8,
+      "area_ping": 77.2,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 470485.9,
+      "area_ping": 8.08,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 203193.4,
+      "area_ping": 59.06,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 820442.9,
+      "area_ping": 50.61,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 462690.9,
+      "area_ping": 10.01,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 796330.5,
+      "area_ping": 69.07,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 144958.7,
+      "area_ping": 195.09,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 198033.1,
+      "area_ping": 80.79,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 273811.6,
+      "area_ping": 36.45,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 284082.6,
+      "area_ping": 55.62,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 255362.0,
+      "area_ping": 6.46,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 240641.3,
+      "area_ping": 31.17,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 328856.2,
+      "area_ping": 12.77,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 177937.2,
+      "area_ping": 49.46,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 358439.7,
+      "area_ping": 30.69,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 936039.6,
+      "area_ping": 19.23,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 334852.9,
+      "area_ping": 31.36,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 382409.9,
+      "area_ping": 32.37,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 209924.0,
+      "area_ping": 43.97,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 517705.8,
+      "area_ping": 42.5,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 209613.2,
+      "area_ping": 57.25,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 381385.1,
+      "area_ping": 14.68,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 442337.2,
+      "area_ping": 32.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 462538.8,
+      "area_ping": 7.35,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 228409.9,
+      "area_ping": 61.73,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 241514.0,
+      "area_ping": 107.58,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 213411.6,
+      "area_ping": 47.8,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 333871.1,
+      "area_ping": 59.24,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 414562.0,
+      "area_ping": 39.82,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 204776.9,
+      "area_ping": 71.2,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 529533.9,
+      "area_ping": 32.82,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 239924.0,
+      "area_ping": 95.03,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 233272.7,
+      "area_ping": 68.59,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 409213.2,
+      "area_ping": 59.02,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 274631.4,
+      "area_ping": 36.23,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 102489.3,
+      "area_ping": 5.37,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 418783.5,
+      "area_ping": 44.06,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 203044.6,
+      "area_ping": 38.91,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 116700.8,
+      "area_ping": 4.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 223319.0,
+      "area_ping": 223.9,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 114565.3,
+      "area_ping": 261.86,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 194737.2,
+      "area_ping": 29.58,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 184337.2,
+      "area_ping": 8.95,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 150562.0,
+      "area_ping": 10.63,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 150562.0,
+      "area_ping": 10.63,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 154115.7,
+      "area_ping": 38.93,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 103011.6,
+      "area_ping": 5.34,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 161031.4,
+      "area_ping": 90.05,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 239170.2,
+      "area_ping": 42.98,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 416122.3,
+      "area_ping": 60.8,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 792449.6,
+      "area_ping": 31.55,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 718231.4,
+      "area_ping": 41.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 129464.5,
+      "area_ping": 92.69,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 397385.1,
+      "area_ping": 42.78,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 283051.2,
+      "area_ping": 42.4,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 296287.6,
+      "area_ping": 32.4,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 358935.5,
+      "area_ping": 30.65,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 209937.2,
+      "area_ping": 42.87,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 443173.5,
+      "area_ping": 34.98,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 343097.5,
+      "area_ping": 42.5,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 45722.3,
+      "area_ping": 283.01,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 45722.3,
+      "area_ping": 283.01,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 390340.5,
+      "area_ping": 25.62,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 139005.0,
+      "area_ping": 51.8,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 141887.6,
+      "area_ping": 114.03,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 219715.7,
+      "area_ping": 25.85,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 205652.9,
+      "area_ping": 39.14,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 260218.2,
+      "area_ping": 12.72,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 95345.5,
+      "area_ping": 132.0,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 315365.3,
+      "area_ping": 16.17,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 238512.4,
+      "area_ping": 10.48,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 521504.1,
+      "area_ping": 34.01,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 449457.8,
+      "area_ping": 27.32,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 227385.1,
+      "area_ping": 52.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 287719.0,
+      "area_ping": 36.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 223828.1,
+      "area_ping": 17.42,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 279583.5,
+      "area_ping": 8.94,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 269576.8,
+      "area_ping": 25.97,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 224366.9,
+      "area_ping": 36.32,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 263216.5,
+      "area_ping": 102.58,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 42899.2,
+      "area_ping": 85.25,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 175411.6,
+      "area_ping": 14.42,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 224099.2,
+      "area_ping": 46.68,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 111504.1,
+      "area_ping": 117.3,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 516528.9,
+      "area_ping": 14.52,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 42700.8,
+      "area_ping": 54.57,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 255553.7,
+      "area_ping": 17.65,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 67788.4,
+      "area_ping": 140.14,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 412191.7,
+      "area_ping": 38.82,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 198043.0,
+      "area_ping": 9.85,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 744042.9,
+      "area_ping": 13.44,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 392773.5,
+      "area_ping": 36.92,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 556661.1,
+      "area_ping": 28.38,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 581814.9,
+      "area_ping": 84.22,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 296585.1,
+      "area_ping": 19.15,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 86016.5,
+      "area_ping": 94.17,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 82879.3,
+      "area_ping": 9.65,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 509444.6,
+      "area_ping": 39.26,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 170819.8,
+      "area_ping": 38.05,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 323854.5,
+      "area_ping": 89.89,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 270985.1,
+      "area_ping": 44.47,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 346373.5,
+      "area_ping": 37.1,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 415864.4,
+      "area_ping": 91.38,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 296638.0,
+      "area_ping": 17.53,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 168152.1,
+      "area_ping": 30.21,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 184105.8,
+      "area_ping": 141.88,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 179375.2,
+      "area_ping": 34.01,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 534396.7,
+      "area_ping": 44.16,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 554376.8,
+      "area_ping": 93.8,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 371295.9,
+      "area_ping": 16.16,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 353993.4,
+      "area_ping": 41.47,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 345914.0,
+      "area_ping": 43.88,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 229947.1,
+      "area_ping": 94.63,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 288019.8,
+      "area_ping": 23.26,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 533692.5,
+      "area_ping": 247.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 353537.2,
+      "area_ping": 33.89,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 252915.7,
+      "area_ping": 229.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 316092.6,
+      "area_ping": 18.98,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 266333.9,
+      "area_ping": 39.89,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 180006.6,
+      "area_ping": 12.33,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 227887.6,
+      "area_ping": 76.79,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 305851.2,
+      "area_ping": 15.53,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 253547.1,
+      "area_ping": 12.42,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 263586.8,
+      "area_ping": 12.33,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 148681.0,
+      "area_ping": 251.55,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 281124.0,
+      "area_ping": 64.63,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 402545.4,
+      "area_ping": 26.93,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 244390.1,
+      "area_ping": 18.41,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 172687.6,
+      "area_ping": 34.75,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 182287.6,
+      "area_ping": 43.89,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 224353.7,
+      "area_ping": 61.51,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 280115.7,
+      "area_ping": 72.11,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 250056.2,
+      "area_ping": 79.18,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 221821.5,
+      "area_ping": 55.68,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 158251.2,
+      "area_ping": 121.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 316674.4,
+      "area_ping": 62.21,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 408396.7,
+      "area_ping": 31.34,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 526819.8,
+      "area_ping": 68.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 190357.0,
+      "area_ping": 116.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 465209.9,
+      "area_ping": 85.98,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 326882.6,
+      "area_ping": 26.25,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 379847.9,
+      "area_ping": 53.97,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 460317.3,
+      "area_ping": 28.24,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 260872.7,
+      "area_ping": 117.22,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 334310.7,
+      "area_ping": 34.04,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 218059.5,
+      "area_ping": 43.57,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 280006.6,
+      "area_ping": 16.67,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 328962.0,
+      "area_ping": 16.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 500238.0,
+      "area_ping": 42.95,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 207930.6,
+      "area_ping": 67.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 138862.8,
+      "area_ping": 57.61,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 539305.8,
+      "area_ping": 61.19,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 500072.7,
+      "area_ping": 43.3,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 235355.4,
+      "area_ping": 154.24,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 457150.4,
+      "area_ping": 35.66,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 244218.2,
+      "area_ping": 73.7,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 4061004.8,
+      "area_ping": 13.27,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 312915.7,
+      "area_ping": 40.15,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 530363.6,
+      "area_ping": 38.34,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1065600.0,
+      "area_ping": 36.38,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 790204.9,
+      "area_ping": 31.42,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 608985.1,
+      "area_ping": 42.36,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 477762.0,
+      "area_ping": 60.7,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 900046.2,
+      "area_ping": 58.7,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 764919.0,
+      "area_ping": 60.35,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1004042.9,
+      "area_ping": 122.54,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 438565.3,
+      "area_ping": 68.67,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 447087.6,
+      "area_ping": 45.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 777097.5,
+      "area_ping": 84.57,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 503633.0,
+      "area_ping": 31.54,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 433289.2,
+      "area_ping": 45.34,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 423881.0,
+      "area_ping": 48.76,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 533190.1,
+      "area_ping": 55.04,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 567593.4,
+      "area_ping": 52.08,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 464700.8,
+      "area_ping": 42.91,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 440105.8,
+      "area_ping": 44.51,
+      "layer_tag": "other"
+    }
+  ],
+  "map_points": [
+    {
+      "type": "rent",
+      "lon": 120.65507,
+      "lat": 24.16148,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.65705,
+      "lat": 24.15697,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.66589,
+      "lat": 24.1615,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.66591,
+      "lat": 24.15518,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.66884,
+      "lat": 24.16332,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.66887,
+      "lat": 24.15248,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.6698,
+      "lat": 24.17325,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.66987,
+      "lat": 24.14797,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.67176,
+      "lat": 24.17687,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.67276,
+      "lat": 24.17055,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.67378,
+      "lat": 24.15701,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.67672,
+      "lat": 24.15972,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.68262,
+      "lat": 24.16335,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.68364,
+      "lat": 24.1471,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.68559,
+      "lat": 24.15432,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.68561,
+      "lat": 24.1471,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.68653,
+      "lat": 24.17419,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.6895,
+      "lat": 24.16517,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.69046,
+      "lat": 24.17691,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.69244,
+      "lat": 24.1724,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.69341,
+      "lat": 24.17962,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.69931,
+      "lat": 24.17963,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.7013,
+      "lat": 24.1697,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.65508,
+      "lat": 24.15877,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.65804,
+      "lat": 24.15517,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.65902,
+      "lat": 24.15607,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66291,
+      "lat": 24.17324,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66292,
+      "lat": 24.17053,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.6659,
+      "lat": 24.1606,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66591,
+      "lat": 24.15428,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66688,
+      "lat": 24.16151,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.6669,
+      "lat": 24.15338,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66787,
+      "lat": 24.1597,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66886,
+      "lat": 24.15609,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.66887,
+      "lat": 24.15429,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67279,
+      "lat": 24.15791,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67282,
+      "lat": 24.14617,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67376,
+      "lat": 24.16242,
+      "ring": 1000,
+      "count": 2
+    },
+    {
+      "type": "sale",
+      "lon": 120.67378,
+      "lat": 24.15791,
+      "ring": 2000,
+      "count": 2
+    },
+    {
+      "type": "sale",
+      "lon": 120.6738,
+      "lat": 24.14798,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67771,
+      "lat": 24.15792,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67772,
+      "lat": 24.1534,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67774,
+      "lat": 24.14618,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67868,
+      "lat": 24.16334,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67873,
+      "lat": 24.14528,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.67964,
+      "lat": 24.17598,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.68062,
+      "lat": 24.17418,
+      "ring": 1000,
+      "count": 3
+    },
+    {
+      "type": "sale",
+      "lon": 120.68066,
+      "lat": 24.16154,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.68261,
+      "lat": 24.16696,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.6836,
+      "lat": 24.16335,
+      "ring": 1000,
+      "count": 2
+    },
+    {
+      "type": "sale",
+      "lon": 120.68555,
+      "lat": 24.17058,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.68951,
+      "lat": 24.16336,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69049,
+      "lat": 24.16607,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69245,
+      "lat": 24.16608,
+      "ring": 2000,
+      "count": 2
+    },
+    {
+      "type": "sale",
+      "lon": 120.69247,
+      "lat": 24.16156,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69441,
+      "lat": 24.17059,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69444,
+      "lat": 24.15795,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69444,
+      "lat": 24.15976,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69635,
+      "lat": 24.18234,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69739,
+      "lat": 24.15886,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69833,
+      "lat": 24.17692,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.69935,
+      "lat": 24.16428,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.70622,
+      "lat": 24.16971,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.70819,
+      "lat": 24.16972,
+      "ring": 3000,
+      "count": 1
+    }
+  ],
+  "honest_notes": [
+    "實價登錄門牌經模糊處理，租賃落點率約 97.9%，買賣約 73.8%",
+    "1 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數",
+    "買賣店面以主要用途「商業用」近似，會漏掉住商用"
+  ],
+  "method_notes": {
+    "scope": "只含最新一季，單季揭露，不是累積資料",
+    "shop_criteria_rent": "建物型態為「店面(店鋪)」",
+    "shop_criteria_sale": "主要用途為「商業用」，買賣沒有乾淨的店面分類",
+    "residential_contrast_criteria": "大樓、華廈、公寓、透天厝，不含店面、工廠、辦公",
+    "ping_conversion": "1 坪＝3.305785 平方公尺",
+    "ping_m2_ratio": 3.305785,
+    "rent_includes_parking_or_mgmt_fee": "租金總額未拆分管理費，部分車位另列租金",
+    "join_method": "沿用篇①的門牌落點方法",
+    "unmatched_note": "未落點的案件仍計入北區與全市，只有1 公里圈、2 公里圈會排除",
+    "min_n_for_stats": 5,
+    "map_grid_cell_m": 100.0,
+    "map_privacy_note": "地圖點位偏移到 100 公尺網格中心，不顯示門牌",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "realprice_rent_taichung",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（租賃，臺中市，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "realprice_sale_taichung",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（買賣，臺中市，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_taichung",
+      "agency": "臺中市政府",
+      "dataset": "臺中市空間資訊建物及門牌號碼位置新版本資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/169806",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

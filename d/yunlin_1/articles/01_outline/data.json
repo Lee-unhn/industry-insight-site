@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "斗六市中山路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "yunlin_1",
+    "district_name": "雲林縣斗六市中山路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "斗六市中山路商圈",
+        "lat": 23.7071454,
+        "lon": 120.5423916
+      }
+    ]
+  },
+  "join": {
+    "total_count": 37240,
+    "matched_count": 32440,
+    "unmatched_count": 4800,
+    "join_rate_pct": 87.1,
+    "unmatched_pct": 12.9
+  },
+  "ring_area_km2": {
+    "1000": 2.271826,
+    "2000": 7.85501,
+    "3000": 14.255984
+  },
+  "store_counts": {
+    "single": {
+      "1000": 2691,
+      "2000": 2368,
+      "3000": 849
+    },
+    "cumulative": {
+      "1000": 2691,
+      "2000": 5059,
+      "3000": 5908
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 2691,
+        "restaurant": 537,
+        "retail": 905,
+        "restaurant_pct": 20.0,
+        "retail_pct": 33.6
+      },
+      "2000": {
+        "total": 2368,
+        "restaurant": 267,
+        "retail": 682,
+        "restaurant_pct": 11.3,
+        "retail_pct": 28.8
+      },
+      "3000": {
+        "total": 849,
+        "restaurant": 103,
+        "retail": 240,
+        "restaurant_pct": 12.1,
+        "retail_pct": 28.3
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 2691,
+        "restaurant": 537,
+        "retail": 905,
+        "restaurant_pct": 20.0,
+        "retail_pct": 33.6
+      },
+      "2000": {
+        "total": 5059,
+        "restaurant": 804,
+        "retail": 1587,
+        "restaurant_pct": 15.9,
+        "retail_pct": 31.4
+      },
+      "3000": {
+        "total": 5908,
+        "restaurant": 907,
+        "retail": 1827,
+        "restaurant_pct": 15.4,
+        "retail_pct": 30.9
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 401
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 172
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 109
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 105
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 92
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 64
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 54
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 53
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 49
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 47
+    },
+    {
+      "code": "5241",
+      "name": "停車場",
+      "count": 43
+    },
+    {
+      "code": "4290",
+      "name": "其他土木工程業",
+      "count": 41
+    }
+  ],
+  "density": {
+    "ring5_store_count": 2691,
+    "ring5_area_km2": 2.271826,
+    "ring5_density_per_km2": 1184.5,
+    "city_store_count": 37240,
+    "city_area_km2": 1399.57,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 26.61,
+    "density_ratio_vs_city": 44.5
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 2691,
+      "公司": {
+        "count": 194,
+        "pct": 7.2
+      },
+      "有限公司": {
+        "count": 389,
+        "pct": 14.5
+      },
+      "獨資": {
+        "count": 1875,
+        "pct": 69.7
+      },
+      "其他": {
+        "count": 233,
+        "pct": 8.7
+      }
+    },
+    "2000": {
+      "total": 2368,
+      "公司": {
+        "count": 171,
+        "pct": 7.2
+      },
+      "有限公司": {
+        "count": 532,
+        "pct": 22.5
+      },
+      "獨資": {
+        "count": 1439,
+        "pct": 60.8
+      },
+      "其他": {
+        "count": 226,
+        "pct": 9.5
+      }
+    },
+    "3000": {
+      "total": 849,
+      "公司": {
+        "count": 49,
+        "pct": 5.8
+      },
+      "有限公司": {
+        "count": 177,
+        "pct": 20.8
+      },
+      "獨資": {
+        "count": 564,
+        "pct": 66.4
+      },
+      "其他": {
+        "count": 59,
+        "pct": 6.9
+      }
+    }
+  },
+  "honest_notes": [
+    "全縣 37,240 家中有 4,800 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對雲林縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 87.1,
+    "unmatched_pct": 12.9,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_yunlin",
+      "agency": "雲林縣政府",
+      "dataset": "雲林縣門牌座標資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/166201",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

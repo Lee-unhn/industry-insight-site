@@ -1,0 +1,53 @@
+# table: meta
+field,value
+meta.article_no,8
+meta.title,到達人流：臺鐵、捷運、停車場、單車站
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.district_id,nantou_1
+meta.district_name,南投縣埔里鎮中山路商圈
+store_counts.single.1000,2723
+store_counts.single.2000,1118
+store_counts.single.3000,436
+store_counts.cumulative.1000,2723
+store_counts.cumulative.2000,3841
+store_counts.cumulative.3000,4277
+tra.available,false
+tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
+tra.nearest_station.station_code,3436
+tra.nearest_station.station_name,車埕
+tra.nearest_station.straight_distance_m,18322.7
+tra.nearest_station.network_distance_m,21176.5
+tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3436／站名 車埕／gps=23.83263 120.86572）
+parking.available,false
+parking.note,無公開資料
+bike.available,false
+bike.note,無公開資料
+metro.available,false
+metro.note,無公開資料
+bus.available,false
+bus.note,公車站牌座標需申請交通部 TDX 金鑰，無公開資料
+method_notes.tra_note,沿路網 3 公里內沒有臺鐵車站，不接進出站人數。
+method_notes.tra_partial_months,無
+method_notes.parking_note,停車場：無公開資料。
+method_notes.bike_note,單車站：無公開資料。
+method_notes.metro_note,捷運：無公開資料。
+method_notes.bus_note,公車站牌：無公開資料。
+method_notes.isochrone_method,OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。
+method_notes.osm_attribution,底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)
+method_notes.data_version,2026-12-08
+honest_notes,無公開資料的項目：公車站牌、停車場、單車站、捷運進出站人次。; 停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。; 最近臺鐵站 車埕 在 3 公里之外，不列進出站人次。
+
+# table: meta.centers
+id,name,lat,lon
+center,埔里鎮中山路商圈,23.9672515,120.9696551
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tra_stations_meta,,臺鐵車站基本資料（全國）,擷取 2026-12-08,https://data.gov.tw/dataset/33425,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

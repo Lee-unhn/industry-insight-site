@@ -1,0 +1,55 @@
+# table: meta
+field,value
+meta.article_no,7
+meta.title,附近大學與醫院
+meta.data_date,2026-12-08
+meta.schools_cs_data_date,2026-12-08
+meta.hospitals_cs_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,3000
+meta.primary_ring,3000
+meta.district_id,kaohsiung_4
+meta.district_name,高雄市鳳山區中山路商圈
+available,true
+schools.available,true
+schools.ring_m,3000
+schools.ring_label,3 公里
+schools.data_year,
+schools.school_count,0
+schools.students_total,0
+schools.bachelor,0
+schools.master,0
+schools.doctor,0
+schools.faculty,0
+schools.items,
+hospitals.available,true
+hospitals.ring_m,3000
+hospitals.ring_label,3 公里
+hospitals.hospital_count,4
+hospitals.acute_beds,975
+hospitals.chronic_beds,0
+hospitals.staff.available,false
+hospitals.staff.note,無公開資料
+residential_comparison.ring_m,1000
+residential_comparison.ring_label,1 公里
+residential_comparison.population,38978
+residential_comparison.households,17845
+residential_comparison.method,引用篇⑤的 1 公里圈居住人口，最小統計區依交集面積比例分配
+method_notes.scope_note,列沿道路 3 公里內的大專校院與特約醫院，距離沿路網量。
+method_notes.school_source_note,學校取自教育部大專校院名錄與教育部大專校院校務資料庫，人數為學生總數與專任教師數。
+method_notes.hospital_source_note,醫院取自衛福部健保署特約醫院名單與醫事司機構基本資料，數字為病床數。
+method_notes.hospital_staff_note,醫院員工數：無公開資料。
+method_notes.data_version,2026-12-08
+honest_notes,醫院員工數：無公開資料，本篇只列病床數。
+
+# table: hospitals.items
+code,name,category,ring,acute_beds,chronic_beds
+1142010518,高雄市立鳳山醫院（委託長庚醫療財團法人經營）,3,1000,262,0
+1542011246,新上琳醫院,3,1000,60,0
+1507010014,新高鳳醫院,3,1000,20,0
+0502080015,國軍高雄總醫院附設民眾診療服務處,2,2000,633,0
+
+# table: provenance
+id,agency,dataset,year,url,licence
+schools_cs,,大專校院名錄（10 縣市）＋教育部校務資訊公開平臺各校學生數／專任教師數,擷取 2026-12-08,https://data.gov.tw/dataset/6091,名錄＝政府資料開放授權條款-第1版
+hospitals_cs,,全民健保特約醫院病床數（9402）＋醫療機構基本資料地址（15393），10 縣市,擷取 2026-12-08,https://data.gov.tw/dataset/9402,政府資料開放授權條款-第1版

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "article_no": 7,
+    "title": "附近大學與醫院",
+    "data_date": "2026-12-08",
+    "schools_cs_data_date": "2026-12-08",
+    "hospitals_cs_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      3000
+    ],
+    "primary_ring": 3000,
+    "district_id": "miaoli_1",
+    "district_name": "苗栗縣頭份市建國路商圈"
+  },
+  "available": true,
+  "schools": {
+    "available": true,
+    "ring_m": 3000,
+    "ring_label": "3 公里",
+    "data_year": null,
+    "school_count": 0,
+    "students_total": 0,
+    "bachelor": 0,
+    "master": 0,
+    "doctor": 0,
+    "faculty": 0,
+    "items": []
+  },
+  "hospitals": {
+    "available": true,
+    "ring_m": 3000,
+    "ring_label": "3 公里",
+    "hospital_count": 1,
+    "acute_beds": 502,
+    "chronic_beds": 288,
+    "items": [
+      {
+        "code": "1135050020",
+        "name": "為恭醫療財團法人為恭紀念醫院",
+        "category": "2",
+        "ring": 1000,
+        "acute_beds": 502,
+        "chronic_beds": 288
+      }
+    ],
+    "staff": {
+      "available": false,
+      "note": "無公開資料"
+    }
+  },
+  "residential_comparison": {
+    "ring_m": 1000,
+    "ring_label": "1 公里",
+    "population": 16797,
+    "households": 6881,
+    "method": "引用篇⑤的 1 公里圈居住人口，最小統計區依交集面積比例分配"
+  },
+  "method_notes": {
+    "scope_note": "列沿道路 3 公里內的大專校院與特約醫院，距離沿路網量。",
+    "school_source_note": "學校取自教育部大專校院名錄與教育部大專校院校務資料庫，人數為學生總數與專任教師數。",
+    "hospital_source_note": "醫院取自衛福部健保署特約醫院名單與醫事司機構基本資料，數字為病床數。",
+    "hospital_staff_note": "醫院員工數：無公開資料。",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "醫院員工數：無公開資料，本篇只列病床數。"
+  ],
+  "provenance": [
+    {
+      "id": "schools_cs",
+      "agency": "",
+      "dataset": "大專校院名錄（10 縣市）＋教育部校務資訊公開平臺各校學生數／專任教師數",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/6091",
+      "licence": "名錄＝政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "hospitals_cs",
+      "agency": "",
+      "dataset": "全民健保特約醫院病床數（9402）＋醫療機構基本資料地址（15393），10 縣市",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9402",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

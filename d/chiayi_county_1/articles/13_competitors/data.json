@@ -1,0 +1,6366 @@
+{
+  "meta": {
+    "article_no": 13,
+    "title": "附近的競品：你的對手是誰、在哪、開多久、多大",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "primary_ring": 1000,
+    "primary_ring_label": "1 公里",
+    "rings_used": [
+      1000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "chiayi_county_1",
+    "district_name": "嘉義縣朴子市海通路商圈",
+    "sites": [
+      {
+        "id": "center",
+        "name": "朴子市海通路商圈",
+        "lat": 23.4641149,
+        "lon": 120.2452838
+      }
+    ],
+    "default_site_id": "center",
+    "default_type_key": "restaurant",
+    "ring5_area_km2": 2.30422,
+    "city_area_km2": 1952.75,
+    "business_types": [
+      {
+        "key": "restaurant",
+        "label": "餐館",
+        "codes_note": "稅籍行業代號中類 5611（餐館）"
+      },
+      {
+        "key": "snack_drink",
+        "label": "小吃／飲料店",
+        "codes_note": "稅籍行業代號中類 5631（飲料店）＋5632（飲料攤販）"
+      },
+      {
+        "key": "coffee",
+        "label": "咖啡",
+        "codes_note": "稅籍行業代號細碼 563112（咖啡館，5631 飲料店底下的子碼，可辨）"
+      },
+      {
+        "key": "breakfast_fastfood",
+        "label": "早餐／速食",
+        "codes_note": "稅籍行業代號細碼 561111（早餐店）＋561114（連鎖速食店），5611 餐館底下的子碼"
+      },
+      {
+        "key": "convenience_dept",
+        "label": "超商／超市",
+        "codes_note": "稅籍行業代號中類 4711（連鎖便利商店）＋4712（官方名稱為百貨公司，沒有獨立的超級市場代碼）"
+      },
+      {
+        "key": "apparel",
+        "label": "服飾",
+        "codes_note": "稅籍行業代號中類 4732（服裝及其配件零售業）"
+      },
+      {
+        "key": "pharmacy",
+        "label": "藥妝",
+        "codes_note": "稅籍行業代號中類 4751（藥品及醫療用品零售業）＋4752（化粧品零售業），合稱小類 475"
+      }
+    ]
+  },
+  "data": {
+    "by_type": {
+      "restaurant": {
+        "public": {
+          "label": "餐館",
+          "codes_note": "稅籍行業代號中類 5611（餐館）",
+          "ring5_count": 185,
+          "city_count": 2013,
+          "density": {
+            "ring5_density_per_km2": 80.3,
+            "city_density_per_km2": 1.03,
+            "density_ratio_vs_city": 77.9
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 36,
+            "recent_pct": 19.5,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                11,
+                6,
+                9,
+                6,
+                7,
+                5,
+                4,
+                11,
+                15,
+                10
+              ],
+              "older_count": 101
+            }
+          },
+          "branch": {
+            "count": 6,
+            "pct": 3.2
+          },
+          "capital": {
+            "median_registered_capital": 10000.0,
+            "unregistered": {
+              "count": 6,
+              "pct_of_total": 3.2
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 157,
+                "pct": 84.9,
+                "branch_count": 0,
+                "independent_count": 157
+              },
+              {
+                "label": "10-50萬",
+                "count": 21,
+                "pct": 11.4,
+                "branch_count": 0,
+                "independent_count": 21
+              },
+              {
+                "label": "50-200萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "200-1000萬",
+                "count": 1,
+                "pct": 0.5,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 6,
+                "pct": 3.2,
+                "branch_count": 6,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 75,
+              "pct": 40.5
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 13,
+              "pct": 7.0
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 97,
+              "pct": 52.4
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.015,
+          "openclose_12m": {
+            "proxy_label": "全餐飲（稅籍中類 56，無法拆到本篇細業態）",
+            "open_12m": 10,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 19
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 16
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 12
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2454,
+              "count": 11
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 11
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 11
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 11
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2436,
+              "count": 9
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 9
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 8
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2526,
+              "count": 8
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2436,
+              "count": 6
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2454,
+              "count": 5
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.24,
+              "count": 5
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2382,
+              "count": 4
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2418,
+              "count": 4
+            },
+            {
+              "lat": 23.4702,
+              "lon": 120.2472,
+              "count": 4
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2472,
+              "count": 3
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.249,
+              "count": 3
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2418,
+              "count": 2
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2382,
+              "count": 2
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2508,
+              "count": 2
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4702,
+              "lon": 120.2454,
+              "count": 2
+            },
+            {
+              "lat": 23.4558,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.24,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2364,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2364,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2544,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.472,
+              "lon": 120.2454,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 185,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465807,
+              "lon": 120.243709,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466759,
+              "lon": 120.245518,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467097,
+              "lon": 120.245494,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465482,
+              "lon": 120.244311,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465127,
+              "lon": 120.243661,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466087,
+              "lon": 120.244922,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465473,
+              "lon": 120.244059,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46605,
+              "lon": 120.243405,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46654,
+              "lon": 120.244725,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466819,
+              "lon": 120.245663,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1988,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465446,
+              "lon": 120.242482,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2002,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466642,
+              "lon": 120.245069,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1989,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466032,
+              "lon": 120.243931,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465431,
+              "lon": 120.244222,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465257,
+              "lon": 120.243879,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465889,
+              "lon": 120.243464,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2010,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468961,
+              "lon": 120.242788,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.470014,
+              "lon": 120.246368,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.470184,
+              "lon": 120.246432,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.471175,
+              "lon": 120.244795,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.470396,
+              "lon": 120.244886,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.470045,
+              "lon": 120.24611,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.47017,
+              "lon": 120.246472,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467543,
+              "lon": 120.241905,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461568,
+              "lon": 120.242393,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46249,
+              "lon": 120.242656,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46559,
+              "lon": 120.241142,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46559,
+              "lon": 120.241142,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466011,
+              "lon": 120.241307,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466235,
+              "lon": 120.241317,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465941,
+              "lon": 120.242103,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465537,
+              "lon": 120.241869,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466011,
+              "lon": 120.241307,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465862,
+              "lon": 120.254615,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466383,
+              "lon": 120.252606,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46634,
+              "lon": 120.252832,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466273,
+              "lon": 120.253208,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466673,
+              "lon": 120.250705,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468725,
+              "lon": 120.248068,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.469098,
+              "lon": 120.24827,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467307,
+              "lon": 120.248727,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467365,
+              "lon": 120.245572,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46608,
+              "lon": 120.251791,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "三商餐飲股份有限公司朴子分公司",
+              "lat": 23.46652,
+              "lon": 120.246328,
+              "capital_bucket": "未登記",
+              "founding_year": 2010,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467247,
+              "lon": 120.24902,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467228,
+              "lon": 120.249149,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468892,
+              "lon": 120.24801,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1978,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.469628,
+              "lon": 120.247546,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466405,
+              "lon": 120.252428,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46639,
+              "lon": 120.252569,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466398,
+              "lon": 120.252529,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466685,
+              "lon": 120.25043,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466277,
+              "lon": 120.253055,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467335,
+              "lon": 120.247898,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "大眾餐廳有限公司",
+              "lat": 23.467591,
+              "lon": 120.246288,
+              "capital_bucket": "200-1000萬",
+              "founding_year": 1994,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467042,
+              "lon": 120.245727,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467156,
+              "lon": 120.245685,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465423,
+              "lon": 120.2442,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "富利餐飲股份有限公司嘉義朴子分公司",
+              "lat": 23.464065,
+              "lon": 120.241574,
+              "capital_bucket": "未登記",
+              "founding_year": 2024,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464281,
+              "lon": 120.247176,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465903,
+              "lon": 120.245485,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465694,
+              "lon": 120.245117,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465637,
+              "lon": 120.245038,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465374,
+              "lon": 120.244512,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464148,
+              "lon": 120.246328,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464364,
+              "lon": 120.246185,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462499,
+              "lon": 120.245315,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2010,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461368,
+              "lon": 120.245238,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463922,
+              "lon": 120.24809,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.464096,
+              "lon": 120.247565,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463807,
+              "lon": 120.245992,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463769,
+              "lon": 120.245619,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463759,
+              "lon": 120.245389,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "富利餐飲股份有限公司嘉義朴子外送分公司",
+              "lat": 23.463766,
+              "lon": 120.245536,
+              "capital_bucket": "未登記",
+              "founding_year": 2014,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464269,
+              "lon": 120.246721,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464269,
+              "lon": 120.246721,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463989,
+              "lon": 120.245684,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461243,
+              "lon": 120.246627,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464249,
+              "lon": 120.245253,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464043,
+              "lon": 120.246816,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464317,
+              "lon": 120.245514,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461507,
+              "lon": 120.245249,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463386,
+              "lon": 120.247279,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1984,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463057,
+              "lon": 120.246831,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463071,
+              "lon": 120.247339,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460993,
+              "lon": 120.245712,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2010,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461037,
+              "lon": 120.245356,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463762,
+              "lon": 120.245462,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459746,
+              "lon": 120.247561,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464148,
+              "lon": 120.246328,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464772,
+              "lon": 120.241176,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46428,
+              "lon": 120.242749,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464365,
+              "lon": 120.242702,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465084,
+              "lon": 120.244007,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465101,
+              "lon": 120.241147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462314,
+              "lon": 120.245022,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462835,
+              "lon": 120.245043,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463973,
+              "lon": 120.238542,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463992,
+              "lon": 120.237739,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463687,
+              "lon": 120.244635,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463694,
+              "lon": 120.244473,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463709,
+              "lon": 120.244301,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463856,
+              "lon": 120.244147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464267,
+              "lon": 120.236776,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465038,
+              "lon": 120.242391,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464722,
+              "lon": 120.241435,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463737,
+              "lon": 120.244905,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463705,
+              "lon": 120.244225,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463673,
+              "lon": 120.244093,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463856,
+              "lon": 120.244147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464088,
+              "lon": 120.245087,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463902,
+              "lon": 120.244551,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465349,
+              "lon": 120.242263,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463941,
+              "lon": 120.238938,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463958,
+              "lon": 120.238592,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463667,
+              "lon": 120.243783,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463667,
+              "lon": 120.243783,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463871,
+              "lon": 120.24394,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2004,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46455,
+              "lon": 120.244765,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464051,
+              "lon": 120.245026,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462871,
+              "lon": 120.24505,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464103,
+              "lon": 120.247487,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460536,
+              "lon": 120.246126,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463364,
+              "lon": 120.24166,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459488,
+              "lon": 120.242647,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461587,
+              "lon": 120.2424,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461783,
+              "lon": 120.242265,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462685,
+              "lon": 120.242728,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462496,
+              "lon": 120.242904,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.461829,
+              "lon": 120.242276,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461876,
+              "lon": 120.2425,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462092,
+              "lon": 120.242554,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462407,
+              "lon": 120.242637,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "花媽麵食店朴子分店",
+              "lat": 23.461159,
+              "lon": 120.243464,
+              "capital_bucket": "未登記",
+              "founding_year": 2019,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461132,
+              "lon": 120.243123,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461163,
+              "lon": 120.242913,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461205,
+              "lon": 120.242032,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461444,
+              "lon": 120.237879,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46172,
+              "lon": 120.23677,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458854,
+              "lon": 120.24089,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459577,
+              "lon": 120.241178,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462959,
+              "lon": 120.241414,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462807,
+              "lon": 120.241135,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "和德昌股份有限公司朴子文化分公司",
+              "lat": 23.462267,
+              "lon": 120.241391,
+              "capital_bucket": "未登記",
+              "founding_year": 2016,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461899,
+              "lon": 120.241352,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463649,
+              "lon": 120.243566,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463649,
+              "lon": 120.243566,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463648,
+              "lon": 120.241603,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463668,
+              "lon": 120.242045,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463668,
+              "lon": 120.242045,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463713,
+              "lon": 120.240017,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463731,
+              "lon": 120.23953,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463734,
+              "lon": 120.239484,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2004,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461296,
+              "lon": 120.244071,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460415,
+              "lon": 120.242573,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463364,
+              "lon": 120.241432,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462755,
+              "lon": 120.242756,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463545,
+              "lon": 120.241172,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463412,
+              "lon": 120.240258,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461773,
+              "lon": 120.241095,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "五鮮級國際餐飲股份有限公司朴子大同分店",
+              "lat": 23.461653,
+              "lon": 120.23796,
+              "capital_bucket": "未登記",
+              "founding_year": 2021,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462456,
+              "lon": 120.241366,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462327,
+              "lon": 120.242625,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.4615,
+              "lon": 120.242627,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462838,
+              "lon": 120.242979,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46325,
+              "lon": 120.243116,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.45733,
+              "lon": 120.241744,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461467,
+              "lon": 120.241037,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.456615,
+              "lon": 120.243468,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461074,
+              "lon": 120.242772,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461346,
+              "lon": 120.242796,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458926,
+              "lon": 120.244223,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463392,
+              "lon": 120.241818,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2004,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463392,
+              "lon": 120.241818,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463632,
+              "lon": 120.242343,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1994,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463646,
+              "lon": 120.243323,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2002,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462638,
+              "lon": 120.242727,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463105,
+              "lon": 120.242856,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463725,
+              "lon": 120.23963,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466797,
+              "lon": 120.243947,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466797,
+              "lon": 120.243947,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465358,
+              "lon": 120.242035,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467401,
+              "lon": 120.244851,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466818,
+              "lon": 120.243979,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466758,
+              "lon": 120.243905,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464249,
+                "lon": 120.245253,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2021,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.015
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464088,
+                "lon": 120.245087,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.02
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464051,
+                "lon": 120.245026,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2006,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.027
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464317,
+                "lon": 120.245514,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2005,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.033
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463759,
+                "lon": 120.245389,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2026,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.041
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463989,
+                "lon": 120.245684,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.043
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463762,
+                "lon": 120.245462,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2005,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.043
+              },
+              {
+                "display_name": "富利餐飲股份有限公司嘉義朴子外送分公司",
+                "lat": 23.463766,
+                "lon": 120.245536,
+                "capital_bucket": "未登記",
+                "founding_year": 2014,
+                "is_branch": true,
+                "road_tier": "minor",
+                "distance_km": 0.047
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463769,
+                "lon": 120.245619,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2011,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.051
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463737,
+                "lon": 120.244905,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2024,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.057
+              }
+            ]
+          }
+        }
+      },
+      "snack_drink": {
+        "public": {
+          "label": "小吃／飲料店",
+          "codes_note": "稅籍行業代號中類 5631（飲料店）＋5632（飲料攤販）",
+          "ring5_count": 67,
+          "city_count": 535,
+          "density": {
+            "ring5_density_per_km2": 29.1,
+            "city_density_per_km2": 0.27,
+            "density_ratio_vs_city": 106.1
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 10,
+            "recent_pct": 14.9,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                5,
+                2,
+                7,
+                2,
+                5,
+                4,
+                5,
+                4,
+                6,
+                0
+              ],
+              "older_count": 27
+            }
+          },
+          "branch": {
+            "count": 2,
+            "pct": 3.0
+          },
+          "capital": {
+            "median_registered_capital": 30000.0,
+            "unregistered": {
+              "count": 2,
+              "pct_of_total": 3.0
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 49,
+                "pct": 73.1,
+                "branch_count": 0,
+                "independent_count": 49
+              },
+              {
+                "label": "10-50萬",
+                "count": 12,
+                "pct": 17.9,
+                "branch_count": 0,
+                "independent_count": 12
+              },
+              {
+                "label": "50-200萬",
+                "count": 3,
+                "pct": 4.5,
+                "branch_count": 0,
+                "independent_count": 3
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 1,
+                "pct": 1.5,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": "未登記",
+                "count": 2,
+                "pct": 3.0,
+                "branch_count": 2,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 22,
+              "pct": 32.8
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 1,
+              "pct": 1.5
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 44,
+              "pct": 65.7
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.025,
+          "openclose_12m": {
+            "proxy_label": "全餐飲（稅籍中類 56，無法拆到本篇細業態）",
+            "open_12m": 10,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 10
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 8
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2454,
+              "count": 6
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 6
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 4
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 4
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.24,
+              "count": 3
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.24,
+              "count": 3
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 3
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2364,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2382,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2436,
+              "count": 2
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.249,
+              "count": 2
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2526,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4702,
+              "lon": 120.2454,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 67,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46602,
+              "lon": 120.245289,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465583,
+              "lon": 120.244488,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465452,
+              "lon": 120.244261,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466397,
+              "lon": 120.244683,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46738,
+              "lon": 120.245194,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467233,
+              "lon": 120.245022,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467343,
+              "lon": 120.245127,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465997,
+              "lon": 120.243353,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466353,
+              "lon": 120.244185,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.470668,
+              "lon": 120.244793,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465567,
+              "lon": 120.239518,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464813,
+              "lon": 120.237619,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464545,
+              "lon": 120.236945,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467994,
+              "lon": 120.249307,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468224,
+              "lon": 120.249456,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467332,
+              "lon": 120.246177,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466319,
+              "lon": 120.252342,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467168,
+              "lon": 120.249424,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468765,
+              "lon": 120.245819,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461228,
+              "lon": 120.248137,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465472,
+              "lon": 120.245488,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.4638,
+              "lon": 120.24592,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464269,
+              "lon": 120.246721,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463102,
+              "lon": 120.245345,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463705,
+              "lon": 120.245154,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.464981,
+              "lon": 120.242433,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464141,
+              "lon": 120.242368,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464092,
+              "lon": 120.242271,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461722,
+              "lon": 120.244964,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463946,
+              "lon": 120.23888,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46401,
+              "lon": 120.237134,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463741,
+              "lon": 120.245054,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463737,
+              "lon": 120.244843,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463709,
+              "lon": 120.244301,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "億巨國際股份有限公司嘉義朴子門市",
+              "lat": 23.463677,
+              "lon": 120.244137,
+              "capital_bucket": "未登記",
+              "founding_year": 2025,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463667,
+              "lon": 120.243783,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463929,
+              "lon": 120.245151,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463856,
+              "lon": 120.244147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463865,
+              "lon": 120.243903,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463843,
+              "lon": 120.242264,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463855,
+              "lon": 120.242148,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463898,
+              "lon": 120.240592,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "裊裊事業有限公司",
+              "lat": 23.464725,
+              "lon": 120.244611,
+              "capital_bucket": ">1000萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462239,
+              "lon": 120.245018,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463956,
+              "lon": 120.239107,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463852,
+              "lon": 120.242551,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1997,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463853,
+              "lon": 120.242507,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463873,
+              "lon": 120.241884,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "三橙企業有限公司",
+              "lat": 23.463898,
+              "lon": 120.240831,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463922,
+              "lon": 120.239794,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.457238,
+              "lon": 120.245063,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463389,
+              "lon": 120.241853,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462211,
+              "lon": 120.242829,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "立紘飲品有限公司嘉義朴子分公司",
+              "lat": 23.46265,
+              "lon": 120.242933,
+              "capital_bucket": "未登記",
+              "founding_year": 2017,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463022,
+              "lon": 120.24284,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.461192,
+              "lon": 120.242567,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461078,
+              "lon": 120.244442,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.457672,
+              "lon": 120.241361,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463649,
+              "lon": 120.243566,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463668,
+              "lon": 120.242045,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463536,
+              "lon": 120.242934,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463728,
+              "lon": 120.239806,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461933,
+              "lon": 120.241356,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2010,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463668,
+              "lon": 120.242045,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1997,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466893,
+              "lon": 120.244087,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467246,
+              "lon": 120.243735,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465656,
+              "lon": 120.242506,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2004,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463929,
+                "lon": 120.245151,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2024,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.025
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463705,
+                "lon": 120.245154,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2005,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.047
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463741,
+                "lon": 120.245054,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.048
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463737,
+                "lon": 120.244843,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2021,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.062
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.4638,
+                "lon": 120.24592,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2025,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.074
+              },
+              {
+                "display_name": "裊裊事業有限公司",
+                "lat": 23.464725,
+                "lon": 120.244611,
+                "capital_bucket": ">1000萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.096
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463709,
+                "lon": 120.244301,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2014,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.11
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463102,
+                "lon": 120.245345,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2007,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.113
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463856,
+                "lon": 120.244147,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2006,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.119
+              },
+              {
+                "display_name": "億巨國際股份有限公司嘉義朴子門市",
+                "lat": 23.463677,
+                "lon": 120.244137,
+                "capital_bucket": "未登記",
+                "founding_year": 2025,
+                "is_branch": true,
+                "road_tier": "minor",
+                "distance_km": 0.127
+              }
+            ]
+          }
+        }
+      },
+      "coffee": {
+        "public": {
+          "label": "咖啡",
+          "codes_note": "稅籍行業代號細碼 563112（咖啡館，5631 飲料店底下的子碼，可辨）",
+          "ring5_count": 3,
+          "city_count": 51,
+          "density": {
+            "ring5_density_per_km2": 1.3,
+            "city_density_per_km2": 0.03,
+            "density_ratio_vs_city": 49.9
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 0,
+            "recent_pct": 0.0,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                1,
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "older_count": 0
+            }
+          },
+          "branch": {
+            "count": 0,
+            "pct": 0.0
+          },
+          "capital": {
+            "median_registered_capital": 200000.0,
+            "unregistered": {
+              "count": 0,
+              "pct_of_total": 0.0
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 1,
+                "pct": 33.3,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": "10-50萬",
+                "count": 1,
+                "pct": 33.3,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": "50-200萬",
+                "count": 1,
+                "pct": 33.3,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 0,
+              "pct": 0.0
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 0,
+              "pct": 0.0
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 3,
+              "pct": 100.0
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.152,
+          "openclose_12m": {
+            "proxy_label": "全餐飲（稅籍中類 56，無法拆到本篇細業態）",
+            "open_12m": 10,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.4684,
+              "lon": 120.249,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 3,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467994,
+              "lon": 120.249307,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468224,
+              "lon": 120.249456,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465472,
+              "lon": 120.245488,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465472,
+                "lon": 120.245488,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.152
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.467994,
+                "lon": 120.249307,
+                "capital_bucket": "50-200萬",
+                "founding_year": 2019,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.595
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.468224,
+                "lon": 120.249456,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2022,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.624
+              }
+            ]
+          }
+        }
+      },
+      "breakfast_fastfood": {
+        "public": {
+          "label": "早餐／速食",
+          "codes_note": "稅籍行業代號細碼 561111（早餐店）＋561114（連鎖速食店），5611 餐館底下的子碼",
+          "ring5_count": 38,
+          "city_count": 353,
+          "density": {
+            "ring5_density_per_km2": 16.5,
+            "city_density_per_km2": 0.18,
+            "density_ratio_vs_city": 91.2
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 5,
+            "recent_pct": 13.2,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                2,
+                0,
+                3,
+                2,
+                2,
+                1,
+                1,
+                2,
+                2,
+                1
+              ],
+              "older_count": 22
+            }
+          },
+          "branch": {
+            "count": 4,
+            "pct": 10.5
+          },
+          "capital": {
+            "median_registered_capital": 30000.0,
+            "unregistered": {
+              "count": 4,
+              "pct_of_total": 10.5
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 29,
+                "pct": 76.3,
+                "branch_count": 0,
+                "independent_count": 29
+              },
+              {
+                "label": "10-50萬",
+                "count": 5,
+                "pct": 13.2,
+                "branch_count": 0,
+                "independent_count": 5
+              },
+              {
+                "label": "50-200萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 4,
+                "pct": 10.5,
+                "branch_count": 4,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 20,
+              "pct": 52.6
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 0,
+              "pct": 0.0
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 18,
+              "pct": 47.4
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.047,
+          "openclose_12m": {
+            "proxy_label": "全餐飲（稅籍中類 56，無法拆到本篇細業態）",
+            "open_12m": 10,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 4
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 4
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 3
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 3
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 3
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2436,
+              "count": 2
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2454,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2436,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 2
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.249,
+              "count": 2
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.24,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.24,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2508,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2526,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 38,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466087,
+              "lon": 120.244922,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465257,
+              "lon": 120.243879,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466673,
+              "lon": 120.250705,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467307,
+              "lon": 120.248727,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467365,
+              "lon": 120.245572,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "三商餐飲股份有限公司朴子分公司",
+              "lat": 23.46652,
+              "lon": 120.246328,
+              "capital_bucket": "未登記",
+              "founding_year": 2010,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467247,
+              "lon": 120.24902,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46639,
+              "lon": 120.252569,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467335,
+              "lon": 120.247898,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "富利餐飲股份有限公司嘉義朴子分公司",
+              "lat": 23.464065,
+              "lon": 120.241574,
+              "capital_bucket": "未登記",
+              "founding_year": 2024,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465903,
+              "lon": 120.245485,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465374,
+              "lon": 120.244512,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464148,
+              "lon": 120.246328,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464364,
+              "lon": 120.246185,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463922,
+              "lon": 120.24809,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "富利餐飲股份有限公司嘉義朴子外送分公司",
+              "lat": 23.463766,
+              "lon": 120.245536,
+              "capital_bucket": "未登記",
+              "founding_year": 2014,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461243,
+              "lon": 120.246627,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464043,
+              "lon": 120.246816,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461507,
+              "lon": 120.245249,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463057,
+              "lon": 120.246831,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464148,
+              "lon": 120.246328,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464365,
+              "lon": 120.242702,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2022,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465101,
+              "lon": 120.241147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462835,
+              "lon": 120.245043,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464722,
+              "lon": 120.241435,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463856,
+              "lon": 120.244147,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461587,
+              "lon": 120.2424,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.461829,
+              "lon": 120.242276,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461876,
+              "lon": 120.2425,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461163,
+              "lon": 120.242913,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458854,
+              "lon": 120.24089,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "和德昌股份有限公司朴子文化分公司",
+              "lat": 23.462267,
+              "lon": 120.241391,
+              "capital_bucket": "未登記",
+              "founding_year": 2016,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461296,
+              "lon": 120.244071,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462755,
+              "lon": 120.242756,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46325,
+              "lon": 120.243116,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461467,
+              "lon": 120.241037,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463725,
+              "lon": 120.23963,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466818,
+              "lon": 120.243979,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "富利餐飲股份有限公司嘉義朴子外送分公司",
+                "lat": 23.463766,
+                "lon": 120.245536,
+                "capital_bucket": "未登記",
+                "founding_year": 2014,
+                "is_branch": true,
+                "road_tier": "minor",
+                "distance_km": 0.047
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464364,
+                "lon": 120.246185,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2015,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.096
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464148,
+                "lon": 120.246328,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2006,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.107
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464148,
+                "lon": 120.246328,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2006,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.107
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463856,
+                "lon": 120.244147,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2020,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.119
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.462835,
+                "lon": 120.245043,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2021,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.144
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464043,
+                "lon": 120.246816,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2007,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.156
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465374,
+                "lon": 120.244512,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2023,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.161
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465257,
+                "lon": 120.243879,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2008,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.191
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463057,
+                "lon": 120.246831,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2007,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.197
+              }
+            ]
+          }
+        }
+      },
+      "convenience_dept": {
+        "public": {
+          "label": "超商／超市",
+          "codes_note": "稅籍行業代號中類 4711（連鎖便利商店）＋4712（官方名稱為百貨公司，沒有獨立的超級市場代碼）",
+          "ring5_count": 23,
+          "city_count": 373,
+          "density": {
+            "ring5_density_per_km2": 10.0,
+            "city_density_per_km2": 0.19,
+            "density_ratio_vs_city": 52.3
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 4,
+            "recent_pct": 17.4,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                2,
+                0,
+                0,
+                2,
+                2,
+                2,
+                1,
+                1,
+                0,
+                3
+              ],
+              "older_count": 10
+            }
+          },
+          "branch": {
+            "count": 10,
+            "pct": 43.5
+          },
+          "capital": {
+            "median_registered_capital": 200000.0,
+            "unregistered": {
+              "count": 10,
+              "pct_of_total": 43.5
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 4,
+                "pct": 17.4,
+                "branch_count": 0,
+                "independent_count": 4
+              },
+              {
+                "label": "10-50萬",
+                "count": 7,
+                "pct": 30.4,
+                "branch_count": 0,
+                "independent_count": 7
+              },
+              {
+                "label": "50-200萬",
+                "count": 2,
+                "pct": 8.7,
+                "branch_count": 0,
+                "independent_count": 2
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 10,
+                "pct": 43.5,
+                "branch_count": 10,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 8,
+              "pct": 34.8
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 1,
+              "pct": 4.3
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 14,
+              "pct": 60.9
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.043,
+          "openclose_12m": {
+            "proxy_label": "零售（稅籍中類 47，不含 48；無法拆到本篇細業態）",
+            "open_12m": 6,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 7
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 3
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 2
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 23,
+          "stores": [
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第二０五分公司",
+              "lat": 23.466982,
+              "lon": 120.244576,
+              "capital_bucket": "未登記",
+              "founding_year": 2012,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "新加坡商蝦皮娯樂電商有限公司台灣分公司朴子開元營業所",
+              "lat": 23.465879,
+              "lon": 120.243242,
+              "capital_bucket": "未登記",
+              "founding_year": 2022,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第六十八分公司",
+              "lat": 23.465557,
+              "lon": 120.242157,
+              "capital_bucket": "未登記",
+              "founding_year": 2008,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第十門市",
+              "lat": 23.459217,
+              "lon": 120.247916,
+              "capital_bucket": "未登記",
+              "founding_year": 2026,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第一二六分公司",
+              "lat": 23.464721,
+              "lon": 120.247082,
+              "capital_bucket": "未登記",
+              "founding_year": 2022,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464336,
+              "lon": 120.245625,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.464923,
+              "lon": 120.247436,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2002,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "程富興業有限公司",
+              "lat": 23.462546,
+              "lon": 120.244552,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463848,
+              "lon": 120.242387,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第一二一分公司",
+              "lat": 23.459565,
+              "lon": 120.242938,
+              "capital_bucket": "未登記",
+              "founding_year": 2021,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459154,
+              "lon": 120.24493,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第一二七分公司",
+              "lat": 23.458293,
+              "lon": 120.243355,
+              "capital_bucket": "未登記",
+              "founding_year": 2023,
+              "is_branch": true,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461464,
+              "lon": 120.241313,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "興久有限公司",
+              "lat": 23.460316,
+              "lon": 120.241475,
+              "capital_bucket": "50-200萬",
+              "founding_year": 1997,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460316,
+              "lon": 120.241475,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460316,
+              "lon": 120.241475,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460316,
+              "lon": 120.241475,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2026,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462632,
+              "lon": 120.24314,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "全家便利商店股份有限公司嘉義縣第一一七分公司",
+              "lat": 23.461391,
+              "lon": 120.242318,
+              "capital_bucket": "未登記",
+              "founding_year": 2020,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "統一超商股份有限公司嘉義縣第二０二分公司",
+              "lat": 23.461464,
+              "lon": 120.241313,
+              "capital_bucket": "未登記",
+              "founding_year": 2012,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "三商家購股份有限公司朴子開元分公司",
+              "lat": 23.467246,
+              "lon": 120.244601,
+              "capital_bucket": "未登記",
+              "founding_year": 2024,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466592,
+              "lon": 120.243729,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1983,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466303,
+              "lon": 120.243395,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1972,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464336,
+                "lon": 120.245625,
+                "capital_bucket": "50-200萬",
+                "founding_year": 2003,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.043
+              },
+              {
+                "display_name": "程富興業有限公司",
+                "lat": 23.462546,
+                "lon": 120.244552,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2012,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.19
+              },
+              {
+                "display_name": "統一超商股份有限公司嘉義縣第一二六分公司",
+                "lat": 23.464721,
+                "lon": 120.247082,
+                "capital_bucket": "未登記",
+                "founding_year": 2022,
+                "is_branch": true,
+                "road_tier": "major",
+                "distance_km": 0.195
+              },
+              {
+                "display_name": "（合夥商號）",
+                "lat": 23.464923,
+                "lon": 120.247436,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2002,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.237
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.462632,
+                "lon": 120.24314,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2017,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.274
+              },
+              {
+                "display_name": "新加坡商蝦皮娯樂電商有限公司台灣分公司朴子開元營業所",
+                "lat": 23.465879,
+                "lon": 120.243242,
+                "capital_bucket": "未登記",
+                "founding_year": 2022,
+                "is_branch": true,
+                "road_tier": "minor",
+                "distance_km": 0.286
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463848,
+                "lon": 120.242387,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2021,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.297
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.466303,
+                "lon": 120.243395,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1972,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.31
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.466592,
+                "lon": 120.243729,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1983,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.318
+              },
+              {
+                "display_name": "統一超商股份有限公司嘉義縣第二０五分公司",
+                "lat": 23.466982,
+                "lon": 120.244576,
+                "capital_bucket": "未登記",
+                "founding_year": 2012,
+                "is_branch": true,
+                "road_tier": "minor",
+                "distance_km": 0.327
+              }
+            ]
+          }
+        }
+      },
+      "apparel": {
+        "public": {
+          "label": "服飾",
+          "codes_note": "稅籍行業代號中類 4732（服裝及其配件零售業）",
+          "ring5_count": 58,
+          "city_count": 188,
+          "density": {
+            "ring5_density_per_km2": 25.2,
+            "city_density_per_km2": 0.1,
+            "density_ratio_vs_city": 261.5
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 1,
+            "recent_pct": 1.7,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                1,
+                4,
+                4,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              "older_count": 45
+            }
+          },
+          "branch": {
+            "count": 6,
+            "pct": 10.3
+          },
+          "capital": {
+            "median_registered_capital": 10000.0,
+            "unregistered": {
+              "count": 6,
+              "pct_of_total": 10.3
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 45,
+                "pct": 77.6,
+                "branch_count": 0,
+                "independent_count": 45
+              },
+              {
+                "label": "10-50萬",
+                "count": 6,
+                "pct": 10.3,
+                "branch_count": 0,
+                "independent_count": 6
+              },
+              {
+                "label": "50-200萬",
+                "count": 1,
+                "pct": 1.7,
+                "branch_count": 0,
+                "independent_count": 1
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 6,
+                "pct": 10.3,
+                "branch_count": 6,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 31,
+              "pct": 53.4
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 1,
+              "pct": 1.7
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 26,
+              "pct": 44.8
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 0,
+              "pct": 0.0
+            }
+          },
+          "nearest_distance_km_default_site": 0.084,
+          "openclose_12m": {
+            "proxy_label": "零售（稅籍中類 47，不含 48；無法拆到本篇細業態）",
+            "open_12m": 6,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.4648,
+              "lon": 120.2436,
+              "count": 16
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 10
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 6
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2472,
+              "count": 4
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 4
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 3
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2454,
+              "count": 2
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 2
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.24,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.24,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2418,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 58,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464858,
+              "lon": 120.242703,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465097,
+              "lon": 120.243604,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465068,
+              "lon": 120.243522,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "凱督國際股份有限公司朴子專門店",
+              "lat": 23.465056,
+              "lon": 120.243501,
+              "capital_bucket": "未登記",
+              "founding_year": 2019,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464838,
+              "lon": 120.243068,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466397,
+              "lon": 120.244683,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466513,
+              "lon": 120.244008,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464742,
+              "lon": 120.242971,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "台灣奧黛莉股份有限公司朴子山通分公司",
+              "lat": 23.464838,
+              "lon": 120.243068,
+              "capital_bucket": "未登記",
+              "founding_year": 2011,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "香港商捷時海外貿易有限公司臺灣分公司嘉義朴子門市部",
+              "lat": 23.464709,
+              "lon": 120.242803,
+              "capital_bucket": "未登記",
+              "founding_year": 2011,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466453,
+              "lon": 120.243951,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1998,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466291,
+              "lon": 120.243677,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466407,
+              "lon": 120.243879,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466558,
+              "lon": 120.244531,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1989,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465763,
+              "lon": 120.244818,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465524,
+              "lon": 120.241687,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46559,
+              "lon": 120.241808,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1992,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "信宏國際開發股份有限公司嘉義朴子門市",
+              "lat": 23.464587,
+              "lon": 120.242618,
+              "capital_bucket": "未登記",
+              "founding_year": 2023,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464919,
+              "lon": 120.246653,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461006,
+              "lon": 120.247847,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461839,
+              "lon": 120.249488,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461432,
+              "lon": 120.245243,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2021,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463946,
+              "lon": 120.247947,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461522,
+              "lon": 120.247476,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46077,
+              "lon": 120.246456,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46095,
+              "lon": 120.24682,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46398,
+              "lon": 120.248779,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464205,
+              "lon": 120.246104,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "主富服裝股份有限公司朴子一店分公司",
+              "lat": 23.467819,
+              "lon": 120.241256,
+              "capital_bucket": "未登記",
+              "founding_year": 2024,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464138,
+              "lon": 120.239571,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1996,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464201,
+              "lon": 120.242782,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464233,
+              "lon": 120.242765,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2007,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.464094,
+              "lon": 120.242248,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2016,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46455,
+              "lon": 120.242572,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464587,
+              "lon": 120.242618,
+              "capital_bucket": "50-200萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "麗嬰房股份有限公司朴子門市部",
+              "lat": 23.464252,
+              "lon": 120.241988,
+              "capital_bucket": "未登記",
+              "founding_year": 1990,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465143,
+              "lon": 120.244071,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464156,
+              "lon": 120.243224,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1987,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461963,
+              "lon": 120.244983,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464085,
+              "lon": 120.242826,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464142,
+              "lon": 120.241763,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1996,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465176,
+              "lon": 120.24235,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1994,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464425,
+              "lon": 120.243304,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1981,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464684,
+              "lon": 120.24323,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1984,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464162,
+              "lon": 120.242801,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46479,
+              "lon": 120.242524,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463897,
+              "lon": 120.24092,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1983,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459154,
+              "lon": 120.24493,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46146,
+              "lon": 120.241357,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2004,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463668,
+              "lon": 120.243473,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463648,
+              "lon": 120.242684,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463074,
+              "lon": 120.243035,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458207,
+              "lon": 120.244719,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2005,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462176,
+              "lon": 120.242814,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1980,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463745,
+              "lon": 120.239292,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467198,
+              "lon": 120.244504,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1988,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466655,
+              "lon": 120.243784,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1995,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465873,
+              "lon": 120.242882,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1993,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464205,
+                "lon": 120.246104,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2011,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.084
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464919,
+                "lon": 120.246653,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2015,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.166
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465143,
+                "lon": 120.244071,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2013,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.168
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465763,
+                "lon": 120.244818,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2013,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.189
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463668,
+                "lon": 120.243473,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2018,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.191
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465097,
+                "lon": 120.243604,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2014,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.203
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464425,
+                "lon": 120.243304,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1981,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.205
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.465068,
+                "lon": 120.243522,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2020,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.209
+              },
+              {
+                "display_name": "凱督國際股份有限公司朴子專門店",
+                "lat": 23.465056,
+                "lon": 120.243501,
+                "capital_bucket": "未登記",
+                "founding_year": 2019,
+                "is_branch": true,
+                "road_tier": "major",
+                "distance_km": 0.21
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464156,
+                "lon": 120.243224,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1987,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.21
+              }
+            ]
+          }
+        }
+      },
+      "pharmacy": {
+        "public": {
+          "label": "藥妝",
+          "codes_note": "稅籍行業代號中類 4751（藥品及醫療用品零售業）＋4752（化粧品零售業），合稱小類 475",
+          "ring5_count": 55,
+          "city_count": 513,
+          "density": {
+            "ring5_density_per_km2": 23.9,
+            "city_density_per_km2": 0.26,
+            "density_ratio_vs_city": 90.9
+          },
+          "founding_year": {
+            "recent_years_window": 3,
+            "recent_cutoff_year": 2024,
+            "recent_count": 5,
+            "recent_pct": 9.1,
+            "histogram": {
+              "window_start_year": 2017,
+              "window_end_year": 2026,
+              "years": [
+                2017,
+                2018,
+                2019,
+                2020,
+                2021,
+                2022,
+                2023,
+                2024,
+                2025,
+                2026
+              ],
+              "counts": [
+                2,
+                1,
+                2,
+                2,
+                0,
+                0,
+                1,
+                3,
+                2,
+                0
+              ],
+              "older_count": 42
+            }
+          },
+          "branch": {
+            "count": 2,
+            "pct": 3.6
+          },
+          "capital": {
+            "median_registered_capital": 3000.0,
+            "unregistered": {
+              "count": 2,
+              "pct_of_total": 3.6
+            },
+            "buckets": [
+              {
+                "label": "≤10萬",
+                "count": 48,
+                "pct": 87.3,
+                "branch_count": 0,
+                "independent_count": 48
+              },
+              {
+                "label": "10-50萬",
+                "count": 5,
+                "pct": 9.1,
+                "branch_count": 0,
+                "independent_count": 5
+              },
+              {
+                "label": "50-200萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "200-1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": ">1000萬",
+                "count": 0,
+                "pct": 0.0,
+                "branch_count": 0,
+                "independent_count": 0
+              },
+              {
+                "label": "未登記",
+                "count": 2,
+                "pct": 3.6,
+                "branch_count": 2,
+                "independent_count": 0
+              }
+            ]
+          },
+          "road_tier": {
+            "major": {
+              "label": "臨主要幹道",
+              "count": 14,
+              "pct": 25.5
+            },
+            "mid": {
+              "label": "臨次要道路",
+              "count": 3,
+              "pct": 5.5
+            },
+            "minor": {
+              "label": "臨巷弄／小路",
+              "count": 37,
+              "pct": 67.3
+            },
+            "unclassified": {
+              "label": "未分類（不在三檔道路 50m 緩衝範圍內）",
+              "count": 1,
+              "pct": 1.8
+            }
+          },
+          "nearest_distance_km_default_site": 0.038,
+          "openclose_12m": {
+            "proxy_label": "零售（稅籍中類 47，不含 48；無法拆到本篇細業態）",
+            "open_12m": 6,
+            "close_12m_all_industries": 38,
+            "open_industry_coverage_note": "open 事件 industry_major 覆蓋率約 72%（仍在稅籍名冊上者才有值，見篇③ method_notes）",
+            "close_industry_coverage_note": "close 事件的 industry_major 覆蓋率 <0.1%（歇業後已從稅籍除名，查不到目前行業代號），本篇任何業態都無法把「關店數」拆到自己頭上，改用 1 公里圈全業態（不分餐飲/零售/其他）關店數僅供對照量級，不可直接與 open_12m 相減得「淨增」（分母/母體不同）"
+          },
+          "grid": [
+            {
+              "lat": 23.4648,
+              "lon": 120.2436,
+              "count": 9
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2436,
+              "count": 7
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2418,
+              "count": 5
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2454,
+              "count": 4
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.24,
+              "count": 4
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2436,
+              "count": 3
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2454,
+              "count": 3
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2454,
+              "count": 3
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2418,
+              "count": 2
+            },
+            {
+              "lat": 23.463,
+              "lon": 120.2472,
+              "count": 2
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4576,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4594,
+              "lon": 120.2454,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2382,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2436,
+              "count": 1
+            },
+            {
+              "lat": 23.4612,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.2472,
+              "count": 1
+            },
+            {
+              "lat": 23.4648,
+              "lon": 120.249,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2364,
+              "count": 1
+            },
+            {
+              "lat": 23.4666,
+              "lon": 120.2418,
+              "count": 1
+            },
+            {
+              "lat": 23.4684,
+              "lon": 120.2454,
+              "count": 1
+            }
+          ]
+        },
+        "members": {
+          "store_count": 55,
+          "stores": [
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465149,
+              "lon": 120.243733,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465598,
+              "lon": 120.243905,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466066,
+              "lon": 120.243903,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2018,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464949,
+              "lon": 120.242663,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1996,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464736,
+              "lon": 120.242941,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1989,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46555,
+              "lon": 120.2427,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1993,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465888,
+              "lon": 120.24383,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1979,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.467016,
+              "lon": 120.244654,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1954,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46643,
+              "lon": 120.244818,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1988,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46623,
+              "lon": 120.24467,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46547,
+              "lon": 120.244295,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1979,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466008,
+              "lon": 120.244304,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1996,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466069,
+              "lon": 120.236896,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2003,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465398,
+              "lon": 120.239999,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1974,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465379,
+              "lon": 120.239914,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1974,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465533,
+              "lon": 120.241576,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2010,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.462586,
+              "lon": 120.245316,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2008,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "榮美藥品有限公司",
+              "lat": 23.463836,
+              "lon": 120.246396,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2013,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463836,
+              "lon": 120.246396,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464027,
+              "lon": 120.245945,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2020,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463804,
+              "lon": 120.24596,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463782,
+              "lon": 120.245871,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2009,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464364,
+              "lon": 120.246185,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.464474,
+              "lon": 120.246399,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.460966,
+              "lon": 120.247188,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2012,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463905,
+              "lon": 120.248231,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1990,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463796,
+              "lon": 120.245732,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1999,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464416,
+              "lon": 120.245112,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1977,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464978,
+              "lon": 120.244339,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1974,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464846,
+              "lon": 120.241179,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "博士聽有限公司朴子分公司",
+              "lat": 23.463665,
+              "lon": 120.243849,
+              "capital_bucket": "未登記",
+              "founding_year": 2016,
+              "is_branch": true,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463858,
+              "lon": 120.242102,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464044,
+              "lon": 120.243273,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1963,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46388,
+              "lon": 120.243745,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1974,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463908,
+              "lon": 120.240436,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2006,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464977,
+              "lon": 120.239146,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1981,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465174,
+              "lon": 120.244129,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1974,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.464658,
+              "lon": 120.243208,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1978,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.46395,
+              "lon": 120.242895,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1993,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463971,
+              "lon": 120.241496,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2025,
+              "is_branch": false,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.459453,
+              "lon": 120.245062,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2014,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.457133,
+              "lon": 120.244543,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2017,
+              "is_branch": false,
+              "road_tier": "unclassified"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.461877,
+              "lon": 120.242734,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2023,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "弘安醫藥有限公司朴子營業所",
+              "lat": 23.462017,
+              "lon": 120.24152,
+              "capital_bucket": "未登記",
+              "founding_year": 2012,
+              "is_branch": true,
+              "road_tier": "major"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.463624,
+              "lon": 120.242579,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.461612,
+              "lon": 120.238327,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1992,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.462794,
+              "lon": 120.242966,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2011,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458655,
+              "lon": 120.24276,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2002,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.458367,
+              "lon": 120.24214,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1985,
+              "is_branch": false,
+              "road_tier": "mid"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.468814,
+              "lon": 120.245254,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2015,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（合夥商號）",
+              "lat": 23.467001,
+              "lon": 120.244215,
+              "capital_bucket": "10-50萬",
+              "founding_year": 2019,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466483,
+              "lon": 120.243596,
+              "capital_bucket": "≤10萬",
+              "founding_year": 2024,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466234,
+              "lon": 120.243052,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1986,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.466106,
+              "lon": 120.243148,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1984,
+              "is_branch": false,
+              "road_tier": "minor"
+            },
+            {
+              "display_name": "（獨資商號）",
+              "lat": 23.465725,
+              "lon": 120.242571,
+              "capital_bucket": "≤10萬",
+              "founding_year": 1958,
+              "is_branch": false,
+              "road_tier": "minor"
+            }
+          ],
+          "nearest_by_site": {
+            "center": [
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464416,
+                "lon": 120.245112,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1977,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.038
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463796,
+                "lon": 120.245732,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1999,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.058
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464027,
+                "lon": 120.245945,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2020,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.068
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463782,
+                "lon": 120.245871,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2009,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.07
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463804,
+                "lon": 120.24596,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1986,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.077
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464364,
+                "lon": 120.246185,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2015,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.096
+              },
+              {
+                "display_name": "榮美藥品有限公司",
+                "lat": 23.463836,
+                "lon": 120.246396,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2013,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.118
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.463836,
+                "lon": 120.246396,
+                "capital_bucket": "10-50萬",
+                "founding_year": 2025,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.118
+              },
+              {
+                "display_name": "（合夥商號）",
+                "lat": 23.464474,
+                "lon": 120.246399,
+                "capital_bucket": "≤10萬",
+                "founding_year": 2024,
+                "is_branch": false,
+                "road_tier": "minor",
+                "distance_km": 0.121
+              },
+              {
+                "display_name": "（獨資商號）",
+                "lat": 23.464978,
+                "lon": 120.244339,
+                "capital_bucket": "≤10萬",
+                "founding_year": 1974,
+                "is_branch": false,
+                "road_tier": "major",
+                "distance_km": 0.136
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "market_context": {
+    "openclose_12m_all_industries_ring5": {
+      "open_12m": 57,
+      "close_12m": 38,
+      "net_12m": 19,
+      "window_start": "202511",
+      "window_end": "202610",
+      "note": "1 公里圈『全業態』（不篩 industry_major）近 12 個月開／關業事件，開/關同一個母體才能相減得淨增，用來代表商圈整體開關業動能（不是本篇任一業態自己的淨增，那個數字算不出來，見上方 open/close 覆蓋率說明）；供 00_verdict 的 build_competitors_verdict 使用"
+    }
+  },
+  "road_tier_reference": {
+    "buffer_m": 50.0,
+    "location_factor": {
+      "major": 1.36,
+      "mid": 0.46,
+      "minor": 0.65
+    },
+    "source_note": "臨路等級用篇⑪ articles/11_footfall/streets.geojson 的三檔道路（50m 緩衝，優先序 major>mid>minor）判斷；location_factor（店家密度比）直接借用篇⑪ data.json 的 streets.tiers.*.location_factor，不重算"
+  },
+  "honest_notes": [
+    "近 12 個月關店數無法拆到業態，只列全業態關店數對照量級。",
+    "商圈整體淨增是全業態合計，不是單一業態的淨增。",
+    "超商．超市的代碼含百貨公司，沒有獨立的超級市場代碼。"
+  ],
+  "method_notes": {
+    "type_selector_note": "7 個業態可選；咖啡與早餐、速食用細分行業代號比對。",
+    "convenience_dept_note": "超商．超市取便利商店與百貨公司兩類，沒有獨立的超級市場代碼。",
+    "primary_ring_note": "店家清單、地圖與統計取沿道路 1 公里範圍，公開區另列全縣密度對照。",
+    "display_name_note": "店名只用顯示名稱，獨資與合夥商號已遮罩，不顯示登記名稱。",
+    "capital_buckets": "資本額分五級，≤10萬至>1000萬；為 0 或無法判讀者不入分級。",
+    "branch_definition": "是否分店看稅籍有無母公司代碼，只輸出聚合計數。",
+    "founding_year_definition": "設立年份＝民國年 + 1911；直方圖顯示最近 10 年，更早的併入「更早」。",
+    "recent_years_definition": "「近 3 年新開店」＝設立年份 >= 資料年度 - 2（資料年度 2026）",
+    "road_tier_method": "1 公里圈內道路分三級，各取兩側 50 公尺；同時臨多級者算最高級。",
+    "site_selection_method": "選址點預設三個核心點之一，點地圖任意處可換點；距離為直線距離。",
+    "grid_method": "公開區只列網格，約 180-200 公尺一格，不列個別店家座標或名稱。",
+    "openclose_12m_note": "開店數只能篩到餐飲或零售大類；關店數無法拆業態，改列1 公里圈全業態關店數。",
+    "market_context_note": "全業態的開與關是同一母體，才能相減得淨增，代表商圈整體動能。",
+    "data_version": "2026-12-08",
+    "biz_events_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_chiayi_county",
+      "agency": "嘉義縣政府",
+      "dataset": "嘉義縣門牌位置",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/172873",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "biz_open",
+      "agency": "經濟部商業發展署",
+      "dataset": "商業設立登記清冊(月份)",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/6668",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "biz_close",
+      "agency": "經濟部商業發展署",
+      "dataset": "商業歇業登記清冊(月份)",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/6670",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "corp_open",
+      "agency": "經濟部商業發展署",
+      "dataset": "公司設立登記清冊(月份)",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/6047",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "corp_close",
+      "agency": "經濟部商業發展署",
+      "dataset": "公司解散登記清冊(月份)",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/6049",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

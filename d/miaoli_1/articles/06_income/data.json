@@ -1,0 +1,517 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "頭份市"
+    ],
+    "city": "苗栗縣"
+  },
+  "villages": [
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "蟠桃里",
+      "tax_units": 1497,
+      "total_income": 1827285,
+      "mean": 1221,
+      "median": 798,
+      "q1": 338,
+      "q3": 1648
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "後庄里",
+      "tax_units": 2240,
+      "total_income": 2882947,
+      "mean": 1287,
+      "median": 795,
+      "q1": 369,
+      "q3": 1610
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "文化里",
+      "tax_units": 1637,
+      "total_income": 1947374,
+      "mean": 1190,
+      "median": 763,
+      "q1": 356,
+      "q3": 1490
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "東庄里",
+      "tax_units": 2227,
+      "total_income": 2449869,
+      "mean": 1100,
+      "median": 740,
+      "q1": 349,
+      "q3": 1356
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "中興里",
+      "tax_units": 1286,
+      "total_income": 1529713,
+      "mean": 1190,
+      "median": 716,
+      "q1": 342,
+      "q3": 1503
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "土牛里",
+      "tax_units": 389,
+      "total_income": 333497,
+      "mean": 857,
+      "median": 648,
+      "q1": 342,
+      "q3": 1113
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "山下里",
+      "tax_units": 1718,
+      "total_income": 1775797,
+      "mean": 1034,
+      "median": 639,
+      "q1": 309,
+      "q3": 1275
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "合興里",
+      "tax_units": 1068,
+      "total_income": 1110505,
+      "mean": 1040,
+      "median": 634,
+      "q1": 295,
+      "q3": 1324
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "建國里",
+      "tax_units": 1316,
+      "total_income": 1194139,
+      "mean": 907,
+      "median": 599,
+      "q1": 315,
+      "q3": 1126
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "田寮里",
+      "tax_units": 1644,
+      "total_income": 1562226,
+      "mean": 950,
+      "median": 591,
+      "q1": 306,
+      "q3": 1158
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "興隆里",
+      "tax_units": 1716,
+      "total_income": 1759327,
+      "mean": 1025,
+      "median": 572,
+      "q1": 291,
+      "q3": 1158
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "民權里",
+      "tax_units": 957,
+      "total_income": 777809,
+      "mean": 813,
+      "median": 561,
+      "q1": 286,
+      "q3": 1054
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "成功里",
+      "tax_units": 1422,
+      "total_income": 1239503,
+      "mean": 872,
+      "median": 561,
+      "q1": 293,
+      "q3": 1046
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "忠孝里",
+      "tax_units": 1188,
+      "total_income": 1132089,
+      "mean": 953,
+      "median": 553,
+      "q1": 282,
+      "q3": 1116
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "和平里",
+      "tax_units": 380,
+      "total_income": 317485,
+      "mean": 835,
+      "median": 536,
+      "q1": 244,
+      "q3": 1035
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "頭份里",
+      "tax_units": 1241,
+      "total_income": 976023,
+      "mean": 786,
+      "median": 525,
+      "q1": 265,
+      "q3": 980
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "自強里",
+      "tax_units": 696,
+      "total_income": 592812,
+      "mean": 852,
+      "median": 519,
+      "q1": 262,
+      "q3": 1033
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "民族里",
+      "tax_units": 793,
+      "total_income": 595337,
+      "mean": 751,
+      "median": 507,
+      "q1": 260,
+      "q3": 970
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "上埔里",
+      "tax_units": 914,
+      "total_income": 685975,
+      "mean": 751,
+      "median": 506,
+      "q1": 272,
+      "q3": 898
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "廣興里",
+      "tax_units": 256,
+      "total_income": 176830,
+      "mean": 691,
+      "median": 495,
+      "q1": 246,
+      "q3": 821
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "下興里",
+      "tax_units": 877,
+      "total_income": 668959,
+      "mean": 763,
+      "median": 479,
+      "q1": 243,
+      "q3": 936
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "民生里",
+      "tax_units": 866,
+      "total_income": 625792,
+      "mean": 723,
+      "median": 475,
+      "q1": 261,
+      "q3": 829
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "新華里",
+      "tax_units": 1304,
+      "total_income": 898036,
+      "mean": 689,
+      "median": 470,
+      "q1": 250,
+      "q3": 864
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "尖山里",
+      "tax_units": 410,
+      "total_income": 256750,
+      "mean": 626,
+      "median": 467,
+      "q1": 260,
+      "q3": 799
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "尖下里",
+      "tax_units": 789,
+      "total_income": 523967,
+      "mean": 664,
+      "median": 463,
+      "q1": 253,
+      "q3": 849
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "信義里",
+      "tax_units": 271,
+      "total_income": 215695,
+      "mean": 796,
+      "median": 460,
+      "q1": 211,
+      "q3": 933
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "斗煥里",
+      "tax_units": 968,
+      "total_income": 635019,
+      "mean": 656,
+      "median": 447,
+      "q1": 247,
+      "q3": 782
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "濫坑里",
+      "tax_units": 772,
+      "total_income": 450096,
+      "mean": 583,
+      "median": 435,
+      "q1": 223,
+      "q3": 736
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "仁愛里",
+      "tax_units": 464,
+      "total_income": 319811,
+      "mean": 689,
+      "median": 435,
+      "q1": 222,
+      "q3": 846
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "上興里",
+      "tax_units": 851,
+      "total_income": 509967,
+      "mean": 599,
+      "median": 434,
+      "q1": 230,
+      "q3": 744
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "蘆竹里",
+      "tax_units": 406,
+      "total_income": 256767,
+      "mean": 632,
+      "median": 417,
+      "q1": 238,
+      "q3": 738
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "珊湖里",
+      "tax_units": 508,
+      "total_income": 313238,
+      "mean": 617,
+      "median": 409,
+      "q1": 232,
+      "q3": 756
+    },
+    {
+      "district": "頭份市",
+      "district_full": "苗栗縣頭份市",
+      "name": "流東里",
+      "tax_units": 639,
+      "total_income": 397487,
+      "mean": 622,
+      "median": 398,
+      "q1": 234,
+      "q3": 743
+    }
+  ],
+  "district_stats": {
+    "頭份市": {
+      "n": 33,
+      "tax_units_sum": 33710,
+      "total_income_sum": 30938126,
+      "weighted_mean": 917.8,
+      "mean_of_median": 546.9,
+      "median_of_median": 519.0,
+      "q1_of_median": 463.0,
+      "q3_of_median": 599.0,
+      "mean_of_q1": 276.5,
+      "mean_of_q3": 1038.5,
+      "n_raw_including_aggregates": 35,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 33,
+      "tax_units_sum": 33710,
+      "total_income_sum": 30938126,
+      "weighted_mean": 917.8,
+      "mean_of_median": 546.9,
+      "median_of_median": 519.0,
+      "q1_of_median": 463.0,
+      "q3_of_median": 599.0,
+      "mean_of_q1": 276.5,
+      "mean_of_q3": 1038.5,
+      "n_raw_including_aggregates": 35,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 275,
+      "tax_units_sum": 153490,
+      "total_income_sum": 120339263,
+      "weighted_mean": 784.0,
+      "mean_of_median": 465.4,
+      "median_of_median": 450.0,
+      "q1_of_median": 408.5,
+      "q3_of_median": 498.5,
+      "mean_of_q1": 238.5,
+      "mean_of_q3": 858.9,
+      "n_raw_including_aggregates": 313,
+      "n_aggregate_rows_excluded": 38
+    },
+    "city_rest": {
+      "n": 242,
+      "tax_units_sum": 119780,
+      "total_income_sum": 89401137,
+      "weighted_mean": 746.4,
+      "mean_of_median": 454.3,
+      "median_of_median": 446.0,
+      "q1_of_median": 405.0,
+      "q3_of_median": 482.8,
+      "mean_of_q1": 233.3,
+      "mean_of_q3": 834.5,
+      "n_raw_including_aggregates": 278,
+      "n_aggregate_rows_excluded": 36
+    }
+  },
+  "ring_coverage": {
+    "頭份市": {
+      "n_minstat_areas": 617,
+      "total_pop": 107405,
+      "pop_in_ring10": 61146,
+      "coverage_pct": 56.9
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "頭份市": {
+        "total": 49755,
+        "農業": {
+          "n": 1470,
+          "pct": 3.0
+        },
+        "工業": {
+          "n": 26070,
+          "pct": 52.4
+        },
+        "服務業": {
+          "n": 22215,
+          "pct": 44.6
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 56.9%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_miaoli",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（苗栗縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

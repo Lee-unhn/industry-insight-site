@@ -1,0 +1,142 @@
+# table: meta
+field,value
+meta.article_no,9
+meta.title,店面租金與不動產：實價登錄
+meta.data_date,2026-12-08
+meta.sale_data_date,2026-12-08
+meta.addr_points_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.season_note,內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 69.9% 落在民國 115 年
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,1000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.map_ring,3000
+meta.layer_short.ring5,1 公里圈
+meta.layer_short.ring10,2 公里圈（累計）
+meta.layer_short.dist_east,斗六市
+meta.layer_short.city,雲林縣
+meta.layer_tag_label.ring5,1 公里圈
+meta.layer_tag_label.ring10,2 公里圈
+meta.layer_tag_label.ring15,3 公里圈
+meta.layer_tag_label.dist_east,斗六市（圈外）
+meta.layer_tag_label.other,其他行政區
+meta.sparse_ring_layers,ring5; ring10
+layers.ring5,1 公里圈（單圈，店家分析核心圈）
+layers.ring10,2 公里圈（累計 1 公里＋2 公里，與篇①一致）
+layers.dist_east,斗六市（全區，鄉鎮市區欄直接篩選，不需地址落點）
+layers.city,雲林縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）
+rent_shop.ring5.n,4
+rent_shop.ring5.stats_available,false
+rent_shop.ring10.n,4
+rent_shop.ring10.stats_available,false
+rent_shop.dist_east.n,4
+rent_shop.dist_east.stats_available,false
+rent_shop.city.n,5
+rent_shop.city.stats_available,true
+rent_shop.city.n_valid_price,5
+rent_shop.city.per_ping.median,1193.4
+rent_shop.city.per_ping.q1,1097.5
+rent_shop.city.per_ping.q3,1371.9
+rent_shop.city.total.median,19950
+rent_shop.city.area_ping.median,18.23
+sale_shop.ring5.n,2
+sale_shop.ring5.stats_available,false
+sale_shop.ring10.n,3
+sale_shop.ring10.stats_available,false
+sale_shop.dist_east.n,4
+sale_shop.dist_east.stats_available,false
+sale_shop.city.n,13
+sale_shop.city.stats_available,true
+sale_shop.city.n_valid_price,13
+sale_shop.city.per_ping.median,232866.1
+sale_shop.city.per_ping.q1,108013.2
+sale_shop.city.per_ping.q3,410542.1
+sale_shop.city.total.median,8800000
+sale_shop.city.area_ping.median,27.65
+rent_residential.ring5.n,18
+rent_residential.ring5.stats_available,true
+rent_residential.ring5.per_ping_median,631.4
+rent_residential.ring10.n,101
+rent_residential.ring10.stats_available,true
+rent_residential.ring10.per_ping_median,750.4
+rent_residential.dist_east.n,163
+rent_residential.dist_east.stats_available,true
+rent_residential.dist_east.per_ping_median,674.4
+rent_residential.city.n,342
+rent_residential.city.stats_available,true
+rent_residential.city.per_ping_median,674.4
+join_stats.rent_all.total_count,365
+join_stats.rent_all.matched_count,348
+join_stats.rent_all.unmatched_count,17
+join_stats.rent_all.join_rate_pct,95.3
+join_stats.rent_all.unmatched_pct,4.7
+join_stats.sale_all.total_count,2247
+join_stats.sale_all.matched_count,1240
+join_stats.sale_all.unmatched_count,1007
+join_stats.sale_all.join_rate_pct,55.2
+join_stats.sale_all.unmatched_pct,44.8
+join_stats.rent_shop.total_count,5
+join_stats.rent_shop.matched_count,5
+join_stats.rent_shop.unmatched_count,0
+join_stats.rent_shop.join_rate_pct,100
+join_stats.rent_shop.unmatched_pct,0
+join_stats.sale_shop.total_count,13
+join_stats.sale_shop.matched_count,12
+join_stats.sale_shop.unmatched_count,1
+join_stats.sale_shop.join_rate_pct,92.3
+join_stats.sale_shop.unmatched_pct,7.7
+honest_notes,實價登錄門牌經模糊處理，租賃落點率約 95.3%，買賣約 55.2%; 1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數; 買賣店面以主要用途「商業用」近似，會漏掉住商用
+method_notes.scope,只含最新一季，單季揭露，不是累積資料
+method_notes.shop_criteria_rent,建物型態為「店面(店鋪)」
+method_notes.shop_criteria_sale,主要用途為「商業用」，買賣沒有乾淨的店面分類
+method_notes.residential_contrast_criteria,大樓、華廈、公寓、透天厝，不含店面、工廠、辦公
+method_notes.ping_conversion,1 坪＝3.305785 平方公尺
+method_notes.ping_m2_ratio,3.305785
+method_notes.rent_includes_parking_or_mgmt_fee,租金總額未拆分管理費，車位若有已含在總額內
+method_notes.join_method,沿用篇①的門牌落點方法
+method_notes.unmatched_note,未落點的案件仍計入斗六市與全縣，只有1 公里圈、2 公里圈會排除
+method_notes.min_n_for_stats,5
+method_notes.map_grid_cell_m,100
+method_notes.map_privacy_note,地圖點位偏移到 100 公尺網格中心，不顯示門牌
+method_notes.data_version,2026-12-08
+
+# table: scatter_rent_shop
+per_ping,area_ping,layer_tag
+3877.7,3.87,other
+1371.9,18.23,ring5
+267.8,66.89,ring5
+1193.4,16.7,ring5
+1097.5,59.14,ring5
+
+# table: scatter_sale_shop
+per_ping,area_ping,layer_tag
+165467.8,53.67,other
+104965.3,14.99,ring5
+108013.2,18.52,other
+4535.5,65.92,other
+100112.4,339.61,other
+202952.1,23.06,ring5
+652800,53.62,other
+379725.6,27.65,ring10
+409484.3,30.77,other
+424604.9,18.89,other
+410542.1,21.44,other
+491600,44.75,other
+232866.1,15.55,dist_east
+
+# table: map_points
+type,lon,lat,ring,count
+rent,120.54152,23.71332,1000,1
+rent,120.54153,23.70971,1000,2
+rent,120.54447,23.71062,1000,1
+sale,120.53366,23.71601,2000,1
+sale,120.54152,23.71151,1000,1
+sale,120.54643,23.71153,1000,1
+
+# table: provenance
+id,agency,dataset,year,url,licence
+realprice_rent_yunlin,內政部,內政部實價登錄（租賃，雲林縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+realprice_sale_yunlin,內政部,內政部實價登錄（買賣，雲林縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+addr_points_yunlin,雲林縣政府,雲林縣門牌座標資料,擷取 2026-12-08,https://data.gov.tw/dataset/166201,政府資料開放授權條款-第1版

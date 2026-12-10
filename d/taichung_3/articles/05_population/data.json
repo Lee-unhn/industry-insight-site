@@ -1,0 +1,562 @@
+{
+  "meta": {
+    "article_no": 5,
+    "title": "居住人口結構：年齡、性別、戶數",
+    "data_date": "2026-12-08",
+    "census_period": "113Y12M",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 2000,
+    "ring_roles": {
+      "store": 1000,
+      "pop": 2000,
+      "access": 3000
+    },
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "taichung_3",
+    "district_name": "臺中市北區崇德路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "北區崇德路商圈",
+        "lat": 24.1671181,
+        "lon": 120.6808415
+      }
+    ]
+  },
+  "ring_area_km2": {
+    "1000": 2.47,
+    "2000": 9.19,
+    "3000": 20.3
+  },
+  "rings": {
+    "1000": {
+      "area_weighted": {
+        "population": 65120,
+        "households": 28439,
+        "male": 30552,
+        "female": 34568,
+        "sex_ratio": 88.4,
+        "avg_household_size": 2.29,
+        "minstat_count": 308,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 7885,
+            "male": 4061,
+            "female": 3824,
+            "pct": 12.1
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 45018,
+            "male": 21195,
+            "female": 23823,
+            "pct": 69.1
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 12218,
+            "male": 5297,
+            "female": 6921,
+            "pct": 18.8
+          }
+        }
+      },
+      "centroid": {
+        "population": 64380,
+        "households": 28048,
+        "male": 30259,
+        "female": 34121,
+        "sex_ratio": 88.7,
+        "avg_household_size": 2.3,
+        "minstat_count": 256,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 7783,
+            "male": 4017,
+            "female": 3766,
+            "pct": 12.1
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 44505,
+            "male": 20985,
+            "female": 23520,
+            "pct": 69.1
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 12092,
+            "male": 5257,
+            "female": 6835,
+            "pct": 18.8
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 740,
+        "population_diff_pct": 1.1,
+        "households_diff": 391,
+        "households_diff_pct": 1.4
+      }
+    },
+    "2000": {
+      "area_weighted": {
+        "population": 198632,
+        "households": 85653,
+        "male": 93256,
+        "female": 105377,
+        "sex_ratio": 88.5,
+        "avg_household_size": 2.32,
+        "minstat_count": 889,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 22701,
+            "male": 11677,
+            "female": 11024,
+            "pct": 11.4
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 138003,
+            "male": 65124,
+            "female": 72880,
+            "pct": 69.5
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 37928,
+            "male": 16455,
+            "female": 21473,
+            "pct": 19.1
+          }
+        }
+      },
+      "centroid": {
+        "population": 196124,
+        "households": 84464,
+        "male": 92029,
+        "female": 104095,
+        "sex_ratio": 88.4,
+        "avg_household_size": 2.32,
+        "minstat_count": 801,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 22511,
+            "male": 11600,
+            "female": 10911,
+            "pct": 11.5
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 136215,
+            "male": 64192,
+            "female": 72023,
+            "pct": 69.5
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 37398,
+            "male": 16237,
+            "female": 21161,
+            "pct": 19.1
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 2508,
+        "population_diff_pct": 1.3,
+        "households_diff": 1189,
+        "households_diff_pct": 1.4
+      }
+    },
+    "3000": {
+      "area_weighted": {
+        "population": 381619,
+        "households": 163870,
+        "male": 180428,
+        "female": 201190,
+        "sex_ratio": 89.7,
+        "avg_household_size": 2.33,
+        "minstat_count": 1697,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 43678,
+            "male": 22634,
+            "female": 21044,
+            "pct": 11.4
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 265679,
+            "male": 126492,
+            "female": 139187,
+            "pct": 69.6
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 72261,
+            "male": 31302,
+            "female": 40959,
+            "pct": 18.9
+          }
+        }
+      },
+      "centroid": {
+        "population": 379747,
+        "households": 162959,
+        "male": 179587,
+        "female": 200160,
+        "sex_ratio": 89.7,
+        "avg_household_size": 2.33,
+        "minstat_count": 1568,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 43277,
+            "male": 22436,
+            "female": 20841,
+            "pct": 11.4
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 264239,
+            "male": 125855,
+            "female": 138384,
+            "pct": 69.6
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 72231,
+            "male": 31296,
+            "female": 40935,
+            "pct": 19.0
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 1872,
+        "population_diff_pct": 0.5,
+        "households_diff": 911,
+        "households_diff_pct": 0.6
+      }
+    }
+  },
+  "districts": {
+    "city": {
+      "name": "臺中市全市",
+      "population": 2859409,
+      "households": 1107585,
+      "male": 1395920,
+      "female": 1463489,
+      "sex_ratio": 95.4,
+      "avg_household_size": 2.58,
+      "minstat_count": 17218,
+      "age_bands": {
+        "age_0_14": {
+          "label": "0-14 歲",
+          "count": 372554,
+          "male": 193122,
+          "female": 179432,
+          "pct": 13.0
+        },
+        "age_15_64": {
+          "label": "15-64 歲",
+          "count": 2012954,
+          "male": 989848,
+          "female": 1023106,
+          "pct": 70.4
+        },
+        "age_65_up": {
+          "label": "65 歲以上",
+          "count": 473901,
+          "male": 212950,
+          "female": 260951,
+          "pct": 16.6
+        }
+      }
+    },
+    "town_66000050": {
+      "name": "北區",
+      "population": 144724,
+      "households": 64680,
+      "male": 68485,
+      "female": 76239,
+      "sex_ratio": 89.8,
+      "avg_household_size": 2.24,
+      "minstat_count": 641,
+      "age_bands": {
+        "age_0_14": {
+          "label": "0-14 歲",
+          "count": 15741,
+          "male": 8039,
+          "female": 7702,
+          "pct": 10.9
+        },
+        "age_15_64": {
+          "label": "15-64 歲",
+          "count": 99385,
+          "male": 47474,
+          "female": 51911,
+          "pct": 68.7
+        },
+        "age_65_up": {
+          "label": "65 歲以上",
+          "count": 29598,
+          "male": 12972,
+          "female": 16626,
+          "pct": 20.5
+        }
+      }
+    },
+    "town_66000080": {
+      "name": "北屯區",
+      "population": 312923,
+      "households": 128680,
+      "male": 148238,
+      "female": 164685,
+      "sex_ratio": 90.0,
+      "avg_household_size": 2.43,
+      "minstat_count": 1088,
+      "age_bands": {
+        "age_0_14": {
+          "label": "0-14 歲",
+          "count": 43810,
+          "male": 22593,
+          "female": 21217,
+          "pct": 14.0
+        },
+        "age_15_64": {
+          "label": "15-64 歲",
+          "count": 221837,
+          "male": 105024,
+          "female": 116813,
+          "pct": 70.9
+        },
+        "age_65_up": {
+          "label": "65 歲以上",
+          "count": 47276,
+          "male": 20621,
+          "female": 26655,
+          "pct": 15.1
+        }
+      }
+    }
+  },
+  "age_pyramid": {
+    "granularity": "一級發布區（CODE1）",
+    "district_label": "北區（涵蓋北區的一級發布區聚合，非 2 公里圈）",
+    "note": "五歲年齡組資料只發布到一級發布區，無法對到距離圈幾何，退回涵蓋北區的一級發布區聚合並標明（規格 #3 圖 E）",
+    "n_code1_areas": 459,
+    "bands": [
+      {
+        "label": "0-4",
+        "total": 4288,
+        "male": 2246,
+        "female": 2042
+      },
+      {
+        "label": "5-9",
+        "total": 5875,
+        "male": 2994,
+        "female": 2881
+      },
+      {
+        "label": "10-14",
+        "total": 5577,
+        "male": 2798,
+        "female": 2779
+      },
+      {
+        "label": "15-19",
+        "total": 5820,
+        "male": 3062,
+        "female": 2758
+      },
+      {
+        "label": "20-24",
+        "total": 7158,
+        "male": 3646,
+        "female": 3512
+      },
+      {
+        "label": "25-29",
+        "total": 9414,
+        "male": 4724,
+        "female": 4690
+      },
+      {
+        "label": "30-34",
+        "total": 10571,
+        "male": 5249,
+        "female": 5322
+      },
+      {
+        "label": "35-39",
+        "total": 10330,
+        "male": 5139,
+        "female": 5191
+      },
+      {
+        "label": "40-44",
+        "total": 11968,
+        "male": 5781,
+        "female": 6187
+      },
+      {
+        "label": "45-49",
+        "total": 11426,
+        "male": 5231,
+        "female": 6195
+      },
+      {
+        "label": "50-54",
+        "total": 10474,
+        "male": 4738,
+        "female": 5736
+      },
+      {
+        "label": "55-59",
+        "total": 10973,
+        "male": 4878,
+        "female": 6095
+      },
+      {
+        "label": "60-64",
+        "total": 11251,
+        "male": 5026,
+        "female": 6225
+      },
+      {
+        "label": "65-69",
+        "total": 10544,
+        "male": 4796,
+        "female": 5748
+      },
+      {
+        "label": "70-74",
+        "total": 8695,
+        "male": 3939,
+        "female": 4756
+      },
+      {
+        "label": "75-79",
+        "total": 4623,
+        "male": 2022,
+        "female": 2601
+      },
+      {
+        "label": "80-84",
+        "total": 2982,
+        "male": 1192,
+        "female": 1790
+      },
+      {
+        "label": "85-89",
+        "total": 1722,
+        "male": 632,
+        "female": 1090
+      },
+      {
+        "label": "90-94",
+        "total": 730,
+        "male": 256,
+        "female": 474
+      },
+      {
+        "label": "95-99",
+        "total": 258,
+        "male": 114,
+        "female": 144
+      },
+      {
+        "label": "100+",
+        "total": 44,
+        "male": 21,
+        "female": 23
+      }
+    ],
+    "total_population": 144723,
+    "reconcile_diff_vs_age3": -1
+  },
+  "method_notes": {
+    "primary_ring": 2000,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "area_weighted_method": "依每個統計區落在圈內的面積比例，分配人口、戶數、性別與年齡",
+    "centroid_method": "統計區的代表點落在圈內，就整區算進該圈，不拆分",
+    "method_diff_note": "兩法人口差距：1 公里圈 +1.1%、2 公里圈 +1.3%、3 公里圈 +0.5%",
+    "household_data_caveat": "戶數取自同一份人口統計，另以人工抽樣交叉核對",
+    "age_pyramid_granularity": "一級發布區",
+    "age_pyramid_note": "五歲年齡組只發布到一級發布區，改用涵蓋北區的一級發布區合計",
+    "district_prefix_map": {
+      "中區": "A6601",
+      "北區": "A6605",
+      "北屯區": "A6608",
+      "南區": "A6603",
+      "南屯區": "A6607",
+      "大里區": "A6628",
+      "太平區": "A6627",
+      "東區": "A6602",
+      "潭子區": "A6617",
+      "神岡區": "A6616",
+      "西區": "A6604",
+      "西屯區": "A6606",
+      "豐原區": "A6609"
+    },
+    "data_period": "113Y12M",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "人口與戶數是統計估計，不是逐戶普查的計數。",
+    "面積加權法按交集面積拆分，質心落圈法整區算入或算出。",
+    "年齡金字塔只到一級發布區，改用涵蓋北區的合計代表。"
+  ],
+  "provenance": [
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_age3_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區三段年齡組性別人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18370",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_age5_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區五歲年齡組性別人口統計（一級發布區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18369",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

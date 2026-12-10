@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "彰化市中正路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "changhua_2",
+    "district_name": "彰化縣彰化市中正路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "彰化市中正路商圈",
+        "lat": 24.0793965,
+        "lon": 120.5412706
+      }
+    ]
+  },
+  "join": {
+    "total_count": 81586,
+    "matched_count": 78729,
+    "unmatched_count": 2857,
+    "join_rate_pct": 96.5,
+    "unmatched_pct": 3.5
+  },
+  "ring_area_km2": {
+    "1000": 1.931246,
+    "2000": 7.840628,
+    "3000": 15.826194
+  },
+  "store_counts": {
+    "single": {
+      "1000": 3420,
+      "2000": 5186,
+      "3000": 3641
+    },
+    "cumulative": {
+      "1000": 3420,
+      "2000": 8606,
+      "3000": 12247
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 3420,
+        "restaurant": 729,
+        "retail": 1159,
+        "restaurant_pct": 21.3,
+        "retail_pct": 33.9
+      },
+      "2000": {
+        "total": 5186,
+        "restaurant": 714,
+        "retail": 1236,
+        "restaurant_pct": 13.8,
+        "retail_pct": 23.8
+      },
+      "3000": {
+        "total": 3641,
+        "restaurant": 210,
+        "retail": 660,
+        "restaurant_pct": 5.8,
+        "retail_pct": 18.1
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 3420,
+        "restaurant": 729,
+        "retail": 1159,
+        "restaurant_pct": 21.3,
+        "retail_pct": 33.9
+      },
+      "2000": {
+        "total": 8606,
+        "restaurant": 1443,
+        "retail": 2395,
+        "restaurant_pct": 16.8,
+        "retail_pct": 27.8
+      },
+      "3000": {
+        "total": 12247,
+        "restaurant": 1653,
+        "retail": 3055,
+        "restaurant_pct": 13.5,
+        "retail_pct": 24.9
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 559
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 188
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 184
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 138
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 105
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 86
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 81
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 59
+    },
+    {
+      "code": "6499",
+      "name": "未分類其他金融服務業",
+      "count": 57
+    },
+    {
+      "code": "9324",
+      "name": "遊戲場",
+      "count": 52
+    },
+    {
+      "code": "4739",
+      "name": "其他服飾品零售業",
+      "count": 50
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 50
+    }
+  ],
+  "density": {
+    "ring5_store_count": 3420,
+    "ring5_area_km2": 1.931246,
+    "ring5_density_per_km2": 1770.9,
+    "city_store_count": 81586,
+    "city_area_km2": 1244.55,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 65.55,
+    "density_ratio_vs_city": 27.0
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 3420,
+      "公司": {
+        "count": 327,
+        "pct": 9.6
+      },
+      "有限公司": {
+        "count": 515,
+        "pct": 15.1
+      },
+      "獨資": {
+        "count": 2281,
+        "pct": 66.7
+      },
+      "其他": {
+        "count": 297,
+        "pct": 8.7
+      }
+    },
+    "2000": {
+      "total": 5186,
+      "公司": {
+        "count": 483,
+        "pct": 9.3
+      },
+      "有限公司": {
+        "count": 1405,
+        "pct": 27.1
+      },
+      "獨資": {
+        "count": 2903,
+        "pct": 56.0
+      },
+      "其他": {
+        "count": 395,
+        "pct": 7.6
+      }
+    },
+    "3000": {
+      "total": 3641,
+      "公司": {
+        "count": 388,
+        "pct": 10.7
+      },
+      "有限公司": {
+        "count": 1242,
+        "pct": 34.1
+      },
+      "獨資": {
+        "count": 1769,
+        "pct": 48.6
+      },
+      "其他": {
+        "count": 242,
+        "pct": 6.6
+      }
+    }
+  },
+  "honest_notes": [
+    "全縣 81,586 家中有 2,857 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對彰化縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 96.5,
+    "unmatched_pct": 3.5,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_changhua",
+      "agency": "彰化縣政府",
+      "dataset": "彰化縣門牌點位資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/170727",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

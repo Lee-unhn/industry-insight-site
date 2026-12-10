@@ -1,0 +1,138 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,斗六市
+meta.city,雲林縣
+district_stats.斗六市.n,40
+district_stats.斗六市.tax_units_sum,30596
+district_stats.斗六市.total_income_sum,23272430
+district_stats.斗六市.weighted_mean,760.6
+district_stats.斗六市.mean_of_median,494.8
+district_stats.斗六市.median_of_median,485.5
+district_stats.斗六市.q1_of_median,438.8
+district_stats.斗六市.q3_of_median,531.8
+district_stats.斗六市.mean_of_q1,249.2
+district_stats.斗六市.mean_of_q3,926.6
+district_stats.斗六市.n_raw_including_aggregates,42
+district_stats.斗六市.n_aggregate_rows_excluded,2
+district_stats.ring10.n,40
+district_stats.ring10.tax_units_sum,30596
+district_stats.ring10.total_income_sum,23272430
+district_stats.ring10.weighted_mean,760.6
+district_stats.ring10.mean_of_median,494.8
+district_stats.ring10.median_of_median,485.5
+district_stats.ring10.q1_of_median,438.8
+district_stats.ring10.q3_of_median,531.8
+district_stats.ring10.mean_of_q1,249.2
+district_stats.ring10.mean_of_q3,926.6
+district_stats.ring10.n_raw_including_aggregates,42
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,392
+district_stats.city.tax_units_sum,148025
+district_stats.city.total_income_sum,103076957
+district_stats.city.weighted_mean,696.3
+district_stats.city.mean_of_median,453.6
+district_stats.city.median_of_median,445.5
+district_stats.city.q1_of_median,409.8
+district_stats.city.q3_of_median,490.2
+district_stats.city.mean_of_q1,223.8
+district_stats.city.mean_of_q3,833.3
+district_stats.city.n_raw_including_aggregates,434
+district_stats.city.n_aggregate_rows_excluded,42
+district_stats.city_rest.n,352
+district_stats.city_rest.tax_units_sum,117429
+district_stats.city_rest.total_income_sum,79804527
+district_stats.city_rest.weighted_mean,679.6
+district_stats.city_rest.mean_of_median,449
+district_stats.city_rest.median_of_median,441.5
+district_stats.city_rest.q1_of_median,407
+district_stats.city_rest.q3_of_median,486
+district_stats.city_rest.mean_of_q1,220.9
+district_stats.city_rest.mean_of_q3,822.7
+district_stats.city_rest.n_raw_including_aggregates,392
+district_stats.city_rest.n_aggregate_rows_excluded,40
+ring_coverage.斗六市.n_minstat_areas,869
+ring_coverage.斗六市.total_pop,108910
+ring_coverage.斗六市.pop_in_ring10,51067
+ring_coverage.斗六市.coverage_pct,46.9
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.斗六市.total,53580
+census_occupation.districts.斗六市.農業.n,4445
+census_occupation.districts.斗六市.農業.pct,8.3
+census_occupation.districts.斗六市.工業.n,22019
+census_occupation.districts.斗六市.工業.pct,41.1
+census_occupation.districts.斗六市.服務業.n,27116
+census_occupation.districts.斗六市.服務業.pct,50.6
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 46.9%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+斗六市,雲林縣斗六市,龍潭里,649,810932,1250,746,342,1656
+斗六市,雲林縣斗六市,保庄里,1992,1668078,837,589,277,1105
+斗六市,雲林縣斗六市,三平里,1836,1650952,899,585,276,1188
+斗六市,雲林縣斗六市,明德里,1357,1170029,862,582,285,1087
+斗六市,雲林縣斗六市,忠孝里,437,384412,880,580,273,1062
+斗六市,雲林縣斗六市,中和里,238,194803,818,579,239,1072
+斗六市,雲林縣斗六市,成功里,909,792170,871,574,270,1054
+斗六市,雲林縣斗六市,正心里,723,735100,1017,571,295,1122
+斗六市,雲林縣斗六市,太平里,261,228228,874,565,291,1076
+斗六市,雲林縣斗六市,鎮東里,863,672414,779,537,266,1018
+斗六市,雲林縣斗六市,崙峯里,853,687962,807,530,276,1046
+斗六市,雲林縣斗六市,嘉東里,543,429521,791,530,260,1068
+斗六市,雲林縣斗六市,文化里,827,676957,819,530,288,1050
+斗六市,雲林縣斗六市,溝埧里,244,194302,796,523,258,1074
+斗六市,雲林縣斗六市,鎮南里,1201,924643,770,514,268,946
+斗六市,雲林縣斗六市,長平里,629,423227,673,509,291,848
+斗六市,雲林縣斗六市,鎮西里,1217,1026678,844,507,255,1031
+斗六市,雲林縣斗六市,公正里,1060,794007,749,497,252,952
+斗六市,雲林縣斗六市,信義里,213,194518,913,494,248,997
+斗六市,雲林縣斗六市,公誠里,715,556019,778,487,263,972
+斗六市,雲林縣斗六市,久安里,767,541600,706,484,219,879
+斗六市,雲林縣斗六市,社口里,749,553821,739,476,240,933
+斗六市,雲林縣斗六市,鎮北里,930,648116,697,473,249,884
+斗六市,雲林縣斗六市,長安里,1105,742441,672,467,234,833
+斗六市,雲林縣斗六市,仁愛里,332,275628,830,466,226,852
+斗六市,雲林縣斗六市,林頭里,1327,896721,676,462,239,863
+斗六市,雲林縣斗六市,溪洲里,1013,620199,612,458,246,731
+斗六市,雲林縣斗六市,榴南里,753,460608,612,458,255,737
+斗六市,雲林縣斗六市,虎溪里,1068,772763,724,457,233,819
+斗六市,雲林縣斗六市,光興里,221,159413,721,439,235,777
+斗六市,雲林縣斗六市,四維里,185,119584,646,438,179,746
+斗六市,雲林縣斗六市,十三里,322,211669,657,438,235,783
+斗六市,雲林縣斗六市,八德里,1053,680296,646,436,236,801
+斗六市,雲林縣斗六市,梅林里,498,343813,690,435,233,772
+斗六市,雲林縣斗六市,榴中里,1465,867719,592,420,238,708
+斗六市,雲林縣斗六市,重光里,723,438416,606,407,207,681
+斗六市,雲林縣斗六市,江厝里,657,368660,561,397,191,683
+斗六市,雲林縣斗六市,榴北里,289,141750,490,386,212,638
+斗六市,雲林縣斗六市,湖山里,250,140392,562,383,200,714
+斗六市,雲林縣斗六市,三光里,122,73869,605,381,186,808
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_yunlin,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（雲林縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

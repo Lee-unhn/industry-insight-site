@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "article_no": 4,
+    "title": "店家規模：資本額、組織別、連鎖 vs 獨立",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "chiayi_city_1",
+    "district_name": "嘉義市東區民族路商圈"
+  },
+  "scope": {
+    "ring5_total_stores": 4460,
+    "city_total_stores": 20706,
+    "restaurant_count_ring5": 1030,
+    "retail_count_ring5": 1682,
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    }
+  },
+  "capital": {
+    "restaurant_ring5": {
+      "total": 1030,
+      "registered_count": 986,
+      "unregistered": {
+        "count": 44,
+        "pct_of_total": 4.3
+      },
+      "median_registered_capital": 30000.0,
+      "buckets": [
+        {
+          "label": "≤10萬",
+          "count": 745,
+          "pct_of_registered": 75.6
+        },
+        {
+          "label": "10-50萬",
+          "count": 196,
+          "pct_of_registered": 19.9
+        },
+        {
+          "label": "50-200萬",
+          "count": 32,
+          "pct_of_registered": 3.2
+        },
+        {
+          "label": "200-1000萬",
+          "count": 12,
+          "pct_of_registered": 1.2
+        },
+        {
+          "label": ">1000萬",
+          "count": 1,
+          "pct_of_registered": 0.1
+        }
+      ]
+    },
+    "retail_ring5": {
+      "total": 1682,
+      "registered_count": 1532,
+      "unregistered": {
+        "count": 150,
+        "pct_of_total": 8.9
+      },
+      "median_registered_capital": 20000.0,
+      "buckets": [
+        {
+          "label": "≤10萬",
+          "count": 1137,
+          "pct_of_registered": 74.2
+        },
+        {
+          "label": "10-50萬",
+          "count": 252,
+          "pct_of_registered": 16.4
+        },
+        {
+          "label": "50-200萬",
+          "count": 85,
+          "pct_of_registered": 5.5
+        },
+        {
+          "label": "200-1000萬",
+          "count": 41,
+          "pct_of_registered": 2.7
+        },
+        {
+          "label": ">1000萬",
+          "count": 17,
+          "pct_of_registered": 1.1
+        }
+      ]
+    },
+    "restaurant_city": {
+      "total": 3039,
+      "registered_count": 2927,
+      "unregistered": {
+        "count": 112,
+        "pct_of_total": 3.7
+      },
+      "median_registered_capital": 30000.0,
+      "buckets": [
+        {
+          "label": "≤10萬",
+          "count": 2228,
+          "pct_of_registered": 76.1
+        },
+        {
+          "label": "10-50萬",
+          "count": 563,
+          "pct_of_registered": 19.2
+        },
+        {
+          "label": "50-200萬",
+          "count": 87,
+          "pct_of_registered": 3.0
+        },
+        {
+          "label": "200-1000萬",
+          "count": 42,
+          "pct_of_registered": 1.4
+        },
+        {
+          "label": ">1000萬",
+          "count": 7,
+          "pct_of_registered": 0.2
+        }
+      ]
+    },
+    "retail_city": {
+      "total": 6045,
+      "registered_count": 5517,
+      "unregistered": {
+        "count": 528,
+        "pct_of_total": 8.7
+      },
+      "median_registered_capital": 50000.0,
+      "buckets": [
+        {
+          "label": "≤10萬",
+          "count": 3772,
+          "pct_of_registered": 68.4
+        },
+        {
+          "label": "10-50萬",
+          "count": 1122,
+          "pct_of_registered": 20.3
+        },
+        {
+          "label": "50-200萬",
+          "count": 350,
+          "pct_of_registered": 6.3
+        },
+        {
+          "label": "200-1000萬",
+          "count": 223,
+          "pct_of_registered": 4.0
+        },
+        {
+          "label": ">1000萬",
+          "count": 50,
+          "pct_of_registered": 0.9
+        }
+      ]
+    }
+  },
+  "org_type": {
+    "restaurant_ring5": {
+      "total": 1030,
+      "公司": {
+        "count": 26,
+        "pct": 2.5
+      },
+      "有限公司": {
+        "count": 29,
+        "pct": 2.8
+      },
+      "獨資": {
+        "count": 910,
+        "pct": 88.3
+      },
+      "其他": {
+        "count": 65,
+        "pct": 6.3
+      }
+    },
+    "retail_ring5": {
+      "total": 1682,
+      "公司": {
+        "count": 109,
+        "pct": 6.5
+      },
+      "有限公司": {
+        "count": 94,
+        "pct": 5.6
+      },
+      "獨資": {
+        "count": 1359,
+        "pct": 80.8
+      },
+      "其他": {
+        "count": 120,
+        "pct": 7.1
+      }
+    },
+    "restaurant_city": {
+      "total": 3039,
+      "公司": {
+        "count": 80,
+        "pct": 2.6
+      },
+      "有限公司": {
+        "count": 91,
+        "pct": 3.0
+      },
+      "獨資": {
+        "count": 2703,
+        "pct": 88.9
+      },
+      "其他": {
+        "count": 165,
+        "pct": 5.4
+      }
+    },
+    "retail_city": {
+      "total": 6045,
+      "公司": {
+        "count": 366,
+        "pct": 6.1
+      },
+      "有限公司": {
+        "count": 535,
+        "pct": 8.9
+      },
+      "獨資": {
+        "count": 4691,
+        "pct": 77.6
+      },
+      "其他": {
+        "count": 453,
+        "pct": 7.5
+      }
+    }
+  },
+  "branch": {
+    "restaurant_by_ring": {
+      "1000": {
+        "total": 1030,
+        "branch_count": 44,
+        "branch_pct": 4.3
+      },
+      "2000": {
+        "total": 873,
+        "branch_count": 28,
+        "branch_pct": 3.2
+      },
+      "3000": {
+        "total": 826,
+        "branch_count": 36,
+        "branch_pct": 4.4
+      }
+    },
+    "retail_by_ring": {
+      "1000": {
+        "total": 1682,
+        "branch_count": 150,
+        "branch_pct": 8.9
+      },
+      "2000": {
+        "total": 1354,
+        "branch_count": 125,
+        "branch_pct": 9.2
+      },
+      "3000": {
+        "total": 1826,
+        "branch_count": 152,
+        "branch_pct": 8.3
+      }
+    }
+  },
+  "same_name_chain_estimate": {
+    "restaurant_ring5": {
+      "threshold": 3,
+      "n_groups": 0,
+      "stores_in_groups": 0,
+      "pct_of_total": 0.0
+    },
+    "retail_ring5": {
+      "threshold": 3,
+      "n_groups": 0,
+      "stores_in_groups": 0,
+      "pct_of_total": 0.0
+    },
+    "restaurant_city": {
+      "threshold": 3,
+      "n_groups": 0,
+      "stores_in_groups": 0,
+      "pct_of_total": 0.0
+    },
+    "retail_city": {
+      "threshold": 3,
+      "n_groups": 7,
+      "stores_in_groups": 31,
+      "pct_of_total": 0.5
+    }
+  },
+  "founding_year": {
+    "restaurant_ring5": {
+      "recent_years_window": 5,
+      "recent_cutoff_year": 2022,
+      "recent_count": 418,
+      "recent_pct": 40.6
+    },
+    "retail_ring5": {
+      "recent_years_window": 5,
+      "recent_cutoff_year": 2022,
+      "recent_count": 311,
+      "recent_pct": 18.5
+    },
+    "restaurant_city": {
+      "recent_years_window": 5,
+      "recent_cutoff_year": 2022,
+      "recent_count": 1060,
+      "recent_pct": 34.9
+    },
+    "retail_city": {
+      "recent_years_window": 5,
+      "recent_cutoff_year": 2022,
+      "recent_count": 1420,
+      "recent_pct": 23.5
+    },
+    "histogram_ring5": {
+      "restaurant": {
+        "window_start_year": 2012,
+        "window_end_year": 2026,
+        "years": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "counts": [
+          19,
+          15,
+          29,
+          33,
+          27,
+          39,
+          45,
+          44,
+          47,
+          64,
+          62,
+          75,
+          94,
+          87,
+          100
+        ],
+        "older_count": 250
+      },
+      "retail": {
+        "window_start_year": 2012,
+        "window_end_year": 2026,
+        "years": [
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ],
+        "counts": [
+          29,
+          25,
+          31,
+          53,
+          33,
+          45,
+          34,
+          49,
+          47,
+          53,
+          46,
+          65,
+          59,
+          78,
+          63
+        ],
+        "older_count": 972
+      }
+    }
+  },
+  "combined_ring5": {
+    "branch_pct": 7.2,
+    "recent5_pct": 26.9
+  },
+  "honest_notes": [
+    "分店拆到每一格後家數少（餐飲 44 家、零售 150 家），請同時看家數",
+    "分店資本多登記在總公司，未登記比例偏高屬正常",
+    "1 公里圈內同名商號 3 家以上的組數為 0，只列組數"
+  ],
+  "method_notes": {
+    "ring_scope": "以沿道路 1 公里圈為主，另列全市同業種對照；分店占比另列 2 公里／3 公里圈",
+    "capital_buckets": "依登記資本額分五段：≤10萬／10-50萬／50-200萬／200-1000萬／>1000萬",
+    "capital_unregistered_note": "資本額為 0 的另列「未登記」，不算進分段與中位數",
+    "org_type_buckets": "分四類：公司（含分公司）、有限公司、獨資、其他（合夥、合作社等）",
+    "branch_definition": "稅籍登記有填母公司代碼的店家算分店",
+    "same_name_chain_definition": "同名商號在同一範圍出現 3 次以上算一組，只計組數與店數",
+    "founding_year_definition": "設立年份＝民國年加 1911",
+    "recent_years_definition": "設立年份落在 2022-2026",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_chiayi_city",
+      "agency": "嘉義市政府",
+      "dataset": "嘉義市門牌位置",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/179401",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

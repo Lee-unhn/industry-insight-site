@@ -1,0 +1,354 @@
+{
+  "meta": {
+    "article_no": 9,
+    "title": "店面租金與不動產：實價登錄",
+    "data_date": "2026-12-08",
+    "sale_data_date": "2026-12-08",
+    "addr_points_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "season_note": "內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 80.2% 落在民國 115 年",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "map_ring": 3000,
+    "layer_short": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈（累計）",
+      "dist_east": "頭份市",
+      "city": "苗栗縣"
+    },
+    "layer_tag_label": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈",
+      "ring15": "3 公里圈",
+      "dist_east": "頭份市（圈外）",
+      "other": "其他行政區"
+    },
+    "sparse_ring_layers": [
+      "ring5",
+      "ring10"
+    ]
+  },
+  "layers": {
+    "ring5": "1 公里圈（單圈，店家分析核心圈）",
+    "ring10": "2 公里圈（累計 1 公里＋2 公里，與篇①一致）",
+    "dist_east": "頭份市（全區，鄉鎮市區欄直接篩選，不需地址落點）",
+    "city": "苗栗縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）"
+  },
+  "rent_shop": {
+    "ring5": {
+      "n": 0,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 2,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 3,
+      "stats_available": false
+    },
+    "city": {
+      "n": 9,
+      "stats_available": true,
+      "n_valid_price": 9,
+      "per_ping": {
+        "median": 915.7,
+        "q1": 886.0,
+        "q3": 1110.7
+      },
+      "total": {
+        "median": 20000.0
+      },
+      "area_ping": {
+        "median": 22.0
+      }
+    }
+  },
+  "sale_shop": {
+    "ring5": {
+      "n": 0,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 1,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 1,
+      "stats_available": false
+    },
+    "city": {
+      "n": 10,
+      "stats_available": true,
+      "n_valid_price": 10,
+      "per_ping": {
+        "median": 188062.8,
+        "q1": 162884.3,
+        "q3": 233968.6
+      },
+      "total": {
+        "median": 7350000.0
+      },
+      "area_ping": {
+        "median": 35.26
+      }
+    }
+  },
+  "rent_residential": {
+    "ring5": {
+      "n": 30,
+      "stats_available": true,
+      "per_ping_median": 515.7
+    },
+    "ring10": {
+      "n": 78,
+      "stats_available": true,
+      "per_ping_median": 530.6
+    },
+    "dist_east": {
+      "n": 109,
+      "stats_available": true,
+      "per_ping_median": 528.9
+    },
+    "city": {
+      "n": 393,
+      "stats_available": true,
+      "per_ping_median": 558.7
+    }
+  },
+  "join_stats": {
+    "rent_all": {
+      "total_count": 407,
+      "matched_count": 394,
+      "unmatched_count": 13,
+      "join_rate_pct": 96.8,
+      "unmatched_pct": 3.2
+    },
+    "sale_all": {
+      "total_count": 2015,
+      "matched_count": 1009,
+      "unmatched_count": 1006,
+      "join_rate_pct": 50.1,
+      "unmatched_pct": 49.9
+    },
+    "rent_shop": {
+      "total_count": 9,
+      "matched_count": 9,
+      "unmatched_count": 0,
+      "join_rate_pct": 100.0,
+      "unmatched_pct": 0.0
+    },
+    "sale_shop": {
+      "total_count": 10,
+      "matched_count": 10,
+      "unmatched_count": 0,
+      "join_rate_pct": 100.0,
+      "unmatched_pct": 0.0
+    }
+  },
+  "scatter_rent_shop": [
+    {
+      "per_ping": 1057.9,
+      "area_ping": 14.19,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1282.6,
+      "area_ping": 15.59,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 816.5,
+      "area_ping": 23.27,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 915.7,
+      "area_ping": 92.91,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 915.7,
+      "area_ping": 63.35,
+      "layer_tag": "ring15"
+    },
+    {
+      "per_ping": 1110.7,
+      "area_ping": 13.52,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 1590.1,
+      "area_ping": 22.0,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 886.0,
+      "area_ping": 21.44,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 462.8,
+      "area_ping": 60.35,
+      "layer_tag": "other"
+    }
+  ],
+  "scatter_sale_shop": [
+    {
+      "per_ping": 161705.8,
+      "area_ping": 32.78,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 239629.7,
+      "area_ping": 35.89,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 166419.8,
+      "area_ping": 42.06,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 5500.8,
+      "area_ping": 149.71,
+      "layer_tag": "ring10"
+    },
+    {
+      "per_ping": 202562.0,
+      "area_ping": 61.71,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 268962.0,
+      "area_ping": 30.41,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 216985.1,
+      "area_ping": 35.49,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 119295.9,
+      "area_ping": 35.04,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 173563.6,
+      "area_ping": 24.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 419176.8,
+      "area_ping": 29.82,
+      "layer_tag": "other"
+    }
+  ],
+  "map_points": [
+    {
+      "type": "rent",
+      "lon": 120.88388,
+      "lat": 24.69003,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.89475,
+      "lat": 24.69274,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.90166,
+      "lat": 24.70448,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.90364,
+      "lat": 24.69636,
+      "ring": 2000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.90561,
+      "lat": 24.70358,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.9244,
+      "lat": 24.68734,
+      "ring": 3000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.90364,
+      "lat": 24.69817,
+      "ring": 2000,
+      "count": 1
+    }
+  ],
+  "honest_notes": [
+    "實價登錄門牌經模糊處理，租賃落點率約 96.8%，買賣約 50.1%",
+    "1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數",
+    "買賣店面以主要用途「商業用」近似，會漏掉住商用"
+  ],
+  "method_notes": {
+    "scope": "只含最新一季，單季揭露，不是累積資料",
+    "shop_criteria_rent": "建物型態為「店面(店鋪)」",
+    "shop_criteria_sale": "主要用途為「商業用」，買賣沒有乾淨的店面分類",
+    "residential_contrast_criteria": "大樓、華廈、公寓、透天厝，不含店面、工廠、辦公",
+    "ping_conversion": "1 坪＝3.305785 平方公尺",
+    "ping_m2_ratio": 3.305785,
+    "rent_includes_parking_or_mgmt_fee": "租金總額未拆分管理費，車位若有已含在總額內",
+    "join_method": "沿用篇①的門牌落點方法",
+    "unmatched_note": "未落點的案件仍計入頭份市與全縣，只有1 公里圈、2 公里圈會排除",
+    "min_n_for_stats": 5,
+    "map_grid_cell_m": 100.0,
+    "map_privacy_note": "地圖點位偏移到 100 公尺網格中心，不顯示門牌",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "realprice_rent_miaoli",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（租賃，苗栗縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "realprice_sale_miaoli",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（買賣，苗栗縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_miaoli",
+      "agency": "苗栗縣政府",
+      "dataset": "苗栗縣迄114年6月30日門牌點位維護系統門牌座標資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/174162",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

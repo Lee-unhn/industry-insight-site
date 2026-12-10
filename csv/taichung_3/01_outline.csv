@@ -1,0 +1,134 @@
+# table: meta
+field,value
+meta.article_no,1
+meta.title,北區崇德路商圈輪廓：路網距離圈、店家總量與分布
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-09
+meta.rings_used,1000; 2000; 3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.ring_roles.store,1000
+meta.ring_roles.population,2000
+meta.ring_roles.access,3000
+meta.district_id,taichung_3
+meta.district_name,臺中市北區崇德路商圈
+join.total_count,240934
+join.matched_count,235801
+join.unmatched_count,5133
+join.join_rate_pct,97.9
+join.unmatched_pct,2.1
+ring_area_km2.1000,2.471759
+ring_area_km2.2000,9.18773
+ring_area_km2.3000,20.296221
+store_counts.single.1000,7300
+store_counts.single.2000,14168
+store_counts.single.3000,19900
+store_counts.cumulative.1000,7300
+store_counts.cumulative.2000,21468
+store_counts.cumulative.3000,41368
+restaurant_retail.industry_labels.56,餐飲業
+restaurant_retail.industry_labels.47-48,零售業
+restaurant_retail.single.1000.total,7300
+restaurant_retail.single.1000.restaurant,807
+restaurant_retail.single.1000.retail,1506
+restaurant_retail.single.1000.restaurant_pct,11.1
+restaurant_retail.single.1000.retail_pct,20.6
+restaurant_retail.single.2000.total,14168
+restaurant_retail.single.2000.restaurant,1504
+restaurant_retail.single.2000.retail,3191
+restaurant_retail.single.2000.restaurant_pct,10.6
+restaurant_retail.single.2000.retail_pct,22.5
+restaurant_retail.single.3000.total,19900
+restaurant_retail.single.3000.restaurant,2045
+restaurant_retail.single.3000.retail,4143
+restaurant_retail.single.3000.restaurant_pct,10.3
+restaurant_retail.single.3000.retail_pct,20.8
+restaurant_retail.cumulative.1000.total,7300
+restaurant_retail.cumulative.1000.restaurant,807
+restaurant_retail.cumulative.1000.retail,1506
+restaurant_retail.cumulative.1000.restaurant_pct,11.1
+restaurant_retail.cumulative.1000.retail_pct,20.6
+restaurant_retail.cumulative.2000.total,21468
+restaurant_retail.cumulative.2000.restaurant,2311
+restaurant_retail.cumulative.2000.retail,4697
+restaurant_retail.cumulative.2000.restaurant_pct,10.8
+restaurant_retail.cumulative.2000.retail_pct,21.9
+restaurant_retail.cumulative.3000.total,41368
+restaurant_retail.cumulative.3000.restaurant,4356
+restaurant_retail.cumulative.3000.retail,8840
+restaurant_retail.cumulative.3000.restaurant_pct,10.5
+restaurant_retail.cumulative.3000.retail_pct,21.4
+density.ring5_store_count,7300
+density.ring5_area_km2,2.471759
+density.ring5_density_per_km2,2953.4
+density.city_store_count,240934
+density.city_area_km2,2239.68
+density.city_area_source,內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總
+density.city_density_per_km2,107.58
+density.density_ratio_vs_city,27.5
+org_type_by_ring.1000.total,7300
+org_type_by_ring.1000.公司.count,1043
+org_type_by_ring.1000.公司.pct,14.3
+org_type_by_ring.1000.有限公司.count,2829
+org_type_by_ring.1000.有限公司.pct,38.8
+org_type_by_ring.1000.獨資.count,3058
+org_type_by_ring.1000.獨資.pct,41.9
+org_type_by_ring.1000.其他.count,370
+org_type_by_ring.1000.其他.pct,5.1
+org_type_by_ring.2000.total,14168
+org_type_by_ring.2000.公司.count,1727
+org_type_by_ring.2000.公司.pct,12.2
+org_type_by_ring.2000.有限公司.count,5555
+org_type_by_ring.2000.有限公司.pct,39.2
+org_type_by_ring.2000.獨資.count,6080
+org_type_by_ring.2000.獨資.pct,42.9
+org_type_by_ring.2000.其他.count,806
+org_type_by_ring.2000.其他.pct,5.7
+org_type_by_ring.3000.total,19900
+org_type_by_ring.3000.公司.count,2938
+org_type_by_ring.3000.公司.pct,14.8
+org_type_by_ring.3000.有限公司.count,7958
+org_type_by_ring.3000.有限公司.pct,40
+org_type_by_ring.3000.獨資.count,7798
+org_type_by_ring.3000.獨資.pct,39.2
+org_type_by_ring.3000.其他.count,1206
+org_type_by_ring.3000.其他.pct,6.1
+honest_notes,"全市 240,934 家中有 5,133 家地址比對不到，未計入地圖與依圈統計; 密度網格只涵蓋 3 公里圈; 公開頁不顯示逐店店名或點位"
+method_notes.isochrone_method,在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋
+method_notes.centers_count,1
+method_notes.ring_use.1000,店家分析
+method_notes.ring_use.2000,居住人口
+method_notes.ring_use.3000,可及性參考
+method_notes.join_method,稅籍營業地址對臺中市門牌坐標，依完整地址、去掉樓層、同一街道三級比對
+method_notes.join_rate_pct,97.9
+method_notes.unmatched_pct,2.1
+method_notes.unmatched_note,未落點的店不進地圖，也不進依圈統計
+method_notes.data_version,2026-12-08
+method_notes.osm_attribution,© OpenStreetMap contributors (ODbL)
+
+# table: meta.centers
+id,name,lat,lon
+center,北區崇德路商圈,24.1671181,120.6808415
+
+# table: top12_industry_mid_ring5
+code,name,count
+5611,餐館,616
+4340,建物完工裝修工程業,352
+4871,電子購物及郵購業,348
+6499,未分類其他金融服務業,205
+4729,其他食品、飲料及菸草製品零售業,182
+4331,機電、電信及電路設備安裝業,156
+4549,其他食品批發業,152
+7020,管理顧問業,149
+7310,廣告業,140
+5631,飲料店,139
+9621,美髮業,134
+4649,其他機械器具批發業,132
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tax_reg,財政部財政資訊中心,全國營業(稅籍)登記資料集,擷取 2026-12-08,https://data.gov.tw/dataset/9400,政府資料開放授權條款-第1版
+addr_points_taichung,臺中市政府,臺中市空間資訊建物及門牌號碼位置新版本資料,擷取 2026-12-08,https://data.gov.tw/dataset/169806,政府資料開放授權條款-第1版
+industry_codes,財政部,稅務行業標準分類,擷取 2026-12-08,https://data.gov.tw/dataset/28483,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

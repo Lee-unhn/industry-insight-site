@@ -1,0 +1,1048 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "北區",
+      "北屯區"
+    ],
+    "city": "臺中市"
+  },
+  "villages": [
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "舊社里",
+      "tax_units": 5997,
+      "total_income": 6821114,
+      "mean": 1137,
+      "median": 743,
+      "q1": 338,
+      "q3": 1406
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "仁美里",
+      "tax_units": 4038,
+      "total_income": 5089791,
+      "mean": 1260,
+      "median": 730,
+      "q1": 315,
+      "q3": 1568
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "廍子里",
+      "tax_units": 8429,
+      "total_income": 8294536,
+      "mean": 984,
+      "median": 672,
+      "q1": 321,
+      "q3": 1224
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴福里",
+      "tax_units": 1478,
+      "total_income": 1846021,
+      "mean": 1249,
+      "median": 668,
+      "q1": 278,
+      "q3": 1513
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松強里",
+      "tax_units": 2700,
+      "total_income": 3084186,
+      "mean": 1142,
+      "median": 668,
+      "q1": 295,
+      "q3": 1363
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "仁和里",
+      "tax_units": 3278,
+      "total_income": 3817403,
+      "mean": 1165,
+      "median": 665,
+      "q1": 294,
+      "q3": 1437
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松竹里",
+      "tax_units": 3570,
+      "total_income": 3890935,
+      "mean": 1090,
+      "median": 640,
+      "q1": 287,
+      "q3": 1360
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "四民里",
+      "tax_units": 884,
+      "total_income": 899407,
+      "mean": 1017,
+      "median": 634,
+      "q1": 293,
+      "q3": 1245
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "金華里",
+      "tax_units": 1131,
+      "total_income": 1181639,
+      "mean": 1045,
+      "median": 634,
+      "q1": 272,
+      "q3": 1316
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "水景里",
+      "tax_units": 5298,
+      "total_income": 5455357,
+      "mean": 1030,
+      "median": 625,
+      "q1": 281,
+      "q3": 1250
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平福里",
+      "tax_units": 1380,
+      "total_income": 1345563,
+      "mean": 975,
+      "median": 610,
+      "q1": 283,
+      "q3": 1217
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "淡溝里",
+      "tax_units": 1958,
+      "total_income": 2271726,
+      "mean": 1160,
+      "median": 610,
+      "q1": 278,
+      "q3": 1349
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "和平里",
+      "tax_units": 4598,
+      "total_income": 4482880,
+      "mean": 975,
+      "median": 609,
+      "q1": 292,
+      "q3": 1223
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "新北里",
+      "tax_units": 593,
+      "total_income": 615084,
+      "mean": 1037,
+      "median": 578,
+      "q1": 241,
+      "q3": 1302
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴厝里",
+      "tax_units": 1502,
+      "total_income": 1477995,
+      "mean": 984,
+      "median": 570,
+      "q1": 240,
+      "q3": 1264
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "邱厝里",
+      "tax_units": 853,
+      "total_income": 1033709,
+      "mean": 1212,
+      "median": 569,
+      "q1": 252,
+      "q3": 1324
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "軍功里",
+      "tax_units": 4697,
+      "total_income": 4384895,
+      "mean": 934,
+      "median": 568,
+      "q1": 266,
+      "q3": 1148
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "健行里",
+      "tax_units": 2393,
+      "total_income": 2680371,
+      "mean": 1120,
+      "median": 566,
+      "q1": 264,
+      "q3": 1254
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "后庄里",
+      "tax_units": 3883,
+      "total_income": 3730101,
+      "mean": 961,
+      "median": 562,
+      "q1": 251,
+      "q3": 1171
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "錦平里",
+      "tax_units": 706,
+      "total_income": 674821,
+      "mean": 956,
+      "median": 553,
+      "q1": 255,
+      "q3": 1178
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "梅川里",
+      "tax_units": 1250,
+      "total_income": 1219719,
+      "mean": 976,
+      "median": 552,
+      "q1": 228,
+      "q3": 1139
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "立人里",
+      "tax_units": 1407,
+      "total_income": 1283223,
+      "mean": 912,
+      "median": 551,
+      "q1": 250,
+      "q3": 1103
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "明德里",
+      "tax_units": 2023,
+      "total_income": 1862324,
+      "mean": 921,
+      "median": 548,
+      "q1": 259,
+      "q3": 1107
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "頂厝里",
+      "tax_units": 1546,
+      "total_income": 1449497,
+      "mean": 938,
+      "median": 547,
+      "q1": 241,
+      "q3": 1095
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "育德里",
+      "tax_units": 1284,
+      "total_income": 1542870,
+      "mean": 1202,
+      "median": 539,
+      "q1": 235,
+      "q3": 1205
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴興里",
+      "tax_units": 1454,
+      "total_income": 1167473,
+      "mean": 803,
+      "median": 533,
+      "q1": 242,
+      "q3": 1001
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "北屯里",
+      "tax_units": 1296,
+      "total_income": 1183714,
+      "mean": 913,
+      "median": 526,
+      "q1": 225,
+      "q3": 1020
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平昌里",
+      "tax_units": 1516,
+      "total_income": 1298845,
+      "mean": 857,
+      "median": 523,
+      "q1": 247,
+      "q3": 1031
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平德里",
+      "tax_units": 2370,
+      "total_income": 2105012,
+      "mean": 888,
+      "median": 521,
+      "q1": 244,
+      "q3": 1063
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平心里",
+      "tax_units": 1729,
+      "total_income": 1323395,
+      "mean": 765,
+      "median": 519,
+      "q1": 231,
+      "q3": 974
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "崇德里",
+      "tax_units": 1208,
+      "total_income": 1107154,
+      "mean": 917,
+      "median": 517,
+      "q1": 238,
+      "q3": 1131
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "同榮里",
+      "tax_units": 1959,
+      "total_income": 1635348,
+      "mean": 835,
+      "median": 511,
+      "q1": 243,
+      "q3": 1050
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "錦祥里",
+      "tax_units": 1918,
+      "total_income": 1629324,
+      "mean": 849,
+      "median": 510,
+      "q1": 235,
+      "q3": 1002
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "陳平里",
+      "tax_units": 1705,
+      "total_income": 1368354,
+      "mean": 803,
+      "median": 510,
+      "q1": 238,
+      "q3": 1006
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平陽里",
+      "tax_units": 1801,
+      "total_income": 1608918,
+      "mean": 893,
+      "median": 509,
+      "q1": 237,
+      "q3": 1024
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "中正里",
+      "tax_units": 358,
+      "total_income": 310945,
+      "mean": 869,
+      "median": 509,
+      "q1": 265,
+      "q3": 1003
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "五常里",
+      "tax_units": 397,
+      "total_income": 340399,
+      "mean": 857,
+      "median": 506,
+      "q1": 242,
+      "q3": 983
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平和里",
+      "tax_units": 1993,
+      "total_income": 1642363,
+      "mean": 824,
+      "median": 502,
+      "q1": 239,
+      "q3": 1037
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平興里",
+      "tax_units": 2481,
+      "total_income": 1952001,
+      "mean": 787,
+      "median": 499,
+      "q1": 237,
+      "q3": 965
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平安里",
+      "tax_units": 1788,
+      "total_income": 1493648,
+      "mean": 835,
+      "median": 492,
+      "q1": 221,
+      "q3": 989
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松安里",
+      "tax_units": 1744,
+      "total_income": 1289599,
+      "mean": 739,
+      "median": 492,
+      "q1": 229,
+      "q3": 946
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "忠平里",
+      "tax_units": 1356,
+      "total_income": 1041346,
+      "mean": 768,
+      "median": 491,
+      "q1": 233,
+      "q3": 960
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "長青里",
+      "tax_units": 2089,
+      "total_income": 1618954,
+      "mean": 775,
+      "median": 491,
+      "q1": 210,
+      "q3": 954
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "水湳里",
+      "tax_units": 2399,
+      "total_income": 2007936,
+      "mean": 837,
+      "median": 490,
+      "q1": 236,
+      "q3": 989
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "錦村里",
+      "tax_units": 1036,
+      "total_income": 779311,
+      "mean": 752,
+      "median": 489,
+      "q1": 223,
+      "q3": 926
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "金龍里",
+      "tax_units": 1522,
+      "total_income": 1155588,
+      "mean": 759,
+      "median": 484,
+      "q1": 211,
+      "q3": 924
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "民政里",
+      "tax_units": 263,
+      "total_income": 240193,
+      "mean": 913,
+      "median": 484,
+      "q1": 183,
+      "q3": 1027
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "大德里",
+      "tax_units": 1577,
+      "total_income": 1151838,
+      "mean": 730,
+      "median": 482,
+      "q1": 229,
+      "q3": 955
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松茂里",
+      "tax_units": 1848,
+      "total_income": 1398011,
+      "mean": 756,
+      "median": 481,
+      "q1": 219,
+      "q3": 964
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松勇里",
+      "tax_units": 1833,
+      "total_income": 1427415,
+      "mean": 779,
+      "median": 481,
+      "q1": 237,
+      "q3": 926
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴村里",
+      "tax_units": 1478,
+      "total_income": 1265406,
+      "mean": 856,
+      "median": 481,
+      "q1": 222,
+      "q3": 1049
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "東光里",
+      "tax_units": 1534,
+      "total_income": 1124996,
+      "mean": 733,
+      "median": 479,
+      "q1": 217,
+      "q3": 942
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平田里",
+      "tax_units": 2031,
+      "total_income": 1560463,
+      "mean": 768,
+      "median": 475,
+      "q1": 229,
+      "q3": 914
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "平順里",
+      "tax_units": 1160,
+      "total_income": 832584,
+      "mean": 718,
+      "median": 475,
+      "q1": 221,
+      "q3": 920
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "松和里",
+      "tax_units": 2299,
+      "total_income": 1674528,
+      "mean": 728,
+      "median": 475,
+      "q1": 222,
+      "q3": 941
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "建興里",
+      "tax_units": 1905,
+      "total_income": 1486731,
+      "mean": 780,
+      "median": 473,
+      "q1": 209,
+      "q3": 949
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "三光里",
+      "tax_units": 2581,
+      "total_income": 1940626,
+      "mean": 752,
+      "median": 467,
+      "q1": 225,
+      "q3": 931
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "明新里",
+      "tax_units": 918,
+      "total_income": 677421,
+      "mean": 738,
+      "median": 466,
+      "q1": 198,
+      "q3": 913
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "六合里",
+      "tax_units": 535,
+      "total_income": 400328,
+      "mean": 748,
+      "median": 466,
+      "q1": 202,
+      "q3": 952
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "錦洲里",
+      "tax_units": 1118,
+      "total_income": 846255,
+      "mean": 757,
+      "median": 466,
+      "q1": 204,
+      "q3": 882
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴明里",
+      "tax_units": 1298,
+      "total_income": 1054493,
+      "mean": 812,
+      "median": 462,
+      "q1": 220,
+      "q3": 985
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "東山里",
+      "tax_units": 595,
+      "total_income": 471556,
+      "mean": 793,
+      "median": 457,
+      "q1": 224,
+      "q3": 888
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "民德里",
+      "tax_units": 265,
+      "total_income": 205305,
+      "mean": 775,
+      "median": 452,
+      "q1": 238,
+      "q3": 1056
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "北京里",
+      "tax_units": 1026,
+      "total_income": 782993,
+      "mean": 763,
+      "median": 448,
+      "q1": 222,
+      "q3": 893
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "三和里",
+      "tax_units": 1873,
+      "total_income": 1265803,
+      "mean": 676,
+      "median": 446,
+      "q1": 218,
+      "q3": 816
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "賴旺里",
+      "tax_units": 1336,
+      "total_income": 932900,
+      "mean": 698,
+      "median": 445,
+      "q1": 205,
+      "q3": 858
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "新平里",
+      "tax_units": 1361,
+      "total_income": 1020015,
+      "mean": 749,
+      "median": 445,
+      "q1": 220,
+      "q3": 924
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "中達里",
+      "tax_units": 788,
+      "total_income": 573685,
+      "mean": 728,
+      "median": 444,
+      "q1": 201,
+      "q3": 859
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "北興里",
+      "tax_units": 1094,
+      "total_income": 757769,
+      "mean": 693,
+      "median": 431,
+      "q1": 199,
+      "q3": 856
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "光大里",
+      "tax_units": 615,
+      "total_income": 456866,
+      "mean": 743,
+      "median": 430,
+      "q1": 190,
+      "q3": 873
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "建德里",
+      "tax_units": 1016,
+      "total_income": 655784,
+      "mean": 645,
+      "median": 430,
+      "q1": 208,
+      "q3": 836
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "文莊里",
+      "tax_units": 1022,
+      "total_income": 703213,
+      "mean": 688,
+      "median": 424,
+      "q1": 219,
+      "q3": 840
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "建成里",
+      "tax_units": 1842,
+      "total_income": 1176603,
+      "mean": 639,
+      "median": 421,
+      "q1": 207,
+      "q3": 756
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "新興里",
+      "tax_units": 413,
+      "total_income": 271864,
+      "mean": 658,
+      "median": 417,
+      "q1": 189,
+      "q3": 818
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "大坑里",
+      "tax_units": 605,
+      "total_income": 384708,
+      "mean": 636,
+      "median": 402,
+      "q1": 190,
+      "q3": 761
+    },
+    {
+      "district": "北屯區",
+      "district_full": "臺中市北屯區",
+      "name": "仁愛里",
+      "tax_units": 311,
+      "total_income": 194630,
+      "mean": 626,
+      "median": 387,
+      "q1": 204,
+      "q3": 760
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "樂英里",
+      "tax_units": 646,
+      "total_income": 355272,
+      "mean": 550,
+      "median": 365,
+      "q1": 171,
+      "q3": 717
+    },
+    {
+      "district": "北區",
+      "district_full": "臺中市北區",
+      "name": "大湖里",
+      "tax_units": 500,
+      "total_income": 299042,
+      "mean": 598,
+      "median": 362,
+      "q1": 187,
+      "q3": 680
+    }
+  ],
+  "district_stats": {
+    "北區": {
+      "n": 36,
+      "tax_units_sum": 43536,
+      "total_income_sum": 38404010,
+      "weighted_mean": 882.1,
+      "mean_of_median": 502.1,
+      "median_of_median": 498.5,
+      "q1_of_median": 457.8,
+      "q3_of_median": 551.2,
+      "mean_of_q1": 227.5,
+      "mean_of_q3": 1028.9,
+      "n_raw_including_aggregates": 38,
+      "n_aggregate_rows_excluded": 2
+    },
+    "北屯區": {
+      "n": 42,
+      "tax_units_sum": 95145,
+      "total_income_sum": 87680080,
+      "weighted_mean": 921.5,
+      "mean_of_median": 525.7,
+      "median_of_median": 495.5,
+      "q1_of_median": 475.0,
+      "q3_of_median": 566.5,
+      "mean_of_q1": 244.6,
+      "mean_of_q3": 1051.0,
+      "n_raw_including_aggregates": 44,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 78,
+      "tax_units_sum": 138681,
+      "total_income_sum": 126084090,
+      "weighted_mean": 909.2,
+      "mean_of_median": 514.8,
+      "median_of_median": 495.5,
+      "q1_of_median": 466.0,
+      "q3_of_median": 552.8,
+      "mean_of_q1": 236.7,
+      "mean_of_q3": 1040.8,
+      "n_raw_including_aggregates": 82,
+      "n_aggregate_rows_excluded": 4
+    },
+    "city": {
+      "n": 625,
+      "tax_units_sum": 840205,
+      "total_income_sum": 695530343,
+      "weighted_mean": 827.8,
+      "mean_of_median": 471.5,
+      "median_of_median": 453.0,
+      "q1_of_median": 412.0,
+      "q3_of_median": 510.0,
+      "mean_of_q1": 226.1,
+      "mean_of_q3": 915.9,
+      "n_raw_including_aggregates": 685,
+      "n_aggregate_rows_excluded": 60
+    },
+    "city_rest": {
+      "n": 547,
+      "tax_units_sum": 701524,
+      "total_income_sum": 569446253,
+      "weighted_mean": 811.7,
+      "mean_of_median": 465.3,
+      "median_of_median": 447.0,
+      "q1_of_median": 409.0,
+      "q3_of_median": 501.0,
+      "mean_of_q1": 224.6,
+      "mean_of_q3": 898.1,
+      "n_raw_including_aggregates": 603,
+      "n_aggregate_rows_excluded": 56
+    }
+  },
+  "ring_coverage": {
+    "北區": {
+      "n_minstat_areas": 641,
+      "total_pop": 144724,
+      "pop_in_ring10": 104204,
+      "coverage_pct": 72.0
+    },
+    "北屯區": {
+      "n_minstat_areas": 1088,
+      "total_pop": 312923,
+      "pop_in_ring10": 84948,
+      "coverage_pct": 27.1
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "北區": {
+        "total": 77617,
+        "農業": {
+          "n": 474,
+          "pct": 0.6
+        },
+        "工業": {
+          "n": 18697,
+          "pct": 24.1
+        },
+        "服務業": {
+          "n": 58446,
+          "pct": 75.3
+        }
+      },
+      "北屯區": {
+        "total": 150453,
+        "農業": {
+          "n": 2230,
+          "pct": 1.5
+        },
+        "工業": {
+          "n": 46399,
+          "pct": 30.8
+        },
+        "服務業": {
+          "n": 101824,
+          "pct": 67.7
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "2 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占2 個區人口 41.3%，所得是2 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>同業營收與位置差異｜開店分析所</title>
+<script src="../_shared/vendor/echarts.min.js"></script>
+<script src="../_shared/motion.js"></script>
+<script src="../_shared/nodata.js"></script>
+<style>
+  /* ------------------------------------------------------------------
+     設計系統 token（淺色專業報告風：白底、深藍主色、灰網格；與其餘各篇同一套，Q38 裁定）
+     ------------------------------------------------------------------ */
+  :root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --page-plane:     #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+
+    --series-1: #2a78d6;   /* blue -- 餐館 / 主色 */
+    --series-2: #eb6834;   /* orange -- 小吃 */
+    --series-3: #1baf7a;   /* aqua -- 飲料店 */
+    --series-4: #eda100;   /* yellow -- 中檔/次要 */
+    --series-8: #e34948;   /* red -- 上限/警示 */
+
+    --tier-major: #184f95;
+    --tier-mid:   #2a78d6;
+    --tier-minor: #9ec5f4;
+
+    --stock-color: #898781;
+    --flow-color:  #2a78d6;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--page-plane);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+    overflow-x: hidden;
+  }
+  body { min-width: 0; }
+  img, canvas, svg { max-width: 100%; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+
+  header.hero { padding: 8px 0 20px; border-bottom: 1px solid var(--gridline); margin-bottom: 20px; }
+  .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--series-1); text-transform: uppercase; }
+  h1 { font-size: clamp(20px, 3.6vw, 28px); line-height: 1.3; margin: 6px 0 10px; }
+  .lede { font-size: 15px; color: var(--text-secondary); max-width: 76ch; line-height: 1.6; margin: 0 0 10px; }
+  .meta-line { font-size: 12.5px; color: var(--text-muted); }
+  .meta-line b { color: var(--text-secondary); font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .stat-tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .stat-label { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 6px; }
+  .stat-value { font-size: clamp(19px, 3vw, 26px); font-weight: 600; font-variant-numeric: proportional-nums; line-height: 1.1; }
+  .stat-value .unit { font-size: 0.5em; font-weight: 500; color: var(--text-secondary); margin-left: 4px; }
+  .stat-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px 18px; margin-bottom: 18px; }
+  .card h2 { font-size: 16px; margin: 0 0 2px; }
+  .card .subtitle { font-size: 12.5px; color: var(--text-muted); margin: 0 0 12px; }
+
+  .flow-callout {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px;
+    margin-top: 10px; padding: 10px 12px; background: var(--page-plane); border-radius: 8px;
+  }
+  .flow-callout .item { font-size: 12.5px; color: var(--text-secondary); }
+  .flow-callout .item b { display: block; font-size: 16px; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+
+  .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 820px) { .chart-grid { grid-template-columns: 1fr; } }
+  .echart { width: 100%; height: 320px; }
+  .echart.tall { height: 380px; }
+
+  .table-toggle {
+    font-size: 12px; color: var(--series-1); background: none; border: 1px solid var(--border);
+    border-radius: 6px; padding: 3px 9px; cursor: pointer; margin-top: 8px;
+  }
+  .table-toggle:hover { background: var(--page-plane); }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 10px; display: none; }
+  .data-table.open { display: table; }
+  .data-table th, .data-table td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--gridline); font-variant-numeric: tabular-nums; }
+  .data-table th:first-child, .data-table td:first-child { text-align: left; font-variant-numeric: normal; }
+  .data-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
+
+  /* ---------------- calculator ---------------- */
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 820px) { .calc-grid { grid-template-columns: 1fr; } }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 12.5px; color: var(--text-secondary); margin-bottom: 4px; }
+  .field select, .field input[type=number] {
+    width: 100%; padding: 8px 10px; font-size: 14px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--page-plane); color: var(--text-primary); font-variant-numeric: tabular-nums;
+  }
+  .calc-output { background: var(--page-plane); border-radius: 8px; padding: 14px 16px; }
+  .calc-output .row { display: flex; justify-content: space-between; align-items: baseline; padding: 5px 0; border-bottom: 1px dashed var(--gridline); font-size: 13.5px; }
+  .calc-output .row:last-child { border-bottom: none; }
+  .calc-output .row .k { color: var(--text-secondary); }
+  .calc-output .row .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .calc-output .row.total .v { font-size: 18px; color: var(--series-1); }
+  .calc-note { font-size: 12px; color: var(--text-muted); margin-top: 8px; }
+
+  .method h2 { font-size: 16px; margin: 0 0 10px; }
+  .method dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; font-size: 13px; margin: 0; }
+  .method dt { color: var(--text-secondary); white-space: nowrap; }
+  .method dd { margin: 0; color: var(--text-primary); }
+  @media (max-width: 560px) { .method dl { grid-template-columns: 1fr; } .method dt { margin-top: 6px; } }
+  .honest-note {
+    margin-top: 12px; padding: 10px 12px; background: var(--page-plane);
+    border-left: 3px solid var(--series-2); font-size: 12.5px; color: var(--text-secondary); border-radius: 0 6px 6px 0;
+  }
+  .honest-note + .honest-note { margin-top: 8px; border-left-color: var(--series-1); }
+
+  footer.site-footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--gridline); font-size: 12px; color: var(--text-muted); }
+</style>
+<link rel="stylesheet" href="../_shared/reader.css" />
+<style>
+  .anchor-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 6px; }
+  .anchor-table th, .anchor-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--gridline); vertical-align: top; }
+  .anchor-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .anchor-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
+  .anchor-table a { color: var(--series-1); word-break: break-all; }
+  #table-anchors th:nth-child(1), #table-anchors td:nth-child(1), #table-anchors th:nth-child(4), #table-anchors td:nth-child(4) { white-space: nowrap; }
+  .table-scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">開店分析所 · 篇⑫ / 13</div>
+    <h1 id="page-title">同業營收與位置差異</h1>
+    <p class="lede" id="lede">
+      同業每店月營收、各位置差異與附近居民外食預算，每個數字附出處。
+    </p>
+    <p class="meta-line" id="meta-line">資料日期讀取中...</p>
+  </header>
+
+  <section class="stat-row" id="stat-row" aria-label="核心數字"></section>
+
+  <section class="card">
+    <h2>圖 A · 同業每店月均營收 × 位置店家密度比</h2>
+    <p class="subtitle" id="chartA-subtitle"></p>
+    <div class="echart tall" id="chartA"></div>
+    <button class="table-toggle" data-target="tableA">顯示資料表格</button>
+    <table class="data-table" id="tableA"></table>
+  </section>
+
+  <div class="chart-grid">
+    <section class="card">
+      <h2>圖 B · 居民餐飲預算分到每家店 vs 同業每店月均</h2>
+      <p class="subtitle" id="chartB-subtitle"></p>
+      <div class="echart" id="chartB"></div>
+      <button class="table-toggle" data-target="tableB">顯示資料表格</button>
+      <table class="data-table" id="tableB"></table>
+    </section>
+
+    <section class="card">
+      <h2>圖 C · 國人每週外食次數（19 歲以上）</h2>
+      <p class="subtitle" id="chartC-subtitle"></p>
+      <div class="echart" id="chartC"></div>
+      <button class="table-toggle" data-target="tableC">顯示資料表格</button>
+      <table class="data-table" id="tableC"></table>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>圖 D · 每人每月外食預算與每次外食預算範圍</h2>
+    <p class="subtitle" id="chartD-subtitle"></p>
+    <div class="echart" id="chartD"></div>
+    <button class="table-toggle" data-target="tableD">顯示資料表格</button>
+    <table class="data-table" id="tableD"></table>
+  </section>
+
+  <section class="card">
+    <h2>客群人數</h2>
+    <p class="subtitle" id="segments-subtitle"></p>
+    <div class="table-scroll"><table class="anchor-table" id="table-segments"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>客單價公開錨點（原樣列出）</h2>
+    <p class="subtitle">非本商圈價格，逐筆附出處；不換算</p>
+    <div class="table-scroll"><table class="anchor-table" id="table-anchors"></table></div>
+  </section>
+
+  <details class="card method">
+    <summary>怎麼算的（方法與資料限制）</summary>
+    <dl id="method-dl"></dl>
+    <div class="honest-note" id="honest-note"></div>
+  </details>
+
+  <footer class="site-footer" id="site-footer">
+    開店分析所｜資料來源：財政部營業稅銷售額與稅籍登記、OpenStreetMap 道路、內政部統計區人口、主計總處家庭收支調查、
+    衛福部國民健康署國民營養健康狀況變遷調查、經濟部批發零售及餐飲業經營實況調查、品牌公開資料（逐筆出處見本頁）。
+    本站只整理公開資料與計算方法，不對任何地點或業種下結論。
+  </footer>
+
+</div>
+
+<script>
+(async function () {
+  "use strict";
+
+  const fmt = (n) => Number(n).toLocaleString("zh-Hant-TW");
+  const fmt0 = (n) => Math.round(Number(n)).toLocaleString("zh-Hant-TW");
+  const fmt1 = (n) => Number(n).toLocaleString("zh-Hant-TW", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+  const data = await fetch("./data.json").then((r) => r.json());
+
+  const CHART_TEXT = { color: "#52514e", fontFamily: "system-ui, -apple-system, 'Segoe UI', 'Microsoft JhengHei', sans-serif" };
+  const AXIS_LINE = { lineStyle: { color: "#c3c2b7" } };
+  const AXIS_LABEL = { color: "#898781", fontSize: 11 };
+  const SPLIT_LINE = { lineStyle: { color: "#e1e0d9" } };
+
+  const STORE_RING = `${data.meta.store_ring_label}圈`;
+  const POP_RING = `${data.meta.pop_ring_label}圈`;
+  const loc = data.location_revenue;
+  const pool = data.budget_pool;
+  const seg = data.segments;
+  const dfq = data.dining_frequency;
+  const mb = dfq.modal_bucket;
+
+  document.getElementById("page-title").textContent = data.meta.title;
+  document.getElementById("meta-line").innerHTML =
+    `資料日期 <b>${data.meta.data_date}</b>　·　產出日期 <b>${data.meta.produced_date}</b>　·　` +
+    `營業稅銷售額 <b>民國 ${loc.vat_year_roc} 年</b>　·　家庭收支調查 <b>${seg.quintile_year} 年</b>　·　外食次數調查 <b>民國 ${dfq.survey_years} 年</b>`;
+
+  function renderTable(id, headers, rows) {
+    const el = document.getElementById(id);
+    el.innerHTML = `<thead><tr>${headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead>` +
+      `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  }
+
+  // ---------------- stat tiles ----------------
+  const st = data.stat_tiles;
+  const stats = [
+    { label: st.peer_561.label, value: fmt0(st.peer_561.value), unit: st.peer_561.unit, sub: st.peer_561.sub },
+    { label: st.location_spread.label, value: fmt(st.location_spread.value), unit: st.location_spread.unit, sub: st.location_spread.sub },
+    { label: st.budget_per_store.label, value: fmt0(st.budget_per_store.value), unit: st.budget_per_store.unit, sub: st.budget_per_store.sub },
+    { label: st.per_occasion.label, value: `${fmt0(st.per_occasion.value)}～${fmt0(st.per_occasion.value_high)}`, unit: st.per_occasion.unit, sub: st.per_occasion.sub },
+  ];
+  document.getElementById("stat-row").innerHTML = stats.map((s) => `
+    <div class="stat-tile">
+      <div class="stat-label">${s.label}</div>
+      <div class="stat-value">${s.value}<span class="unit">${s.unit}</span></div>
+      ${s.sub ? `<div class="stat-sub">${s.sub}</div>` : ""}
+    </div>
+  `).join("");
+
+  // ---------------- 圖 A ----------------
+  const tiers = loc.tiers;
+  document.getElementById("chartA-subtitle").textContent = "灰＝全市每店月均；藍＝乘上各位置店家密度比";
+  const seriesDefs = [{ name: "全市每店月均", color: "#c3c2b7", get: (p) => p.per_store_monthly_ntd }].concat(
+    tiers.map((t, i) => ({ name: t.label, color: ["#184f95", "#2a78d6", "#9ec5f4"][i], get: (p) => p.by_location[t.key] }))
+  );
+  const chartA = echarts.init(document.getElementById("chartA"));
+  chartA.setOption({
+    textStyle: CHART_TEXT,
+    legend: { top: 0, textStyle: { color: "#52514e", fontSize: 11.5 } },
+    grid: { left: 8, right: 16, top: 36, bottom: 8, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt0(v)} 元/月` },
+    xAxis: { type: "category", data: loc.peers.map((p) => `${p.code} ${p.name}`), axisLine: AXIS_LINE, axisLabel: { color: "#52514e", fontSize: 11.5 } },
+    yAxis: { type: "value", name: "元/月", nameTextStyle: AXIS_LABEL, axisLine: AXIS_LINE, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+    series: seriesDefs.map((s) => ({
+      name: s.name, type: "bar", barMaxWidth: 28, data: loc.peers.map(s.get),
+      itemStyle: { color: s.color, borderRadius: [3, 3, 0, 0] },
+      label: { show: true, position: "top", color: "#52514e", fontSize: 10, formatter: (p) => `${fmt1(p.value / 10000)}萬` },
+    })),
+  });
+  renderTable("tableA", ["稅籍小類", "全市店數", "全市每店月均"].concat(tiers.map((t) => `${t.label}（× ${t.density_ratio}）`)),
+    loc.peers.map((p) => [`${p.code} ${p.name}`, fmt(p.city_store_count), `${fmt0(p.per_store_monthly_ntd)} 元`].concat(tiers.map((t) => `${fmt0(p.by_location[t.key])} 元`))));
+
+  // ---------------- 圖 B ----------------
+  document.getElementById("chartB-subtitle").textContent = "居民餐飲預算分給圈內每家店，對照同業月均";
+  const chartB = echarts.init(document.getElementById("chartB"));
+  chartB.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 16, top: 24, bottom: 8, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt0(v)} 元/月` },
+    xAxis: { type: "category", data: ["居民預算 ÷ 圈內店數", "全市餐飲業每店月均"], axisLine: AXIS_LINE, axisLabel: { color: "#52514e", fontSize: 11.5 } },
+    yAxis: { type: "value", name: "元/月", nameTextStyle: AXIS_LABEL, axisLine: AXIS_LINE, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+    series: [{
+      type: "bar", barMaxWidth: 60,
+      data: [{ value: pool.per_store_budget_monthly_ntd, itemStyle: { color: "#2a78d6" } }, { value: pool.peer_per_store_monthly_ntd, itemStyle: { color: "#c3c2b7" } }],
+      label: { show: true, position: "top", color: "#52514e", fontSize: 11, formatter: (p) => `${fmt0(p.value)} 元` },
+    }],
+  });
+  renderTable("tableB", ["項目", "數值"], [
+    [`${STORE_RING}居民戶數`, `${fmt(pool.households)} 戶`],
+    ["臺中市每戶年餐飲支出", `${fmt0(pool.household_annual_dining_ntd)} 元`],
+    ["居民月餐飲預算池", `${fmt0(pool.pool_monthly_ntd)} 元/月`],
+    [`${STORE_RING}餐飲店數（稅籍中類 56）`, `${fmt(pool.restaurant_store_count)} 家`],
+    ["每店可分到的月預算", `${fmt0(pool.per_store_budget_monthly_ntd)} 元/月`],
+    ["全市餐飲業每店月均營收", `${fmt0(pool.peer_per_store_monthly_ntd)} 元/月`],
+    ["前者占後者", `${pool.budget_to_peer_pct}%`],
+  ]);
+
+  // ---------------- 圖 C ----------------
+  document.getElementById("chartC-subtitle").textContent = "19 歲以上，含外帶，每週次數分布";
+  const chartC = echarts.init(document.getElementById("chartC"));
+  chartC.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 40, top: 10, bottom: 8, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt1(v)}%` },
+    xAxis: { type: "value", name: "%", nameTextStyle: AXIS_LABEL, axisLine: AXIS_LINE, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+    yAxis: { type: "category", inverse: true, data: dfq.buckets.map((b) => b.label), axisLine: AXIS_LINE, axisLabel: { color: "#52514e", fontSize: 11.5 }, axisTick: { show: false } },
+    series: [{
+      type: "bar", barMaxWidth: 22,
+      data: dfq.buckets.map((b) => ({ value: b.pct, itemStyle: { color: b.key === mb.key ? "#2a78d6" : "#c3c2b7" } })),
+      label: { show: true, position: "right", color: "#52514e", fontSize: 10.5, formatter: (p) => `${fmt1(p.value)}%` },
+    }],
+  });
+  const BK = dfq.buckets.map((b) => b.key);
+  renderTable("tableC", ["年齡層（全體）", "人數"].concat(dfq.buckets.map((b) => b.label)),
+    dfq.by_age_all.map((r) => [r.age_group, fmt(r.n)].concat(BK.map((k) => `${fmt1(r[k])}%`))));
+
+  // ---------------- 圖 D ----------------
+  document.getElementById("chartD-subtitle").textContent = "每人每月外食預算，與每次預算範圍";
+  const rowsD = seg.quintiles.map((q) => ({ label: `全國${q.group}`, perPerson: q.per_person_monthly_dining_ntd, occ: dfq.per_occasion_budget.quintiles[q.group] }))
+    .concat([{ label: "臺中市平均", perPerson: seg.tainan.per_person_monthly_dining_ntd, occ: dfq.per_occasion_budget.tainan_avg }]);
+  const chartD = echarts.init(document.getElementById("chartD"));
+  chartD.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 60, top: 10, bottom: 8, containLabel: true },
+    tooltip: {
+      trigger: "axis", axisPointer: { type: "shadow" },
+      formatter: (ps) => { const r = rowsD[ps[0].dataIndex]; return `${r.label}<br/>每人每月 ${fmt0(r.perPerson)} 元<br/>每次 ${fmt0(r.occ.low)}～${fmt0(r.occ.high)} 元`; },
+    },
+    xAxis: { type: "value", name: "元/月", nameTextStyle: AXIS_LABEL, axisLine: AXIS_LINE, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+    yAxis: { type: "category", inverse: true, data: rowsD.map((r) => r.label), axisLine: AXIS_LINE, axisLabel: { color: "#52514e", fontSize: 11.5 }, axisTick: { show: false } },
+    series: [{
+      type: "bar", barMaxWidth: 20,
+      data: rowsD.map((r, i) => ({ value: r.perPerson, itemStyle: { color: i === rowsD.length - 1 ? "#184f95" : "#2a78d6" } })),
+      label: { show: true, position: "right", color: "#52514e", fontSize: 10.5, formatter: (p) => `${fmt0(p.value)} 元` },
+    }],
+  });
+  renderTable("tableD", ["組別", "每戶年消費支出", "每戶月餐飲支出", "每人每月外食預算", "每次外食預算範圍"],
+    seg.quintiles.map((q) => [`全國${q.group}`, `${fmt0(q.household_annual_spending_ntd)} 元`, `${fmt0(q.household_monthly_dining_ntd)} 元`, `${fmt0(q.per_person_monthly_dining_ntd)} 元`,
+      `${fmt0(dfq.per_occasion_budget.quintiles[q.group].low)}～${fmt0(dfq.per_occasion_budget.quintiles[q.group].high)} 元`])
+      .concat([["臺中市平均", `${fmt0(seg.tainan.household_annual_spending_ntd)} 元`, `${fmt0(seg.tainan.household_monthly_dining_ntd)} 元`, `${fmt0(seg.tainan.per_person_monthly_dining_ntd)} 元`,
+        `${fmt0(dfq.per_occasion_budget.tainan_avg.low)}～${fmt0(dfq.per_occasion_budget.tainan_avg.high)} 元`]]));
+
+  // ---------------- 客群人數 ----------------
+  document.getElementById("segments-subtitle").textContent = `居民取${POP_RING}圈的統計區人口`;
+  const tSeg = document.getElementById("table-segments");
+  tSeg.innerHTML = `<thead><tr><th>客群</th><th>人數</th><th>出處</th></tr></thead><tbody>` + [
+    [`${POP_RING}居民`, `${fmt(seg.residents_population)} 人（${fmt(seg.residents_households)} 戶）`, "內政部統計區人口"],
+  ].concat(seg.students != null ? [
+    ["附近大專學生", `${fmt(seg.students)} 人`, "教育部大專校院校務資訊公開平臺"],
+    ["附近大專教職員", `${fmt(seg.faculty)} 人`, "教育部大專校院校務資訊公開平臺"],
+  ] : []).map((r) => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td>${r[2]}</td></tr>`).join("") + "</tbody>";
+
+  // ---------------- 客單價錨點 ----------------
+  const tA = document.getElementById("table-anchors");
+  tA.innerHTML = `<thead><tr><th>類別</th><th>品牌／樣本</th><th>金額</th><th>價格類型</th><th>年度</th><th>地區</th><th>出處</th></tr></thead><tbody>` +
+    data.anchors.map((a) => `<tr><td>${esc(a.category)}</td><td>${esc(a.brand_or_sample)}</td><td class="num">${fmt0(a.price_ntd)} 元</td><td>${esc(a.price_type)}</td><td class="num">${a.year}</td><td>${esc(a.region)}</td>` +
+      `<td>${esc(a.source_name)}${a.source_page ? `（${esc(a.source_page)}）` : ""}<br/><a href="${esc(a.source_url)}" target="_blank" rel="noopener">${esc(a.source_url)}</a></td></tr>`).join("") + "</tbody>";
+
+  document.querySelectorAll(".table-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const table = document.getElementById(btn.dataset.target);
+      const open = table.classList.toggle("open");
+      btn.textContent = open ? "隱藏資料表格" : "顯示資料表格";
+    });
+  });
+
+  // ---------------- 方法說明 ----------------
+  const mn = data.method_notes;
+  document.getElementById("method-dl").innerHTML = `
+    <dt>商圈範圍</dt><dd>${POP_RING}看客群；${STORE_RING}看密度比與店數；距離沿實際道路量</dd>
+    <dt>同業每店月均營收</dt><dd>${mn.peer_revenue}</dd>
+    <dt>各位置參考營收</dt><dd>${mn.location_revenue}</dd>
+    <dt>每店可分到的月預算</dt><dd>${mn.budget_pool}</dd>
+    <dt>每人每月外食預算</dt><dd>${mn.per_person_budget}</dd>
+    <dt>每週外食次數</dt><dd>${mn.dining_frequency}</dd>
+    <dt>客單價公開錨點</dt><dd>${mn.anchors}</dd>
+    <dt>經濟部成本率</dt><dd>${mn.industry_profitability}</dd>
+    <dt>資料版本</dt><dd>${mn.data_version}</dd>
+  `;
+})().catch((err) => {
+  console.error("[index] 載入失敗", err);
+  document.querySelector(".wrap").insertAdjacentHTML(
+    "afterbegin",
+    `<div style="background:#fde8e8;border:1px solid #e34948;color:#7a1f1f;padding:10px 14px;border-radius:8px;margin-bottom:14px">頁面資料載入失敗：${err && err.message ? err.message : err}</div>`
+  );
+});
+</script>
+<script src="../_shared/reader.js"></script>
+</body>
+</html>

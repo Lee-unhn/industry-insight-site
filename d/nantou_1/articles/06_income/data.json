@@ -1,0 +1,517 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "埔里鎮"
+    ],
+    "city": "南投縣"
+  },
+  "villages": [
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "南門里",
+      "tax_units": 226,
+      "total_income": 164201,
+      "mean": 727,
+      "median": 475,
+      "q1": 193,
+      "q3": 928
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "大城里",
+      "tax_units": 1488,
+      "total_income": 949102,
+      "mean": 638,
+      "median": 450,
+      "q1": 226,
+      "q3": 803
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "北梅里",
+      "tax_units": 882,
+      "total_income": 569499,
+      "mean": 646,
+      "median": 448,
+      "q1": 219,
+      "q3": 833
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "愛蘭里",
+      "tax_units": 340,
+      "total_income": 230309,
+      "mean": 677,
+      "median": 446,
+      "q1": 207,
+      "q3": 871
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "大湳里",
+      "tax_units": 503,
+      "total_income": 351403,
+      "mean": 699,
+      "median": 438,
+      "q1": 187,
+      "q3": 916
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "杷城里",
+      "tax_units": 637,
+      "total_income": 395305,
+      "mean": 621,
+      "median": 436,
+      "q1": 208,
+      "q3": 761
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "桃米里",
+      "tax_units": 189,
+      "total_income": 114680,
+      "mean": 607,
+      "median": 433,
+      "q1": 219,
+      "q3": 782
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "北門里",
+      "tax_units": 597,
+      "total_income": 381223,
+      "mean": 639,
+      "median": 432,
+      "q1": 189,
+      "q3": 784
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "薰化里",
+      "tax_units": 286,
+      "total_income": 217040,
+      "mean": 759,
+      "median": 420,
+      "q1": 218,
+      "q3": 843
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "枇杷里",
+      "tax_units": 1987,
+      "total_income": 1240122,
+      "mean": 624,
+      "median": 416,
+      "q1": 196,
+      "q3": 793
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "清新里",
+      "tax_units": 860,
+      "total_income": 503467,
+      "mean": 585,
+      "median": 416,
+      "q1": 199,
+      "q3": 723
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "北安里",
+      "tax_units": 906,
+      "total_income": 561812,
+      "mean": 620,
+      "median": 413,
+      "q1": 206,
+      "q3": 782
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "西門里",
+      "tax_units": 760,
+      "total_income": 424532,
+      "mean": 559,
+      "median": 410,
+      "q1": 198,
+      "q3": 727
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "水頭里",
+      "tax_units": 870,
+      "total_income": 491870,
+      "mean": 565,
+      "median": 405,
+      "q1": 184,
+      "q3": 710
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "東門里",
+      "tax_units": 643,
+      "total_income": 380376,
+      "mean": 592,
+      "median": 402,
+      "q1": 184,
+      "q3": 727
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "南村里",
+      "tax_units": 307,
+      "total_income": 173376,
+      "mean": 565,
+      "median": 393,
+      "q1": 196,
+      "q3": 630
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "麒麟里",
+      "tax_units": 159,
+      "total_income": 87042,
+      "mean": 547,
+      "median": 381,
+      "q1": 191,
+      "q3": 643
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "泰安里",
+      "tax_units": 546,
+      "total_income": 286017,
+      "mean": 524,
+      "median": 381,
+      "q1": 167,
+      "q3": 689
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "史港里",
+      "tax_units": 105,
+      "total_income": 70374,
+      "mean": 670,
+      "median": 381,
+      "q1": 209,
+      "q3": 706
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "珠格里",
+      "tax_units": 212,
+      "total_income": 136989,
+      "mean": 646,
+      "median": 380,
+      "q1": 171,
+      "q3": 810
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "溪南里",
+      "tax_units": 234,
+      "total_income": 133651,
+      "mean": 571,
+      "median": 378,
+      "q1": 188,
+      "q3": 675
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "蜈蚣里",
+      "tax_units": 483,
+      "total_income": 264639,
+      "mean": 548,
+      "median": 373,
+      "q1": 180,
+      "q3": 694
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "鐵山里",
+      "tax_units": 379,
+      "total_income": 195816,
+      "mean": 517,
+      "median": 370,
+      "q1": 221,
+      "q3": 649
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "房里里",
+      "tax_units": 248,
+      "total_income": 141145,
+      "mean": 569,
+      "median": 368,
+      "q1": 183,
+      "q3": 750
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "同聲里",
+      "tax_units": 483,
+      "total_income": 278814,
+      "mean": 577,
+      "median": 367,
+      "q1": 178,
+      "q3": 744
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "廣成里",
+      "tax_units": 186,
+      "total_income": 107170,
+      "mean": 576,
+      "median": 362,
+      "q1": 203,
+      "q3": 673
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "籃城里",
+      "tax_units": 230,
+      "total_income": 138233,
+      "mean": 601,
+      "median": 348,
+      "q1": 147,
+      "q3": 756
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "福興里",
+      "tax_units": 193,
+      "total_income": 115497,
+      "mean": 598,
+      "median": 337,
+      "q1": 161,
+      "q3": 692
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "一新里",
+      "tax_units": 159,
+      "total_income": 93462,
+      "mean": 588,
+      "median": 334,
+      "q1": 158,
+      "q3": 588
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "牛眠里",
+      "tax_units": 582,
+      "total_income": 295883,
+      "mean": 508,
+      "median": 332,
+      "q1": 175,
+      "q3": 615
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "向善里",
+      "tax_units": 119,
+      "total_income": 65215,
+      "mean": 548,
+      "median": 319,
+      "q1": 189,
+      "q3": 614
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "合成里",
+      "tax_units": 230,
+      "total_income": 119450,
+      "mean": 519,
+      "median": 307,
+      "q1": 155,
+      "q3": 627
+    },
+    {
+      "district": "埔里鎮",
+      "district_full": "南投縣埔里鎮",
+      "name": "成功里",
+      "tax_units": 40,
+      "total_income": 13018,
+      "mean": 325,
+      "median": 245,
+      "q1": 100,
+      "q3": 410
+    }
+  ],
+  "district_stats": {
+    "埔里鎮": {
+      "n": 33,
+      "tax_units_sum": 16069,
+      "total_income_sum": 9690732,
+      "weighted_mean": 603.1,
+      "mean_of_median": 387.8,
+      "median_of_median": 381.0,
+      "q1_of_median": 367.0,
+      "q3_of_median": 420.0,
+      "mean_of_q1": 188.0,
+      "mean_of_q3": 725.7,
+      "n_raw_including_aggregates": 35,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 33,
+      "tax_units_sum": 16069,
+      "total_income_sum": 9690732,
+      "weighted_mean": 603.1,
+      "mean_of_median": 387.8,
+      "median_of_median": 381.0,
+      "q1_of_median": 367.0,
+      "q3_of_median": 420.0,
+      "mean_of_q1": 188.0,
+      "mean_of_q3": 725.7,
+      "n_raw_including_aggregates": 35,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 263,
+      "tax_units_sum": 109660,
+      "total_income_sum": 70213127,
+      "weighted_mean": 640.3,
+      "mean_of_median": 416.3,
+      "median_of_median": 413.0,
+      "q1_of_median": 375.0,
+      "q3_of_median": 447.0,
+      "mean_of_q1": 212.0,
+      "mean_of_q3": 734.9,
+      "n_raw_including_aggregates": 291,
+      "n_aggregate_rows_excluded": 28
+    },
+    "city_rest": {
+      "n": 230,
+      "tax_units_sum": 93591,
+      "total_income_sum": 60522395,
+      "weighted_mean": 646.7,
+      "mean_of_median": 420.4,
+      "median_of_median": 416.5,
+      "q1_of_median": 378.5,
+      "q3_of_median": 449.8,
+      "mean_of_q1": 215.5,
+      "mean_of_q3": 736.2,
+      "n_raw_including_aggregates": 256,
+      "n_aggregate_rows_excluded": 26
+    }
+  },
+  "ring_coverage": {
+    "埔里鎮": {
+      "n_minstat_areas": 709,
+      "total_pop": 76325,
+      "pop_in_ring10": 40902,
+      "coverage_pct": 53.6
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "埔里鎮": {
+        "total": 32774,
+        "農業": {
+          "n": 8034,
+          "pct": 24.5
+        },
+        "工業": {
+          "n": 6477,
+          "pct": 19.8
+        },
+        "服務業": {
+          "n": 18263,
+          "pct": 55.7
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 53.6%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_nantou",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（南投縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

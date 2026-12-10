@@ -1,0 +1,412 @@
+{
+  "meta": {
+    "article_no": 8,
+    "title": "到達人流：臺鐵、捷運、停車場、單車站",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 3000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "changhua_2",
+    "district_name": "彰化縣彰化市中正路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "彰化市中正路商圈",
+        "lat": 24.0793965,
+        "lon": 120.5412706
+      }
+    ]
+  },
+  "store_counts": {
+    "single": {
+      "1000": 3420,
+      "2000": 5186,
+      "3000": 3641
+    },
+    "cumulative": {
+      "1000": 3420,
+      "2000": 8606,
+      "3000": 12247
+    }
+  },
+  "tra": {
+    "available": true,
+    "station_code": "3360",
+    "station_name": "彰化",
+    "station_lat": 24.08177,
+    "station_lon": 120.53854,
+    "station_source": "臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3360／站名 彰化／gps=24.08177 120.53854）",
+    "network_distance_m": 492.8,
+    "straight_distance_m": 382.7,
+    "data_coverage": {
+      "min_date": "2023-01-01",
+      "max_date": "2026-12-01",
+      "days_count": 1431,
+      "months_count": 48,
+      "years_covered": 4
+    },
+    "yearly": {
+      "2023": {
+        "year": 2023,
+        "avg_in": 12740.4,
+        "avg_out": 12977.3,
+        "days": 365,
+        "complete_year": true
+      },
+      "2024": {
+        "year": 2024,
+        "avg_in": 13565.9,
+        "avg_out": 13778.9,
+        "days": 366,
+        "complete_year": true
+      },
+      "2025": {
+        "year": 2025,
+        "avg_in": 13761.6,
+        "avg_out": 13946.5,
+        "days": 365,
+        "complete_year": true
+      },
+      "2026": {
+        "year": 2026,
+        "avg_in": 13344.0,
+        "avg_out": 13572.1,
+        "days": 335,
+        "complete_year": false
+      }
+    },
+    "weekday_weekend_by_year": {
+      "2023": {
+        "weekday": {
+          "avg_in": 11533.7,
+          "avg_out": 11908.4,
+          "days": 260
+        },
+        "weekend": {
+          "avg_in": 15728.6,
+          "avg_out": 15624.1,
+          "days": 105
+        }
+      },
+      "2024": {
+        "weekday": {
+          "avg_in": 12193.2,
+          "avg_out": 12596.3,
+          "days": 262
+        },
+        "weekend": {
+          "avg_in": 17024.2,
+          "avg_out": 16758.1,
+          "days": 104
+        }
+      },
+      "2025": {
+        "weekday": {
+          "avg_in": 12473.6,
+          "avg_out": 12860.6,
+          "days": 261
+        },
+        "weekend": {
+          "avg_in": 16993.9,
+          "avg_out": 16671.7,
+          "days": 104
+        }
+      },
+      "2026": {
+        "weekday": {
+          "avg_in": 12205.7,
+          "avg_out": 12653.5,
+          "days": 239
+        },
+        "weekend": {
+          "avg_in": 16177.9,
+          "avg_out": 15858.9,
+          "days": 96
+        }
+      }
+    },
+    "monthly_36": {
+      "202312": {
+        "avg_in": 13687.0,
+        "avg_out": 14014.5,
+        "days": 31
+      },
+      "202401": {
+        "avg_in": 12835.6,
+        "avg_out": 13094.2,
+        "days": 31
+      },
+      "202402": {
+        "avg_in": 14392.2,
+        "avg_out": 14722.9,
+        "days": 29
+      },
+      "202403": {
+        "avg_in": 13939.6,
+        "avg_out": 14248.3,
+        "days": 31
+      },
+      "202404": {
+        "avg_in": 15259.4,
+        "avg_out": 15050.1,
+        "days": 30
+      },
+      "202405": {
+        "avg_in": 13167.2,
+        "avg_out": 13470.0,
+        "days": 31
+      },
+      "202406": {
+        "avg_in": 13368.0,
+        "avg_out": 13649.9,
+        "days": 30
+      },
+      "202407": {
+        "avg_in": 11905.3,
+        "avg_out": 12112.9,
+        "days": 31
+      },
+      "202408": {
+        "avg_in": 13150.3,
+        "avg_out": 13442.8,
+        "days": 31
+      },
+      "202409": {
+        "avg_in": 13491.8,
+        "avg_out": 13688.3,
+        "days": 30
+      },
+      "202410": {
+        "avg_in": 12893.4,
+        "avg_out": 13116.8,
+        "days": 31
+      },
+      "202411": {
+        "avg_in": 14227.2,
+        "avg_out": 14536.8,
+        "days": 30
+      },
+      "202412": {
+        "avg_in": 14281.3,
+        "avg_out": 14332.7,
+        "days": 31
+      },
+      "202501": {
+        "avg_in": 13590.6,
+        "avg_out": 14228.6,
+        "days": 31
+      },
+      "202502": {
+        "avg_in": 14070.0,
+        "avg_out": 14099.4,
+        "days": 28
+      },
+      "202503": {
+        "avg_in": 13891.4,
+        "avg_out": 13989.9,
+        "days": 31
+      },
+      "202504": {
+        "avg_in": 16195.0,
+        "avg_out": 15881.8,
+        "days": 30
+      },
+      "202505": {
+        "avg_in": 14880.8,
+        "avg_out": 15344.4,
+        "days": 31
+      },
+      "202506": {
+        "avg_in": 13401.2,
+        "avg_out": 13453.5,
+        "days": 30
+      },
+      "202507": {
+        "avg_in": 11699.7,
+        "avg_out": 11888.8,
+        "days": 31
+      },
+      "202508": {
+        "avg_in": 12958.4,
+        "avg_out": 13187.1,
+        "days": 31
+      },
+      "202509": {
+        "avg_in": 12695.2,
+        "avg_out": 12886.4,
+        "days": 30
+      },
+      "202510": {
+        "avg_in": 14488.9,
+        "avg_out": 14799.1,
+        "days": 31
+      },
+      "202511": {
+        "avg_in": 13557.4,
+        "avg_out": 13745.4,
+        "days": 30
+      },
+      "202512": {
+        "avg_in": 13766.1,
+        "avg_out": 13874.1,
+        "days": 31
+      },
+      "202601": {
+        "avg_in": 12816.5,
+        "avg_out": 13077.2,
+        "days": 31
+      },
+      "202602": {
+        "avg_in": 14246.8,
+        "avg_out": 14569.1,
+        "days": 28
+      },
+      "202603": {
+        "avg_in": 13560.9,
+        "avg_out": 13742.9,
+        "days": 31
+      },
+      "202604": {
+        "avg_in": 15800.4,
+        "avg_out": 15934.9,
+        "days": 30
+      },
+      "202605": {
+        "avg_in": 13636.1,
+        "avg_out": 13832.0,
+        "days": 31
+      },
+      "202606": {
+        "avg_in": 12175.3,
+        "avg_out": 12431.5,
+        "days": 30
+      },
+      "202607": {
+        "avg_in": 12065.2,
+        "avg_out": 12302.5,
+        "days": 31
+      },
+      "202608": {
+        "avg_in": 12599.9,
+        "avg_out": 12800.9,
+        "days": 31
+      },
+      "202609": {
+        "avg_in": 13354.3,
+        "avg_out": 13620.7,
+        "days": 30
+      },
+      "202610": {
+        "avg_in": 13148.4,
+        "avg_out": 13422.9,
+        "days": 31
+      },
+      "202611": {
+        "avg_in": 13600.4,
+        "avg_out": 13792.0,
+        "days": 30
+      }
+    },
+    "monthly_36_range": {
+      "start": "202312",
+      "end": "202611",
+      "count": 36
+    },
+    "rolling12": {
+      "recent": {
+        "start": "202512",
+        "end": "202611",
+        "avg_in": 13386.9,
+        "avg_out": 13605.3,
+        "days": 365
+      },
+      "prior": {
+        "start": "202412",
+        "end": "202511",
+        "avg_in": 13805.4,
+        "avg_out": 13985.4,
+        "days": 365
+      },
+      "ratio_pct": {
+        "avg_in": 97.0,
+        "avg_out": 97.3
+      }
+    },
+    "ytd": {
+      "year": 2026,
+      "avg_in": 13344.0,
+      "avg_out": 13572.1,
+      "days": 335
+    },
+    "distance_to_centers_m": {
+      "center": 492.8
+    }
+  },
+  "parking": {
+    "available": false,
+    "note": "無公開資料"
+  },
+  "bike": {
+    "available": false,
+    "note": "無公開資料"
+  },
+  "metro": {
+    "available": false,
+    "note": "無公開資料"
+  },
+  "bus": {
+    "available": false,
+    "note": "公車站牌座標需申請交通部 TDX 金鑰，無公開資料"
+  },
+  "method_notes": {
+    "tra_note": "最近臺鐵站依路網距離挑，3 公里內才取進出站人數；比較只取完整月。",
+    "tra_partial_months": "2026-12（1 天）",
+    "parking_note": "停車場：無公開資料。",
+    "bike_note": "單車站：無公開資料。",
+    "metro_note": "捷運：無公開資料。",
+    "bus_note": "公車站牌：無公開資料。",
+    "isochrone_method": "OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。",
+    "osm_attribution": "底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "無公開資料的項目：公車站牌、停車場、單車站、捷運進出站人次。",
+    "停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。",
+    "台鐵人次是整個車站的進站旅客，不是專為本商圈而來。"
+  ],
+  "provenance": [
+    {
+      "id": "tra_stations_meta",
+      "agency": "",
+      "dataset": "臺鐵車站基本資料（全國）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/33425",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "tra",
+      "agency": "國營臺灣鐵路股份有限公司",
+      "dataset": "臺鐵每日各站點進出站人數",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8792",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

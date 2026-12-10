@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "朴子市"
+    ],
+    "city": "嘉義縣"
+  },
+  "villages": [
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "仁和里",
+      "tax_units": 859,
+      "total_income": 1116437,
+      "mean": 1300,
+      "median": 926,
+      "q1": 496,
+      "q3": 1406
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "大葛里",
+      "tax_units": 900,
+      "total_income": 772741,
+      "mean": 859,
+      "median": 605,
+      "q1": 280,
+      "q3": 1129
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "文化里",
+      "tax_units": 521,
+      "total_income": 376942,
+      "mean": 723,
+      "median": 543,
+      "q1": 290,
+      "q3": 937
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "竹圍里",
+      "tax_units": 1383,
+      "total_income": 1007476,
+      "mean": 728,
+      "median": 538,
+      "q1": 243,
+      "q3": 950
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "開元里",
+      "tax_units": 99,
+      "total_income": 68354,
+      "mean": 690,
+      "median": 531,
+      "q1": 220,
+      "q3": 842
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "博厚里",
+      "tax_units": 269,
+      "total_income": 206087,
+      "mean": 766,
+      "median": 528,
+      "q1": 250,
+      "q3": 1046
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "安福里",
+      "tax_units": 538,
+      "total_income": 394942,
+      "mean": 734,
+      "median": 523,
+      "q1": 258,
+      "q3": 961
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "平和里",
+      "tax_units": 756,
+      "total_income": 558427,
+      "mean": 739,
+      "median": 520,
+      "q1": 266,
+      "q3": 979
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "順安里",
+      "tax_units": 35,
+      "total_income": 19938,
+      "mean": 570,
+      "median": 503,
+      "q1": 325,
+      "q3": 692
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "双溪里",
+      "tax_units": 126,
+      "total_income": 87933,
+      "mean": 698,
+      "median": 489,
+      "q1": 290,
+      "q3": 837
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "德興里",
+      "tax_units": 222,
+      "total_income": 150498,
+      "mean": 678,
+      "median": 488,
+      "q1": 205,
+      "q3": 818
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "內厝里",
+      "tax_units": 292,
+      "total_income": 196131,
+      "mean": 672,
+      "median": 485,
+      "q1": 237,
+      "q3": 853
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "大鄉里",
+      "tax_units": 912,
+      "total_income": 608187,
+      "mean": 667,
+      "median": 470,
+      "q1": 243,
+      "q3": 852
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "順天里",
+      "tax_units": 163,
+      "total_income": 110312,
+      "mean": 677,
+      "median": 453,
+      "q1": 200,
+      "q3": 894
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "永和里",
+      "tax_units": 694,
+      "total_income": 437123,
+      "mean": 630,
+      "median": 438,
+      "q1": 219,
+      "q3": 811
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "松華里",
+      "tax_units": 209,
+      "total_income": 138881,
+      "mean": 665,
+      "median": 436,
+      "q1": 248,
+      "q3": 824
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "中正里",
+      "tax_units": 160,
+      "total_income": 114809,
+      "mean": 718,
+      "median": 431,
+      "q1": 211,
+      "q3": 810
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "溪口里",
+      "tax_units": 143,
+      "total_income": 72368,
+      "mean": 506,
+      "median": 410,
+      "q1": 190,
+      "q3": 653
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "崁後里",
+      "tax_units": 111,
+      "total_income": 64633,
+      "mean": 582,
+      "median": 409,
+      "q1": 241,
+      "q3": 661
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "崁前里",
+      "tax_units": 140,
+      "total_income": 84070,
+      "mean": 601,
+      "median": 407,
+      "q1": 205,
+      "q3": 702
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "德家里",
+      "tax_units": 145,
+      "total_income": 74612,
+      "mean": 515,
+      "median": 403,
+      "q1": 225,
+      "q3": 628
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "新庄里",
+      "tax_units": 156,
+      "total_income": 88813,
+      "mean": 569,
+      "median": 403,
+      "q1": 194,
+      "q3": 757
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "竹村里",
+      "tax_units": 274,
+      "total_income": 174463,
+      "mean": 637,
+      "median": 401,
+      "q1": 212,
+      "q3": 770
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "佳禾里",
+      "tax_units": 161,
+      "total_income": 83042,
+      "mean": 516,
+      "median": 397,
+      "q1": 181,
+      "q3": 611
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "梅華里",
+      "tax_units": 164,
+      "total_income": 96138,
+      "mean": 586,
+      "median": 389,
+      "q1": 181,
+      "q3": 769
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "南竹里",
+      "tax_units": 68,
+      "total_income": 41823,
+      "mean": 615,
+      "median": 385,
+      "q1": 200,
+      "q3": 855
+    },
+    {
+      "district": "朴子市",
+      "district_full": "嘉義縣朴子市",
+      "name": "新寮里",
+      "tax_units": 138,
+      "total_income": 74763,
+      "mean": 542,
+      "median": 360,
+      "q1": 213,
+      "q3": 705
+    }
+  ],
+  "district_stats": {
+    "朴子市": {
+      "n": 27,
+      "tax_units_sum": 9638,
+      "total_income_sum": 7219943,
+      "weighted_mean": 749.1,
+      "mean_of_median": 476.7,
+      "median_of_median": 453.0,
+      "q1_of_median": 405.0,
+      "q3_of_median": 521.5,
+      "mean_of_q1": 241.6,
+      "mean_of_q3": 842.7,
+      "n_raw_including_aggregates": 29,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 27,
+      "tax_units_sum": 9638,
+      "total_income_sum": 7219943,
+      "weighted_mean": 749.1,
+      "mean_of_median": 476.7,
+      "median_of_median": 453.0,
+      "q1_of_median": 405.0,
+      "q3_of_median": 521.5,
+      "mean_of_q1": 241.6,
+      "mean_of_q3": 842.7,
+      "n_raw_including_aggregates": 29,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 357,
+      "tax_units_sum": 104112,
+      "total_income_sum": 67941756,
+      "weighted_mean": 652.6,
+      "mean_of_median": 438.7,
+      "median_of_median": 435.0,
+      "q1_of_median": 400.0,
+      "q3_of_median": 471.0,
+      "mean_of_q1": 220.4,
+      "mean_of_q3": 786.2,
+      "n_raw_including_aggregates": 395,
+      "n_aggregate_rows_excluded": 38
+    },
+    "city_rest": {
+      "n": 330,
+      "tax_units_sum": 94474,
+      "total_income_sum": 60721813,
+      "weighted_mean": 642.7,
+      "mean_of_median": 435.6,
+      "median_of_median": 434.0,
+      "q1_of_median": 398.2,
+      "q3_of_median": 467.8,
+      "mean_of_q1": 218.7,
+      "mean_of_q3": 781.6,
+      "n_raw_including_aggregates": 366,
+      "n_aggregate_rows_excluded": 36
+    }
+  },
+  "ring_coverage": {
+    "朴子市": {
+      "n_minstat_areas": 424,
+      "total_pop": 40382,
+      "pop_in_ring10": 19910,
+      "coverage_pct": 49.3
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "朴子市": {
+        "total": 18733,
+        "農業": {
+          "n": 3463,
+          "pct": 18.5
+        },
+        "工業": {
+          "n": 4618,
+          "pct": 24.7
+        },
+        "服務業": {
+          "n": 10652,
+          "pct": 56.9
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 49.3%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_chiayi_county",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（嘉義縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

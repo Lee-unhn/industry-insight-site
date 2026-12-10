@@ -1,0 +1,1557 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "新興區",
+      "苓雅區",
+      "前金區"
+    ],
+    "city": "高雄市"
+  },
+  "villages": [
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林富里",
+      "tax_units": 913,
+      "total_income": 1351785,
+      "mean": 1481,
+      "median": 859,
+      "q1": 383,
+      "q3": 1741
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "同慶里",
+      "tax_units": 786,
+      "total_income": 1005987,
+      "mean": 1280,
+      "median": 804,
+      "q1": 347,
+      "q3": 1740
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "安祥里",
+      "tax_units": 1097,
+      "total_income": 1413544,
+      "mean": 1289,
+      "median": 777,
+      "q1": 377,
+      "q3": 1565
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林安里",
+      "tax_units": 579,
+      "total_income": 662468,
+      "mean": 1144,
+      "median": 743,
+      "q1": 345,
+      "q3": 1493
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "文昌里",
+      "tax_units": 1183,
+      "total_income": 1557633,
+      "mean": 1317,
+      "median": 738,
+      "q1": 319,
+      "q3": 1654
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林南里",
+      "tax_units": 1040,
+      "total_income": 1245295,
+      "mean": 1197,
+      "median": 728,
+      "q1": 303,
+      "q3": 1459
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "博仁里",
+      "tax_units": 223,
+      "total_income": 295207,
+      "mean": 1324,
+      "median": 719,
+      "q1": 332,
+      "q3": 1466
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "尚義里",
+      "tax_units": 590,
+      "total_income": 754286,
+      "mean": 1278,
+      "median": 715,
+      "q1": 300,
+      "q3": 1513
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "復元里",
+      "tax_units": 407,
+      "total_income": 554444,
+      "mean": 1362,
+      "median": 698,
+      "q1": 329,
+      "q3": 1581
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林泉里",
+      "tax_units": 663,
+      "total_income": 726801,
+      "mean": 1096,
+      "median": 694,
+      "q1": 309,
+      "q3": 1405
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "晴朗里",
+      "tax_units": 720,
+      "total_income": 867940,
+      "mean": 1205,
+      "median": 687,
+      "q1": 311,
+      "q3": 1409
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "振華里",
+      "tax_units": 379,
+      "total_income": 412615,
+      "mean": 1089,
+      "median": 687,
+      "q1": 278,
+      "q3": 1247
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林圍里",
+      "tax_units": 881,
+      "total_income": 1042218,
+      "mean": 1183,
+      "median": 685,
+      "q1": 300,
+      "q3": 1453
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "中正里",
+      "tax_units": 1072,
+      "total_income": 1209623,
+      "mean": 1128,
+      "median": 683,
+      "q1": 287,
+      "q3": 1416
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正文里",
+      "tax_units": 971,
+      "total_income": 938543,
+      "mean": 967,
+      "median": 674,
+      "q1": 308,
+      "q3": 1271
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "愛平里",
+      "tax_units": 338,
+      "total_income": 382512,
+      "mean": 1132,
+      "median": 671,
+      "q1": 278,
+      "q3": 1327
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "普天里",
+      "tax_units": 1366,
+      "total_income": 1464582,
+      "mean": 1072,
+      "median": 666,
+      "q1": 288,
+      "q3": 1344
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正義里",
+      "tax_units": 812,
+      "total_income": 963806,
+      "mean": 1187,
+      "median": 663,
+      "q1": 291,
+      "q3": 1346
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "凱旋里",
+      "tax_units": 774,
+      "total_income": 885062,
+      "mean": 1143,
+      "median": 655,
+      "q1": 276,
+      "q3": 1326
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "青山里",
+      "tax_units": 795,
+      "total_income": 910396,
+      "mean": 1145,
+      "median": 646,
+      "q1": 288,
+      "q3": 1269
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "長生里",
+      "tax_units": 626,
+      "total_income": 717975,
+      "mean": 1147,
+      "median": 641,
+      "q1": 264,
+      "q3": 1357
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "開平里",
+      "tax_units": 1301,
+      "total_income": 1425715,
+      "mean": 1096,
+      "median": 636,
+      "q1": 278,
+      "q3": 1330
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "普照里",
+      "tax_units": 1142,
+      "total_income": 1438726,
+      "mean": 1260,
+      "median": 635,
+      "q1": 289,
+      "q3": 1351
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "社東里",
+      "tax_units": 566,
+      "total_income": 751179,
+      "mean": 1327,
+      "median": 635,
+      "q1": 275,
+      "q3": 1366
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "榮治里",
+      "tax_units": 238,
+      "total_income": 428851,
+      "mean": 1802,
+      "median": 633,
+      "q1": 311,
+      "q3": 1621
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "德生里",
+      "tax_units": 1124,
+      "total_income": 1360892,
+      "mean": 1211,
+      "median": 625,
+      "q1": 261,
+      "q3": 1445
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "仁政里",
+      "tax_units": 467,
+      "total_income": 520376,
+      "mean": 1114,
+      "median": 619,
+      "q1": 289,
+      "q3": 1212
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "社西里",
+      "tax_units": 431,
+      "total_income": 423107,
+      "mean": 982,
+      "median": 616,
+      "q1": 283,
+      "q3": 1180
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林貴里",
+      "tax_units": 668,
+      "total_income": 644648,
+      "mean": 965,
+      "median": 614,
+      "q1": 268,
+      "q3": 1269
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "國民里",
+      "tax_units": 344,
+      "total_income": 438720,
+      "mean": 1275,
+      "median": 612,
+      "q1": 264,
+      "q3": 1287
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "浩然里",
+      "tax_units": 654,
+      "total_income": 655104,
+      "mean": 1002,
+      "median": 603,
+      "q1": 255,
+      "q3": 1112
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林德里",
+      "tax_units": 606,
+      "total_income": 639312,
+      "mean": 1055,
+      "median": 591,
+      "q1": 241,
+      "q3": 1251
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "興昌里",
+      "tax_units": 591,
+      "total_income": 542150,
+      "mean": 917,
+      "median": 588,
+      "q1": 275,
+      "q3": 1099
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "新生里",
+      "tax_units": 1426,
+      "total_income": 1356202,
+      "mean": 951,
+      "median": 588,
+      "q1": 252,
+      "q3": 1170
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "三川里",
+      "tax_units": 304,
+      "total_income": 236272,
+      "mean": 777,
+      "median": 582,
+      "q1": 315,
+      "q3": 976
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "苓洲里",
+      "tax_units": 558,
+      "total_income": 649273,
+      "mean": 1164,
+      "median": 581,
+      "q1": 255,
+      "q3": 1275
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "五權里",
+      "tax_units": 814,
+      "total_income": 782742,
+      "mean": 962,
+      "median": 575,
+      "q1": 271,
+      "q3": 1123
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "永寧里",
+      "tax_units": 534,
+      "total_income": 510844,
+      "mean": 957,
+      "median": 574,
+      "q1": 299,
+      "q3": 1119
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "田西里",
+      "tax_units": 451,
+      "total_income": 412460,
+      "mean": 915,
+      "median": 568,
+      "q1": 258,
+      "q3": 1116
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "和煦里",
+      "tax_units": 612,
+      "total_income": 511533,
+      "mean": 836,
+      "median": 568,
+      "q1": 259,
+      "q3": 1103
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "草江里",
+      "tax_units": 512,
+      "total_income": 414577,
+      "mean": 810,
+      "median": 563,
+      "q1": 287,
+      "q3": 985
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "廣澤里",
+      "tax_units": 549,
+      "total_income": 510629,
+      "mean": 930,
+      "median": 556,
+      "q1": 266,
+      "q3": 1093
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "漢民里",
+      "tax_units": 272,
+      "total_income": 257601,
+      "mean": 947,
+      "median": 556,
+      "q1": 241,
+      "q3": 1199
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "長興里",
+      "tax_units": 385,
+      "total_income": 309943,
+      "mean": 805,
+      "median": 555,
+      "q1": 247,
+      "q3": 971
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "民主里",
+      "tax_units": 1478,
+      "total_income": 1316497,
+      "mean": 891,
+      "median": 553,
+      "q1": 272,
+      "q3": 1058
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "德望里",
+      "tax_units": 679,
+      "total_income": 667768,
+      "mean": 983,
+      "median": 553,
+      "q1": 240,
+      "q3": 1173
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "成功里",
+      "tax_units": 508,
+      "total_income": 583062,
+      "mean": 1148,
+      "median": 553,
+      "q1": 261,
+      "q3": 1214
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "正氣里",
+      "tax_units": 447,
+      "total_income": 451169,
+      "mean": 1009,
+      "median": 552,
+      "q1": 281,
+      "q3": 1149
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "光耀里",
+      "tax_units": 742,
+      "total_income": 685368,
+      "mean": 924,
+      "median": 552,
+      "q1": 211,
+      "q3": 1088
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "城東里",
+      "tax_units": 704,
+      "total_income": 570294,
+      "mean": 810,
+      "median": 552,
+      "q1": 248,
+      "q3": 1012
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "民生里",
+      "tax_units": 323,
+      "total_income": 291146,
+      "mean": 901,
+      "median": 551,
+      "q1": 285,
+      "q3": 1055
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "東金里",
+      "tax_units": 340,
+      "total_income": 363066,
+      "mean": 1068,
+      "median": 546,
+      "q1": 244,
+      "q3": 1261
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正心里",
+      "tax_units": 1207,
+      "total_income": 1012515,
+      "mean": 839,
+      "median": 545,
+      "q1": 261,
+      "q3": 1053
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正大里",
+      "tax_units": 1745,
+      "total_income": 1481627,
+      "mean": 849,
+      "median": 544,
+      "q1": 248,
+      "q3": 1029
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "順昌里",
+      "tax_units": 795,
+      "total_income": 705144,
+      "mean": 887,
+      "median": 544,
+      "q1": 260,
+      "q3": 1043
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "德政里",
+      "tax_units": 195,
+      "total_income": 159984,
+      "mean": 820,
+      "median": 538,
+      "q1": 229,
+      "q3": 984
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正言里",
+      "tax_units": 1049,
+      "total_income": 838132,
+      "mean": 799,
+      "median": 535,
+      "q1": 265,
+      "q3": 993
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "建興里",
+      "tax_units": 297,
+      "total_income": 222503,
+      "mean": 749,
+      "median": 533,
+      "q1": 232,
+      "q3": 923
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "苓雅里",
+      "tax_units": 525,
+      "total_income": 418818,
+      "mean": 798,
+      "median": 531,
+      "q1": 258,
+      "q3": 936
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "永康里",
+      "tax_units": 684,
+      "total_income": 557415,
+      "mean": 815,
+      "median": 531,
+      "q1": 243,
+      "q3": 987
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "文東里",
+      "tax_units": 415,
+      "total_income": 411334,
+      "mean": 991,
+      "median": 529,
+      "q1": 219,
+      "q3": 1061
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "秋山里",
+      "tax_units": 338,
+      "total_income": 284958,
+      "mean": 843,
+      "median": 529,
+      "q1": 242,
+      "q3": 982
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林靖里",
+      "tax_units": 576,
+      "total_income": 475078,
+      "mean": 825,
+      "median": 527,
+      "q1": 270,
+      "q3": 1125
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "新江里",
+      "tax_units": 339,
+      "total_income": 292927,
+      "mean": 864,
+      "median": 526,
+      "q1": 199,
+      "q3": 1084
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "博孝里",
+      "tax_units": 345,
+      "total_income": 314352,
+      "mean": 911,
+      "median": 525,
+      "q1": 200,
+      "q3": 1047
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "振成里",
+      "tax_units": 414,
+      "total_income": 426229,
+      "mean": 1030,
+      "median": 524,
+      "q1": 218,
+      "q3": 1187
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林中里",
+      "tax_units": 909,
+      "total_income": 697680,
+      "mean": 768,
+      "median": 523,
+      "q1": 228,
+      "q3": 1003
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "奏捷里",
+      "tax_units": 499,
+      "total_income": 425365,
+      "mean": 852,
+      "median": 523,
+      "q1": 225,
+      "q3": 982
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "後金里",
+      "tax_units": 208,
+      "total_income": 222972,
+      "mean": 1072,
+      "median": 523,
+      "q1": 268,
+      "q3": 1354
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "東坡里",
+      "tax_units": 344,
+      "total_income": 312252,
+      "mean": 908,
+      "median": 522,
+      "q1": 266,
+      "q3": 998
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "日中里",
+      "tax_units": 733,
+      "total_income": 652636,
+      "mean": 890,
+      "median": 522,
+      "q1": 238,
+      "q3": 1081
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "華堂里",
+      "tax_units": 954,
+      "total_income": 737311,
+      "mean": 773,
+      "median": 521,
+      "q1": 247,
+      "q3": 981
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "城北里",
+      "tax_units": 607,
+      "total_income": 532102,
+      "mean": 877,
+      "median": 521,
+      "q1": 253,
+      "q3": 1029
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "蕉園里",
+      "tax_units": 256,
+      "total_income": 236985,
+      "mean": 926,
+      "median": 518,
+      "q1": 282,
+      "q3": 1174
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "長城里",
+      "tax_units": 401,
+      "total_income": 325419,
+      "mean": 812,
+      "median": 517,
+      "q1": 221,
+      "q3": 922
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "明莊里",
+      "tax_units": 212,
+      "total_income": 184791,
+      "mean": 872,
+      "median": 515,
+      "q1": 239,
+      "q3": 982
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "人和里",
+      "tax_units": 584,
+      "total_income": 479761,
+      "mean": 822,
+      "median": 512,
+      "q1": 226,
+      "q3": 1047
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "中東里",
+      "tax_units": 820,
+      "total_income": 638901,
+      "mean": 779,
+      "median": 512,
+      "q1": 238,
+      "q3": 935
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "文西里",
+      "tax_units": 377,
+      "total_income": 335624,
+      "mean": 890,
+      "median": 510,
+      "q1": 218,
+      "q3": 973
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "南港里",
+      "tax_units": 644,
+      "total_income": 517276,
+      "mean": 803,
+      "median": 508,
+      "q1": 247,
+      "q3": 963
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "美田里",
+      "tax_units": 335,
+      "total_income": 292439,
+      "mean": 873,
+      "median": 508,
+      "q1": 235,
+      "q3": 1031
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福祥里",
+      "tax_units": 411,
+      "total_income": 319475,
+      "mean": 777,
+      "median": 507,
+      "q1": 245,
+      "q3": 945
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福南里",
+      "tax_units": 521,
+      "total_income": 361420,
+      "mean": 694,
+      "median": 504,
+      "q1": 244,
+      "q3": 877
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "文昌里",
+      "tax_units": 1113,
+      "total_income": 789063,
+      "mean": 709,
+      "median": 502,
+      "q1": 235,
+      "q3": 897
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "建華里",
+      "tax_units": 270,
+      "total_income": 271766,
+      "mean": 1007,
+      "median": 497,
+      "q1": 262,
+      "q3": 1144
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "苓昇里",
+      "tax_units": 309,
+      "total_income": 221675,
+      "mean": 717,
+      "median": 495,
+      "q1": 205,
+      "q3": 959
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林榮里",
+      "tax_units": 1338,
+      "total_income": 1047246,
+      "mean": 783,
+      "median": 493,
+      "q1": 231,
+      "q3": 938
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正仁里",
+      "tax_units": 777,
+      "total_income": 531541,
+      "mean": 684,
+      "median": 492,
+      "q1": 213,
+      "q3": 890
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林西里",
+      "tax_units": 503,
+      "total_income": 405288,
+      "mean": 806,
+      "median": 492,
+      "q1": 251,
+      "q3": 939
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福隆里",
+      "tax_units": 905,
+      "total_income": 665400,
+      "mean": 735,
+      "median": 491,
+      "q1": 238,
+      "q3": 947
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "玉衡里",
+      "tax_units": 203,
+      "total_income": 179326,
+      "mean": 883,
+      "median": 489,
+      "q1": 209,
+      "q3": 961
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "華聲里",
+      "tax_units": 325,
+      "total_income": 272162,
+      "mean": 837,
+      "median": 487,
+      "q1": 260,
+      "q3": 1054
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "鼓中里",
+      "tax_units": 280,
+      "total_income": 252603,
+      "mean": 902,
+      "median": 485,
+      "q1": 209,
+      "q3": 958
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "仁聲里",
+      "tax_units": 341,
+      "total_income": 260049,
+      "mean": 763,
+      "median": 479,
+      "q1": 242,
+      "q3": 1008
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福東里",
+      "tax_units": 794,
+      "total_income": 527164,
+      "mean": 664,
+      "median": 477,
+      "q1": 230,
+      "q3": 832
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "苓中里",
+      "tax_units": 505,
+      "total_income": 337549,
+      "mean": 668,
+      "median": 477,
+      "q1": 233,
+      "q3": 852
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福西里",
+      "tax_units": 534,
+      "total_income": 345208,
+      "mean": 646,
+      "median": 477,
+      "q1": 192,
+      "q3": 808
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林華里",
+      "tax_units": 834,
+      "total_income": 614773,
+      "mean": 737,
+      "median": 476,
+      "q1": 232,
+      "q3": 961
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "正道里",
+      "tax_units": 1278,
+      "total_income": 923419,
+      "mean": 723,
+      "median": 475,
+      "q1": 209,
+      "q3": 907
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "英明里",
+      "tax_units": 575,
+      "total_income": 431371,
+      "mean": 750,
+      "median": 467,
+      "q1": 227,
+      "q3": 909
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "林投里",
+      "tax_units": 241,
+      "total_income": 232099,
+      "mean": 963,
+      "median": 467,
+      "q1": 213,
+      "q3": 1051
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "榮復里",
+      "tax_units": 365,
+      "total_income": 272411,
+      "mean": 746,
+      "median": 464,
+      "q1": 197,
+      "q3": 918
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "大明里",
+      "tax_units": 307,
+      "total_income": 245700,
+      "mean": 800,
+      "median": 461,
+      "q1": 191,
+      "q3": 895
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "朝陽里",
+      "tax_units": 470,
+      "total_income": 346852,
+      "mean": 738,
+      "median": 459,
+      "q1": 188,
+      "q3": 901
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福壽里",
+      "tax_units": 417,
+      "total_income": 332493,
+      "mean": 797,
+      "median": 456,
+      "q1": 208,
+      "q3": 932
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "城西里",
+      "tax_units": 137,
+      "total_income": 96863,
+      "mean": 707,
+      "median": 451,
+      "q1": 257,
+      "q3": 861
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "林興里",
+      "tax_units": 374,
+      "total_income": 258379,
+      "mean": 691,
+      "median": 451,
+      "q1": 197,
+      "q3": 901
+    },
+    {
+      "district": "前金區",
+      "district_full": "高雄市前金區",
+      "name": "北金里",
+      "tax_units": 248,
+      "total_income": 185153,
+      "mean": 747,
+      "median": 451,
+      "q1": 177,
+      "q3": 963
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "五福里",
+      "tax_units": 1095,
+      "total_income": 745342,
+      "mean": 681,
+      "median": 450,
+      "q1": 213,
+      "q3": 880
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "衛武里",
+      "tax_units": 550,
+      "total_income": 341330,
+      "mean": 621,
+      "median": 447,
+      "q1": 209,
+      "q3": 798
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福人里",
+      "tax_units": 575,
+      "total_income": 387786,
+      "mean": 674,
+      "median": 445,
+      "q1": 216,
+      "q3": 830
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "長驛里",
+      "tax_units": 284,
+      "total_income": 202777,
+      "mean": 714,
+      "median": 444,
+      "q1": 218,
+      "q3": 983
+    },
+    {
+      "district": "新興區",
+      "district_full": "高雄市新興區",
+      "name": "黎明里",
+      "tax_units": 262,
+      "total_income": 194049,
+      "mean": 741,
+      "median": 444,
+      "q1": 196,
+      "q3": 902
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "意誠里",
+      "tax_units": 1203,
+      "total_income": 791256,
+      "mean": 658,
+      "median": 444,
+      "q1": 211,
+      "q3": 866
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "光華里",
+      "tax_units": 183,
+      "total_income": 131996,
+      "mean": 721,
+      "median": 442,
+      "q1": 245,
+      "q3": 926
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福居里",
+      "tax_units": 722,
+      "total_income": 436909,
+      "mean": 605,
+      "median": 442,
+      "q1": 222,
+      "q3": 758
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "苓東里",
+      "tax_units": 422,
+      "total_income": 347623,
+      "mean": 824,
+      "median": 439,
+      "q1": 186,
+      "q3": 904
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福康里",
+      "tax_units": 522,
+      "total_income": 345187,
+      "mean": 661,
+      "median": 433,
+      "q1": 249,
+      "q3": 820
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "建軍里",
+      "tax_units": 578,
+      "total_income": 382222,
+      "mean": 661,
+      "median": 432,
+      "q1": 210,
+      "q3": 848
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福地里",
+      "tax_units": 752,
+      "total_income": 442517,
+      "mean": 588,
+      "median": 416,
+      "q1": 196,
+      "q3": 758
+    },
+    {
+      "district": "苓雅區",
+      "district_full": "高雄市苓雅區",
+      "name": "福海里",
+      "tax_units": 304,
+      "total_income": 181093,
+      "mean": 596,
+      "median": 391,
+      "q1": 190,
+      "q3": 730
+    }
+  ],
+  "district_stats": {
+    "新興區": {
+      "n": 32,
+      "tax_units_sum": 15636,
+      "total_income_sum": 15529063,
+      "weighted_mean": 993.2,
+      "mean_of_median": 549.7,
+      "median_of_median": 535.5,
+      "q1_of_median": 511.0,
+      "q3_of_median": 577.5,
+      "mean_of_q1": 250.6,
+      "mean_of_q3": 1124.3,
+      "n_raw_including_aggregates": 34,
+      "n_aggregate_rows_excluded": 2
+    },
+    "苓雅區": {
+      "n": 69,
+      "tax_units_sum": 49924,
+      "total_income_sum": 44765559,
+      "weighted_mean": 896.7,
+      "mean_of_median": 549.5,
+      "median_of_median": 522.0,
+      "q1_of_median": 476.0,
+      "q3_of_median": 614.0,
+      "mean_of_q1": 253.1,
+      "mean_of_q3": 1078.5,
+      "n_raw_including_aggregates": 71,
+      "n_aggregate_rows_excluded": 2
+    },
+    "前金區": {
+      "n": 20,
+      "tax_units_sum": 9059,
+      "total_income_sum": 9066391,
+      "weighted_mean": 1000.8,
+      "mean_of_median": 561.0,
+      "median_of_median": 553.0,
+      "q1_of_median": 521.5,
+      "q3_of_median": 613.0,
+      "mean_of_q1": 252.3,
+      "mean_of_q3": 1137.3,
+      "n_raw_including_aggregates": 22,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 121,
+      "tax_units_sum": 74619,
+      "total_income_sum": 69361013,
+      "weighted_mean": 929.5,
+      "mean_of_median": 551.4,
+      "median_of_median": 529.0,
+      "q1_of_median": 489.0,
+      "q3_of_median": 603.0,
+      "mean_of_q1": 252.3,
+      "mean_of_q3": 1100.4,
+      "n_raw_including_aggregates": 127,
+      "n_aggregate_rows_excluded": 6
+    },
+    "city": {
+      "n": 890,
+      "tax_units_sum": 782549,
+      "total_income_sum": 618225116,
+      "weighted_mean": 790.0,
+      "mean_of_median": 479.6,
+      "median_of_median": 466.0,
+      "q1_of_median": 422.0,
+      "q3_of_median": 520.0,
+      "mean_of_q1": 235.6,
+      "mean_of_q3": 888.9,
+      "n_raw_including_aggregates": 968,
+      "n_aggregate_rows_excluded": 78
+    },
+    "city_rest": {
+      "n": 769,
+      "tax_units_sum": 707930,
+      "total_income_sum": 548864103,
+      "weighted_mean": 775.3,
+      "mean_of_median": 468.3,
+      "median_of_median": 458.0,
+      "q1_of_median": 418.0,
+      "q3_of_median": 506.0,
+      "mean_of_q1": 232.9,
+      "mean_of_q3": 855.6,
+      "n_raw_including_aggregates": 841,
+      "n_aggregate_rows_excluded": 72
+    }
+  },
+  "ring_coverage": {
+    "新興區": {
+      "n_minstat_areas": 276,
+      "total_pop": 49579,
+      "pop_in_ring10": 48753,
+      "coverage_pct": 98.3
+    },
+    "苓雅區": {
+      "n_minstat_areas": 711,
+      "total_pop": 163189,
+      "pop_in_ring10": 66211,
+      "coverage_pct": 40.6
+    },
+    "前金區": {
+      "n_minstat_areas": 152,
+      "total_pop": 27202,
+      "pop_in_ring10": 24182,
+      "coverage_pct": 88.9
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "新興區": {
+        "total": 19442,
+        "農業": {
+          "n": 186,
+          "pct": 1.0
+        },
+        "工業": {
+          "n": 3861,
+          "pct": 19.9
+        },
+        "服務業": {
+          "n": 15395,
+          "pct": 79.2
+        }
+      },
+      "苓雅區": {
+        "total": 74309,
+        "農業": {
+          "n": 533,
+          "pct": 0.7
+        },
+        "工業": {
+          "n": 18628,
+          "pct": 25.1
+        },
+        "服務業": {
+          "n": 55148,
+          "pct": 74.2
+        }
+      },
+      "前金區": {
+        "total": 12964,
+        "農業": {
+          "n": 108,
+          "pct": 0.8
+        },
+        "工業": {
+          "n": 2612,
+          "pct": 20.1
+        },
+        "服務業": {
+          "n": 10244,
+          "pct": 79.0
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "3 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占3 個區人口 58.0%，所得是3 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

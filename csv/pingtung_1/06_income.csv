@@ -1,0 +1,157 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,屏東市
+meta.city,屏東縣
+district_stats.屏東市.n,59
+district_stats.屏東市.tax_units_sum,52431
+district_stats.屏東市.total_income_sum,36642750
+district_stats.屏東市.weighted_mean,698.9
+district_stats.屏東市.mean_of_median,474.3
+district_stats.屏東市.median_of_median,472
+district_stats.屏東市.q1_of_median,436.5
+district_stats.屏東市.q3_of_median,505
+district_stats.屏東市.mean_of_q1,232.9
+district_stats.屏東市.mean_of_q3,856.8
+district_stats.屏東市.n_raw_including_aggregates,61
+district_stats.屏東市.n_aggregate_rows_excluded,2
+district_stats.ring10.n,59
+district_stats.ring10.tax_units_sum,52431
+district_stats.ring10.total_income_sum,36642750
+district_stats.ring10.weighted_mean,698.9
+district_stats.ring10.mean_of_median,474.3
+district_stats.ring10.median_of_median,472
+district_stats.ring10.q1_of_median,436.5
+district_stats.ring10.q3_of_median,505
+district_stats.ring10.mean_of_q1,232.9
+district_stats.ring10.mean_of_q3,856.8
+district_stats.ring10.n_raw_including_aggregates,61
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,443
+district_stats.city.tax_units_sum,174477
+district_stats.city.total_income_sum,110644667
+district_stats.city.weighted_mean,634.2
+district_stats.city.mean_of_median,432.4
+district_stats.city.median_of_median,432
+district_stats.city.q1_of_median,398.5
+district_stats.city.q3_of_median,465
+district_stats.city.mean_of_q1,219.8
+district_stats.city.mean_of_q3,748.9
+district_stats.city.n_raw_including_aggregates,511
+district_stats.city.n_aggregate_rows_excluded,68
+district_stats.city_rest.n,384
+district_stats.city_rest.tax_units_sum,122046
+district_stats.city_rest.total_income_sum,74001917
+district_stats.city_rest.weighted_mean,606.3
+district_stats.city_rest.mean_of_median,426
+district_stats.city_rest.median_of_median,426.5
+district_stats.city_rest.q1_of_median,393.5
+district_stats.city_rest.q3_of_median,459
+district_stats.city_rest.mean_of_q1,217.8
+district_stats.city_rest.mean_of_q3,732.3
+district_stats.city_rest.n_raw_including_aggregates,450
+district_stats.city_rest.n_aggregate_rows_excluded,66
+ring_coverage.屏東市.n_minstat_areas,1413
+ring_coverage.屏東市.total_pop,192784
+ring_coverage.屏東市.pop_in_ring10,89791
+ring_coverage.屏東市.coverage_pct,46.6
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.屏東市.total,92189
+census_occupation.districts.屏東市.農業.n,3710
+census_occupation.districts.屏東市.農業.pct,4
+census_occupation.districts.屏東市.工業.n,25897
+census_occupation.districts.屏東市.工業.pct,28.1
+census_occupation.districts.屏東市.服務業.n,62582
+census_occupation.districts.屏東市.服務業.pct,67.9
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 46.6%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+屏東市,屏東縣屏東市,公園里,646,567280,878,550,248,1054
+屏東市,屏東縣屏東市,崇蘭里,3026,2310844,764,548,277,995
+屏東市,屏東縣屏東市,新興里,791,506571,640,548,290,827
+屏東市,屏東縣屏東市,斯文里,621,534686,861,545,270,1011
+屏東市,屏東縣屏東市,豐源里,1167,870588,746,543,261,1001
+屏東市,屏東縣屏東市,義勇里,582,484596,833,542,249,1070
+屏東市,屏東縣屏東市,大同里,575,482819,840,533,233,1000
+屏東市,屏東縣屏東市,中正里,1516,1188590,784,532,252,1024
+屏東市,屏東縣屏東市,豐年里,1768,1479676,837,531,255,1050
+屏東市,屏東縣屏東市,崇陽里,2650,1900458,717,529,263,955
+屏東市,屏東縣屏東市,橋南里,437,363105,831,520,217,1066
+屏東市,屏東縣屏東市,瑞光里,2424,1854714,765,512,249,1007
+屏東市,屏東縣屏東市,大連里,1529,1179881,772,511,246,955
+屏東市,屏東縣屏東市,仁義里,250,166499,666,511,254,915
+屏東市,屏東縣屏東市,勝利里,1683,1257047,747,508,248,954
+屏東市,屏東縣屏東市,長安里,672,426283,634,502,239,767
+屏東市,屏東縣屏東市,楠樹里,661,533733,807,502,231,976
+屏東市,屏東縣屏東市,仁愛里,648,473407,731,499,224,931
+屏東市,屏東縣屏東市,華山里,1546,1094073,708,497,240,895
+屏東市,屏東縣屏東市,海豐里,201,131150,652,493,289,762
+屏東市,屏東縣屏東市,崇武里,1246,870671,699,492,229,926
+屏東市,屏東縣屏東市,北勢里,727,501960,690,491,228,865
+屏東市,屏東縣屏東市,一心里,592,446743,755,489,243,1000
+屏東市,屏東縣屏東市,光榮里,491,340294,693,486,223,853
+屏東市,屏東縣屏東市,大武里,2501,1661283,664,485,241,822
+屏東市,屏東縣屏東市,清溪里,1380,899490,652,484,252,818
+屏東市,屏東縣屏東市,長春里,577,417666,724,484,253,846
+屏東市,屏東縣屏東市,豐田里,1242,872974,703,483,247,895
+屏東市,屏東縣屏東市,公館里,396,264652,668,473,228,774
+屏東市,屏東縣屏東市,北興里,2039,1413725,693,472,223,910
+屏東市,屏東縣屏東市,空翔里,1151,774662,673,469,216,831
+屏東市,屏東縣屏東市,大埔里,474,314666,664,465,213,880
+屏東市,屏東縣屏東市,建國里,418,261298,625,463,216,788
+屏東市,屏東縣屏東市,豐榮里,825,633615,768,460,228,967
+屏東市,屏東縣屏東市,頂柳里,275,168330,612,458,251,787
+屏東市,屏東縣屏東市,廣興里,871,535833,615,456,221,777
+屏東市,屏東縣屏東市,溝美里,680,448122,659,452,213,835
+屏東市,屏東縣屏東市,永安里,1888,1182440,626,448,219,801
+屏東市,屏東縣屏東市,永城里,584,387678,664,448,212,813
+屏東市,屏東縣屏東市,厚生里,779,457962,588,446,233,739
+屏東市,屏東縣屏東市,安鎮里,527,330210,627,446,220,801
+屏東市,屏東縣屏東市,湖西里,391,237231,607,445,228,806
+屏東市,屏東縣屏東市,新生里,1627,993340,611,444,221,774
+屏東市,屏東縣屏東市,維新里,611,387520,634,438,216,799
+屏東市,屏東縣屏東市,大洲里,281,194069,691,435,232,750
+屏東市,屏東縣屏東市,信和里,384,235890,614,434,224,737
+屏東市,屏東縣屏東市,橋北里,309,201869,653,432,211,870
+屏東市,屏東縣屏東市,龍華里,586,379360,647,432,221,759
+屏東市,屏東縣屏東市,玉成里,419,262560,627,432,235,773
+屏東市,屏東縣屏東市,潭墘里,1501,838141,558,431,218,722
+屏東市,屏東縣屏東市,金泉里,316,208289,659,429,194,748
+屏東市,屏東縣屏東市,頂宅里,115,67247,585,429,183,758
+屏東市,屏東縣屏東市,湖南里,321,196895,613,428,226,771
+屏東市,屏東縣屏東市,前進里,811,477251,588,424,213,754
+屏東市,屏東縣屏東市,三山里,369,196181,532,423,237,699
+屏東市,屏東縣屏東市,大湖里,484,280948,580,420,227,723
+屏東市,屏東縣屏東市,永光里,326,190908,586,411,183,695
+屏東市,屏東縣屏東市,和興里,254,151367,596,400,224,766
+屏東市,屏東縣屏東市,歸心里,270,153410,568,393,202,704
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_pingtung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（屏東縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

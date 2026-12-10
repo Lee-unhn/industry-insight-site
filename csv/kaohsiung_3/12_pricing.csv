@@ -1,0 +1,191 @@
+# table: meta
+field,value
+meta.article_no,12
+meta.title,同業營收與位置差異
+meta.subtitle,同業月營收、位置差異與居民外食預算
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.store_ring_label,1 公里
+meta.pop_ring_label,2 公里
+meta.density_ratio_label,店家密度比
+meta.district_id,kaohsiung_3
+meta.district_name,高雄市鳳山區瑞隆路商圈
+segments.pop_ring,2000
+segments.residents_population,184669
+segments.residents_households,76196
+segments.household_size,2.424
+segments.restaurant_pct,14.19
+segments.structure_year,2025
+segments.quintile_year,2025
+segments.tainan.region_year,2025
+segments.tainan.household_annual_spending_ntd,955299
+segments.tainan.household_annual_dining_ntd,135557
+segments.tainan.household_monthly_dining_ntd,11296
+segments.tainan.per_person_monthly_dining_ntd,4661
+dining_frequency.row_used.sex,全體
+dining_frequency.row_used.age_group,19歲以上
+dining_frequency.row_used.n,6593
+dining_frequency.modal_bucket.key,w7_14_pct
+dining_frequency.modal_bucket.label,每週 7～未滿 14 次
+dining_frequency.modal_bucket.pct,34.8
+dining_frequency.modal_bucket.weekly_lo,7
+dining_frequency.modal_bucket.weekly_hi,14
+dining_frequency.modal_bucket.monthly_lo,30.3
+dining_frequency.modal_bucket.monthly_hi,60.7
+dining_frequency.per_occasion_budget.tainan_avg.low,77
+dining_frequency.per_occasion_budget.tainan_avg.high,154
+dining_frequency.per_occasion_budget.quintiles.最低所得組.low,33
+dining_frequency.per_occasion_budget.quintiles.最低所得組.high,67
+dining_frequency.per_occasion_budget.quintiles.次低所得組.low,54
+dining_frequency.per_occasion_budget.quintiles.次低所得組.high,108
+dining_frequency.per_occasion_budget.quintiles.中間所得組.low,71
+dining_frequency.per_occasion_budget.quintiles.中間所得組.high,142
+dining_frequency.per_occasion_budget.quintiles.次高所得組.low,89
+dining_frequency.per_occasion_budget.quintiles.次高所得組.high,179
+dining_frequency.per_occasion_budget.quintiles.最高所得組.low,123
+dining_frequency.per_occasion_budget.quintiles.最高所得組.high,245
+dining_frequency.survey_years,106-109
+dining_frequency.source.agency,衛生福利部國民健康署
+dining_frequency.source.dataset,國民營養健康狀況變遷調查（106-109 年）成果報告 表3.9.1 國人每週外食次數
+dining_frequency.source.table,表3.9.1 民國106-109年國人每週外食次數（n=9954，SUDAAN 加權）
+dining_frequency.source.url,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629145208_2497642.pdf
+dining_frequency.source.pdf_page,172
+location_revenue.store_ring,1000
+location_revenue.overall_density_per_km2,1634.7
+location_revenue.vat_year_roc,111
+location_revenue.vat_year_ce,2022
+budget_pool.ring,1000
+budget_pool.households,31115
+budget_pool.population,75809
+budget_pool.household_annual_dining_ntd,135557
+budget_pool.pool_monthly_ntd,351488005
+budget_pool.restaurant_store_count,726
+budget_pool.per_store_budget_monthly_ntd,484143
+budget_pool.peer_per_store_monthly_ntd,233103
+budget_pool.budget_to_peer_pct,207.7
+industry_profitability.year_roc,113
+industry_profitability.by_code.56.name,餐飲業
+industry_profitability.by_code.56.revenue_mn,1037770
+industry_profitability.by_code.56.opex_mn,874218
+industry_profitability.by_code.56.cost_rate_pct,84.2
+industry_profitability.by_code.56.operating_margin_pct,15.8
+industry_profitability.by_code.5611.name,餐館
+industry_profitability.by_code.5611.revenue_mn,838746
+industry_profitability.by_code.5611.opex_mn,704217
+industry_profitability.by_code.5611.cost_rate_pct,84
+industry_profitability.by_code.5611.operating_margin_pct,16
+industry_profitability.by_code.5620.name,外燴及團膳承包業
+industry_profitability.by_code.5620.revenue_mn,65893
+industry_profitability.by_code.5620.opex_mn,56081
+industry_profitability.by_code.5620.cost_rate_pct,85.1
+industry_profitability.by_code.5620.operating_margin_pct,14.9
+industry_profitability.by_code.5631.name,飲料店
+industry_profitability.by_code.5631.revenue_mn,133130
+industry_profitability.by_code.5631.opex_mn,113920
+industry_profitability.by_code.5631.cost_rate_pct,85.6
+industry_profitability.by_code.5631.operating_margin_pct,14.4
+stat_tiles.peer_561.value,232834
+stat_tiles.peer_561.unit,元/月
+stat_tiles.peer_561.label,全市餐食業每店月均營收
+stat_tiles.peer_561.sub,民國 111 年營業稅銷售額 ÷ 稅籍店數
+stat_tiles.location_spread.value,1.57
+stat_tiles.location_spread.unit,倍
+stat_tiles.location_spread.label,臨主要幹道店家密度比
+stat_tiles.location_spread.sub,巷弄 0.69 倍；1 公里三檔合計密度＝1
+stat_tiles.budget_per_store.value,484143
+stat_tiles.budget_per_store.unit,元/月
+stat_tiles.budget_per_store.label,1 公里居民餐飲預算÷圈內餐飲店數
+stat_tiles.budget_per_store.sub,"同業每店月均 233,103 元，為其 207.7%"
+stat_tiles.per_occasion.value,77
+stat_tiles.per_occasion.value_high,154
+stat_tiles.per_occasion.unit,元/次
+stat_tiles.per_occasion.label,每次外食預算範圍（高雄市平均）
+stat_tiles.per_occasion.sub,"每人每月 4,661 元 ÷ 每月 30.3～60.7 次"
+honest_notes,店家密度比只描述店家分布，不是營收實測。; 預算池只算圈內居民，不含學生、教職員、醫院員工與旅客。; 客單價錨點是全國或其他縣市價格，不是本商圈價格。
+method_notes.peer_revenue,同業每店月均＝營業稅銷售額（民國 111 年，全市）÷ 稅籍店數 ÷ 12。餐食業含餐館與攤販。
+method_notes.location_revenue,各位置參考營收＝同業月均 × 店家密度比。密度比＝1 公里內該級道路兩側 50 公尺的店家密度 ÷ 三級合計密度。
+method_notes.budget_pool,每店月預算＝1 公里居民戶數 × 高雄市每戶年餐飲支出 ÷ 12 ÷ 圈內餐飲店數。
+method_notes.dining_frequency,外食次數取自國民營養健康調查，取人數最多的區間（每週 7～未滿 14 次，34.8%），每月次數＝每週 × 52 ÷ 12。
+method_notes.per_person_budget,每人每月外食預算＝每戶月餐飲支出 ÷ 2 公里平均每戶人數（2.424 人）。
+method_notes.anchors,客單價錨點原樣列出品牌、價格、年度、地區與出處，不換算成本商圈客單價。
+method_notes.industry_profitability,經濟部餐飲業經營實況調查（民國 113 年，全國），成本率＝營業支出 ÷ 營業收入。
+method_notes.ring_use.1000,店家密度比、居民餐飲預算池、圈內餐飲店數
+method_notes.ring_use.2000,客群人數（居民、戶數、平均每戶人數）
+method_notes.data_version,2026-12-08
+
+# table: segments.quintiles
+group,household_annual_spending_ntd,household_monthly_dining_ntd,per_person_monthly_dining_ntd
+最低所得組,414894,4906,2024
+次低所得組,668118,7900,3260
+中間所得組,883399,10446,4310
+次高所得組,1111196,13140,5422
+最高所得組,1524378,18026,7438
+
+# table: dining_frequency.buckets
+key,label,pct,weekly_lo,weekly_hi
+none_pct,皆無外食,11.4,0,0
+lt7_pct,每週未滿 7 次,20.6,0,7
+w7_14_pct,每週 7～未滿 14 次,34.8,7,14
+w14_21_pct,每週 14～未滿 21 次,27.2,14,21
+ge21_pct,每週 21 次以上,6,21,
+
+# table: dining_frequency.by_age_all
+age_group,n,none_pct,lt7_pct,w7_14_pct,w14_21_pct,ge21_pct
+7-12歲,1744,0.7,10.8,45.4,36.7,6.4
+13-15歲,856,1.3,10.3,42,40.2,6.2
+16-18歲,761,1.4,10.2,46.5,38,3.9
+19-44歲,1760,2.7,13.6,38.2,37.6,7.9
+45-64歲,1842,9.7,26.3,35.6,23.2,5.2
+65-74歲,1934,31.3,29.7,27.2,9.1,2.7
+75歲以上,1057,45,22.8,20.4,8,3.8
+7-18歲,3361,1,10.5,44.9,38,5.6
+19歲以上,6593,11.4,20.6,34.8,27.2,6
+
+# table: anchors
+anchor_id,category,brand_or_sample,price_ntd,price_type,year,region,source_name,source_url,source_page
+doufu_jiangmantang_2025,餐館,豆府餐飲集團－姜滿堂（韓國正宗直火燒肉）,600,客單價,2025,全國（多集中北中部商場）,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,p.5 品牌定位布局（價格分佈金字塔圖）
+doufu_midtier_2025,餐館,豆府集團－精緻韓式料理／米其林泰式餐廳(帕泰家)價格帶,550,客單價,2025,全國,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,p.5 品牌定位布局（價格分佈金字塔圖）
+doufu_hotpot_2025,火鍋,豆府集團－北村豆腐家（韓式豆腐煲專門店）,450,客單價,2025,全國,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,p.5 品牌定位布局（價格分佈金字塔圖）
+doufu_setmeal_2025,簡餐,豆府集團－精緻韓式定食／日式拉麵專門店(樂麵屋)價格帶,350,客單價,2025,全國,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,p.5 品牌定位布局（價格分佈金字塔圖）
+doufu_entry_2025,小吃,豆府集團－韓式鍋物／五星麻辣味／百年越式河粉價格帶,250,客單價,2025,全國,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,p.5 品牌定位布局（價格分佈金字塔圖）
+hilai_haigang_2025,其他,漢來美食－漢來海港（吃到飽自助餐）,960,客單價,2025,高雄（漢來美食總部及主力門市所在地，屬南部）,漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》,https://news.cnyes.com/news/id/6007773,全文（網頁新聞，無頁碼）
+hilai_daoyu_2025,其他,漢來美食－島語（升級版自助餐）,1470,客單價,2025,高雄,漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》,https://news.cnyes.com/news/id/6007773,全文（網頁新聞，無頁碼）
+mwd_breakfast_2020,速食,麥味登（早餐店，品牌升級後）,165,客單價,2020,全國,今周刊《賣早餐賣到拚上櫃！38歲的他如何靠「數位腦」讓麥味登客單價一舉翻倍》,https://www.businesstoday.com.tw/article/category/183016/post/202010280005/,全文（網頁報導，無頁碼）
+louisa_coffee_2021,咖啡,路易莎咖啡,100,客單價,2021,全國,數位時代《一張圖看懂路易莎公開說明書，500分店數擊敗星巴克登冠，背後秘密是什麼？》,https://www.bnext.com.tw/article/61113/louisa-cafe,全文（網頁報導，無頁碼）
+ichef_case_shouzi_2025,咖啡,瘦子咖啡 Skinny Cafe（彰化，iCHEF客戶案例）,247,客單價,2025,彰化（中部，作跨區交叉參考）,iCHEF 官方部落格《漲客單案例｜每月600元投資，客單價成長23%》,https://blog.ichefpos.com/ichef-%E6%BC%B2%E5%AE%A2%E5%96%AE%E6%A1%88%E4%BE%8B%EF%BD%9C%E3%80%8C%E5%A6%82%E6%9E%9C%E8%83%BD%E8%B3%BA%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%88%91%E4%B9%9F%E6%83%B3%E5%B9%AB%E5%A4%A5%E4%BC%B4%E5%8A%A0/,全文（網頁報導，無頁碼）
+tourism_diningout_2024,其他,來臺旅客（全體）旅館外餐飲支出,1199,每人平均消費,2024,全國（來臺旅客整體，非分區）,交通部觀光署《中華民國113年來臺旅客消費及動向調查》摘要,https://admin.taiwan.net.tw/fapi/AttFile?type=AttFile&id=38415,第15頁
+wowprime_steak_2025,餐館,王品集團－西堤牛排／陶板屋 單人套餐,698,客單價,2025,全國,中央社《王品因應成本提升 西堤、陶板屋套餐漲30元調幅4.5%》,https://www.cna.com.tw/news/ahel/202502050205.aspx,全文（網頁報導，無頁碼）
+
+# table: location_revenue.tiers
+key,label,density_ratio,store_count,density_per_km2
+major,臨主要幹道,1.57,405,2569.6
+mid,臨次要道路,1.32,1042,2153.8
+minor,巷弄,0.69,3074,1130.1
+
+# table: location_revenue.peers
+code,name,city_store_count,per_store_monthly_ntd,by_location
+561,餐食業,19041,232834,"{""major"":365549,""mid"":307341,""minor"":160655}"
+562,外燴及團膳承包業,274,657750,"{""major"":1032668,""mid"":868230,""minor"":453847}"
+563,飲料業,4504,208410,"{""major"":327204,""mid"":275101,""minor"":143803}"
+
+# table: provenance
+id,agency,dataset,year,url,licence
+hh_survey_quintile,行政院主計總處,主計總處家庭收支調查（戶數五等分位組之平均每戶消費支出）,2025 年,https://data.gov.tw/dataset/6565,政府資料開放授權條款-第1版
+hh_survey_structure,行政院主計總處,主計總處家庭收支調查（消費支出結構占比，全國）,2025 年,https://www.stat.gov.tw/,政府資料開放授權條款-第1版
+hh_survey_region,行政院主計總處,主計總處家庭收支調查（平均每戶消費支出，按縣市）,2025 年,https://www.stat.gov.tw/,政府資料開放授權條款-第1版
+dining_out_frequency,衛生福利部國民健康署,國民營養健康狀況變遷調查（106-109 年）成果報告 表3.9.1 國人每週外食次數,民國 106-109 年,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629145208_2497642.pdf,政府機關公開發布之調查報告，僅引用統計數字並標明出處，不重製報告全文
+moea_catering_survey,經濟部統計處,批發、零售及餐飲業經營實況調查（餐飲業部分）,民國 113 年,https://www.moea.gov.tw/Mns/dos/content/ContentLink.aspx?menu_id=9431,待查
+vat_sales_cs,財政部,財政部營業稅銷售額（行業×10 縣市＋總計）,擷取 2026-12-08,https://www.fia.gov.tw/,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL
+segis_pop_kaohsiung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（高雄市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
+unit_price_anchors,豆府股份有限公司(2752) 法人說明會簡報 2025-11-26,客單價錨點：豆府餐飲集團－姜滿堂（韓國正宗直火燒肉）,2025,https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf,摘引數字並標明出處
+unit_price_anchors,漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》,客單價錨點：漢來美食－漢來海港（吃到飽自助餐）,2025,https://news.cnyes.com/news/id/6007773,摘引數字並標明出處
+unit_price_anchors,今周刊《賣早餐賣到拚上櫃！38歲的他如何靠「數位腦」讓麥味登客單價一舉翻倍》,客單價錨點：麥味登（早餐店，品牌升級後）,2020,https://www.businesstoday.com.tw/article/category/183016/post/202010280005/,摘引數字並標明出處
+unit_price_anchors,數位時代《一張圖看懂路易莎公開說明書，500分店數擊敗星巴克登冠，背後秘密是什麼？》,客單價錨點：路易莎咖啡,2021,https://www.bnext.com.tw/article/61113/louisa-cafe,摘引數字並標明出處
+unit_price_anchors,iCHEF 官方部落格《漲客單案例｜每月600元投資，客單價成長23%》,客單價錨點：瘦子咖啡 Skinny Cafe（彰化，iCHEF客戶案例）,2025,https://blog.ichefpos.com/ichef-%E6%BC%B2%E5%AE%A2%E5%96%AE%E6%A1%88%E4%BE%8B%EF%BD%9C%E3%80%8C%E5%A6%82%E6%9E%9C%E8%83%BD%E8%B3%BA%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%88%91%E4%B9%9F%E6%83%B3%E5%B9%AB%E5%A4%A5%E4%BC%B4%E5%8A%A0/,摘引數字並標明出處
+unit_price_anchors,交通部觀光署《中華民國113年來臺旅客消費及動向調查》摘要,客單價錨點：來臺旅客（全體）旅館外餐飲支出,2024,https://admin.taiwan.net.tw/fapi/AttFile?type=AttFile&id=38415,摘引數字並標明出處
+unit_price_anchors,中央社《王品因應成本提升 西堤、陶板屋套餐漲30元調幅4.5%》,客單價錨點：王品集團－西堤牛排／陶板屋 單人套餐,2025,https://www.cna.com.tw/news/ahel/202502050205.aspx,摘引數字並標明出處

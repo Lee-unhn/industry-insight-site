@@ -1,0 +1,134 @@
+# table: meta
+field,value
+meta.article_no,1
+meta.title,員林市中山路商圈輪廓：路網距離圈、店家總量與分布
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-09
+meta.rings_used,1000; 2000; 3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.ring_roles.store,1000
+meta.ring_roles.population,2000
+meta.ring_roles.access,3000
+meta.district_id,changhua_1
+meta.district_name,彰化縣員林市中山路商圈
+join.total_count,81586
+join.matched_count,78729
+join.unmatched_count,2857
+join.join_rate_pct,96.5
+join.unmatched_pct,3.5
+ring_area_km2.1000,2.317857
+ring_area_km2.2000,7.884865
+ring_area_km2.3000,13.97982
+store_counts.single.1000,3611
+store_counts.single.2000,3417
+store_counts.single.3000,1332
+store_counts.cumulative.1000,3611
+store_counts.cumulative.2000,7028
+store_counts.cumulative.3000,8360
+restaurant_retail.industry_labels.56,餐飲業
+restaurant_retail.industry_labels.47-48,零售業
+restaurant_retail.single.1000.total,3611
+restaurant_retail.single.1000.restaurant,768
+restaurant_retail.single.1000.retail,1145
+restaurant_retail.single.1000.restaurant_pct,21.3
+restaurant_retail.single.1000.retail_pct,31.7
+restaurant_retail.single.2000.total,3417
+restaurant_retail.single.2000.restaurant,283
+restaurant_retail.single.2000.retail,850
+restaurant_retail.single.2000.restaurant_pct,8.3
+restaurant_retail.single.2000.retail_pct,24.9
+restaurant_retail.single.3000.total,1332
+restaurant_retail.single.3000.restaurant,57
+restaurant_retail.single.3000.retail,256
+restaurant_retail.single.3000.restaurant_pct,4.3
+restaurant_retail.single.3000.retail_pct,19.2
+restaurant_retail.cumulative.1000.total,3611
+restaurant_retail.cumulative.1000.restaurant,768
+restaurant_retail.cumulative.1000.retail,1145
+restaurant_retail.cumulative.1000.restaurant_pct,21.3
+restaurant_retail.cumulative.1000.retail_pct,31.7
+restaurant_retail.cumulative.2000.total,7028
+restaurant_retail.cumulative.2000.restaurant,1051
+restaurant_retail.cumulative.2000.retail,1995
+restaurant_retail.cumulative.2000.restaurant_pct,15
+restaurant_retail.cumulative.2000.retail_pct,28.4
+restaurant_retail.cumulative.3000.total,8360
+restaurant_retail.cumulative.3000.restaurant,1108
+restaurant_retail.cumulative.3000.retail,2251
+restaurant_retail.cumulative.3000.restaurant_pct,13.3
+restaurant_retail.cumulative.3000.retail_pct,26.9
+density.ring5_store_count,3611
+density.ring5_area_km2,2.317857
+density.ring5_density_per_km2,1557.9
+density.city_store_count,81586
+density.city_area_km2,1244.55
+density.city_area_source,內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總
+density.city_density_per_km2,65.55
+density.density_ratio_vs_city,23.8
+org_type_by_ring.1000.total,3611
+org_type_by_ring.1000.公司.count,320
+org_type_by_ring.1000.公司.pct,8.9
+org_type_by_ring.1000.有限公司.count,619
+org_type_by_ring.1000.有限公司.pct,17.1
+org_type_by_ring.1000.獨資.count,2367
+org_type_by_ring.1000.獨資.pct,65.5
+org_type_by_ring.1000.其他.count,305
+org_type_by_ring.1000.其他.pct,8.4
+org_type_by_ring.2000.total,3417
+org_type_by_ring.2000.公司.count,312
+org_type_by_ring.2000.公司.pct,9.1
+org_type_by_ring.2000.有限公司.count,1040
+org_type_by_ring.2000.有限公司.pct,30.4
+org_type_by_ring.2000.獨資.count,1822
+org_type_by_ring.2000.獨資.pct,53.3
+org_type_by_ring.2000.其他.count,243
+org_type_by_ring.2000.其他.pct,7.1
+org_type_by_ring.3000.total,1332
+org_type_by_ring.3000.公司.count,165
+org_type_by_ring.3000.公司.pct,12.4
+org_type_by_ring.3000.有限公司.count,416
+org_type_by_ring.3000.有限公司.pct,31.2
+org_type_by_ring.3000.獨資.count,648
+org_type_by_ring.3000.獨資.pct,48.6
+org_type_by_ring.3000.其他.count,103
+org_type_by_ring.3000.其他.pct,7.7
+honest_notes,"全縣 81,586 家中有 2,857 家地址比對不到，未計入地圖與依圈統計; 密度網格只涵蓋 3 公里圈; 公開頁不顯示逐店店名或點位"
+method_notes.isochrone_method,在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋
+method_notes.centers_count,1
+method_notes.ring_use.1000,店家分析
+method_notes.ring_use.2000,居住人口
+method_notes.ring_use.3000,可及性參考
+method_notes.join_method,稅籍營業地址對彰化縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對
+method_notes.join_rate_pct,96.5
+method_notes.unmatched_pct,3.5
+method_notes.unmatched_note,未落點的店不進地圖，也不進依圈統計
+method_notes.data_version,2026-12-08
+method_notes.osm_attribution,© OpenStreetMap contributors (ODbL)
+
+# table: meta.centers
+id,name,lat,lon
+center,員林市中山路商圈,23.9619344,120.5737884
+
+# table: top12_industry_mid_ring5
+code,name,count
+5611,餐館,600
+4729,其他食品、飲料及菸草製品零售業,188
+4732,服裝及其配件零售業,155
+5631,飲料店,121
+9621,美髮業,109
+4751,藥品及醫療用品零售業,95
+6499,未分類其他金融服務業,78
+4871,電子購物及郵購業,73
+9324,遊戲場,73
+9622,美容美體業,70
+5241,停車場,56
+9690,其他個人服務業,53
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tax_reg,財政部財政資訊中心,全國營業(稅籍)登記資料集,擷取 2026-12-08,https://data.gov.tw/dataset/9400,政府資料開放授權條款-第1版
+addr_points_changhua,彰化縣政府,彰化縣門牌點位資料,擷取 2026-12-08,https://data.gov.tw/dataset/170727,政府資料開放授權條款-第1版
+industry_codes,財政部,稅務行業標準分類,擷取 2026-12-08,https://data.gov.tw/dataset/28483,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

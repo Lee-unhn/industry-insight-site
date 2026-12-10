@@ -1,0 +1,185 @@
+# table: meta
+field,value
+meta.article_no,4
+meta.title,店家規模：資本額、組織別、連鎖 vs 獨立
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,1000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.district_id,tainan_1
+meta.district_name,臺南市中西區西門路商圈
+scope.ring5_total_stores,7321
+scope.city_total_stores,135816
+scope.restaurant_count_ring5,1680
+scope.retail_count_ring5,2281
+scope.industry_labels.56,餐飲業
+scope.industry_labels.47-48,零售業
+capital.restaurant_ring5.total,1680
+capital.restaurant_ring5.registered_count,1610
+capital.restaurant_ring5.unregistered.count,70
+capital.restaurant_ring5.unregistered.pct_of_total,4.2
+capital.restaurant_ring5.median_registered_capital,50000
+capital.retail_ring5.total,2281
+capital.retail_ring5.registered_count,2104
+capital.retail_ring5.unregistered.count,177
+capital.retail_ring5.unregistered.pct_of_total,7.8
+capital.retail_ring5.median_registered_capital,30000
+capital.restaurant_city.total,17661
+capital.restaurant_city.registered_count,16930
+capital.restaurant_city.unregistered.count,731
+capital.restaurant_city.unregistered.pct_of_total,4.1
+capital.restaurant_city.median_registered_capital,30000
+capital.retail_city.total,34400
+capital.retail_city.registered_count,31577
+capital.retail_city.unregistered.count,2823
+capital.retail_city.unregistered.pct_of_total,8.2
+capital.retail_city.median_registered_capital,30000
+org_type.restaurant_ring5.total,1680
+org_type.restaurant_ring5.公司.count,36
+org_type.restaurant_ring5.公司.pct,2.1
+org_type.restaurant_ring5.有限公司.count,87
+org_type.restaurant_ring5.有限公司.pct,5.2
+org_type.restaurant_ring5.獨資.count,1402
+org_type.restaurant_ring5.獨資.pct,83.5
+org_type.restaurant_ring5.其他.count,155
+org_type.restaurant_ring5.其他.pct,9.2
+org_type.retail_ring5.total,2281
+org_type.retail_ring5.公司.count,115
+org_type.retail_ring5.公司.pct,5
+org_type.retail_ring5.有限公司.count,190
+org_type.retail_ring5.有限公司.pct,8.3
+org_type.retail_ring5.獨資.count,1823
+org_type.retail_ring5.獨資.pct,79.9
+org_type.retail_ring5.其他.count,153
+org_type.retail_ring5.其他.pct,6.7
+org_type.restaurant_city.total,17661
+org_type.restaurant_city.公司.count,362
+org_type.restaurant_city.公司.pct,2
+org_type.restaurant_city.有限公司.count,581
+org_type.restaurant_city.有限公司.pct,3.3
+org_type.restaurant_city.獨資.count,15611
+org_type.restaurant_city.獨資.pct,88.4
+org_type.restaurant_city.其他.count,1107
+org_type.restaurant_city.其他.pct,6.3
+org_type.retail_city.total,34400
+org_type.retail_city.公司.count,2093
+org_type.retail_city.公司.pct,6.1
+org_type.retail_city.有限公司.count,2992
+org_type.retail_city.有限公司.pct,8.7
+org_type.retail_city.獨資.count,27141
+org_type.retail_city.獨資.pct,78.9
+org_type.retail_city.其他.count,2174
+org_type.retail_city.其他.pct,6.3
+branch.restaurant_by_ring.1000.total,1680
+branch.restaurant_by_ring.1000.branch_count,70
+branch.restaurant_by_ring.1000.branch_pct,4.2
+branch.restaurant_by_ring.2000.total,1601
+branch.restaurant_by_ring.2000.branch_count,83
+branch.restaurant_by_ring.2000.branch_pct,5.2
+branch.restaurant_by_ring.3000.total,1871
+branch.restaurant_by_ring.3000.branch_count,81
+branch.restaurant_by_ring.3000.branch_pct,4.3
+branch.retail_by_ring.1000.total,2281
+branch.retail_by_ring.1000.branch_count,177
+branch.retail_by_ring.1000.branch_pct,7.8
+branch.retail_by_ring.2000.total,2343
+branch.retail_by_ring.2000.branch_count,225
+branch.retail_by_ring.2000.branch_pct,9.6
+branch.retail_by_ring.3000.total,2872
+branch.retail_by_ring.3000.branch_count,290
+branch.retail_by_ring.3000.branch_pct,10.1
+same_name_chain_estimate.restaurant_ring5.threshold,3
+same_name_chain_estimate.restaurant_ring5.n_groups,1
+same_name_chain_estimate.restaurant_ring5.stores_in_groups,3
+same_name_chain_estimate.restaurant_ring5.pct_of_total,0.2
+same_name_chain_estimate.retail_ring5.threshold,3
+same_name_chain_estimate.retail_ring5.n_groups,0
+same_name_chain_estimate.retail_ring5.stores_in_groups,0
+same_name_chain_estimate.retail_ring5.pct_of_total,0
+same_name_chain_estimate.restaurant_city.threshold,3
+same_name_chain_estimate.restaurant_city.n_groups,39
+same_name_chain_estimate.restaurant_city.stores_in_groups,175
+same_name_chain_estimate.restaurant_city.pct_of_total,1
+same_name_chain_estimate.retail_city.threshold,3
+same_name_chain_estimate.retail_city.n_groups,29
+same_name_chain_estimate.retail_city.stores_in_groups,254
+same_name_chain_estimate.retail_city.pct_of_total,0.7
+founding_year.restaurant_ring5.recent_years_window,5
+founding_year.restaurant_ring5.recent_cutoff_year,2022
+founding_year.restaurant_ring5.recent_count,706
+founding_year.restaurant_ring5.recent_pct,42
+founding_year.retail_ring5.recent_years_window,5
+founding_year.retail_ring5.recent_cutoff_year,2022
+founding_year.retail_ring5.recent_count,549
+founding_year.retail_ring5.recent_pct,24.1
+founding_year.restaurant_city.recent_years_window,5
+founding_year.restaurant_city.recent_cutoff_year,2022
+founding_year.restaurant_city.recent_count,6647
+founding_year.restaurant_city.recent_pct,37.6
+founding_year.retail_city.recent_years_window,5
+founding_year.retail_city.recent_cutoff_year,2022
+founding_year.retail_city.recent_count,8329
+founding_year.retail_city.recent_pct,24.2
+founding_year.histogram_ring5.restaurant.window_start_year,2012
+founding_year.histogram_ring5.restaurant.window_end_year,2026
+founding_year.histogram_ring5.restaurant.years,2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025; 2026
+founding_year.histogram_ring5.restaurant.counts,23; 34; 33; 51; 67; 57; 64; 71; 78; 83; 118; 118; 128; 184; 158
+founding_year.histogram_ring5.restaurant.older_count,413
+founding_year.histogram_ring5.retail.window_start_year,2012
+founding_year.histogram_ring5.retail.window_end_year,2026
+founding_year.histogram_ring5.retail.years,2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019; 2020; 2021; 2022; 2023; 2024; 2025; 2026
+founding_year.histogram_ring5.retail.counts,36; 52; 58; 51; 51; 56; 63; 64; 76; 112; 83; 88; 112; 164; 102
+founding_year.histogram_ring5.retail.older_count,1113
+combined_ring5.branch_pct,6.2
+combined_ring5.recent5_pct,31.7
+honest_notes,分店拆到每一格後家數少（餐飲 70 家、零售 177 家），請同時看家數; 分店資本多登記在總公司，未登記比例偏高屬正常; 同名商號只列組數與店數，不列商號名稱
+method_notes.ring_scope,以沿道路 1 公里圈為主，另列全市同業種對照；分店占比另列 2 公里／3 公里圈
+method_notes.capital_buckets,依登記資本額分五段：≤10萬／10-50萬／50-200萬／200-1000萬／>1000萬
+method_notes.capital_unregistered_note,資本額為 0 的另列「未登記」，不算進分段與中位數
+method_notes.org_type_buckets,分四類：公司（含分公司）、有限公司、獨資、其他（合夥、合作社等）
+method_notes.branch_definition,稅籍登記有填母公司代碼的店家算分店
+method_notes.same_name_chain_definition,同名商號在同一範圍出現 3 次以上算一組，只計組數與店數
+method_notes.founding_year_definition,設立年份＝民國年加 1911
+method_notes.recent_years_definition,設立年份落在 2022-2026
+method_notes.data_version,2026-12-08
+
+# table: capital.restaurant_ring5.buckets
+label,count,pct_of_registered
+≤10萬,1142,70.9
+10-50萬,373,23.2
+50-200萬,59,3.7
+200-1000萬,28,1.7
+>1000萬,8,0.5
+
+# table: capital.retail_ring5.buckets
+label,count,pct_of_registered
+≤10萬,1509,71.7
+10-50萬,381,18.1
+50-200萬,123,5.8
+200-1000萬,70,3.3
+>1000萬,21,1
+
+# table: capital.restaurant_city.buckets
+label,count,pct_of_registered
+≤10萬,12827,75.8
+10-50萬,3420,20.2
+50-200萬,380,2.2
+200-1000萬,251,1.5
+>1000萬,52,0.3
+
+# table: capital.retail_city.buckets
+label,count,pct_of_registered
+≤10萬,22079,69.9
+10-50萬,6296,19.9
+50-200萬,1760,5.6
+200-1000萬,1150,3.6
+>1000萬,292,0.9
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tax_reg,財政部財政資訊中心,全國營業(稅籍)登記資料集,擷取 2026-12-08,https://data.gov.tw/dataset/9400,政府資料開放授權條款-第1版
+addr_points,臺南市政府,臺南市門牌坐標資料-僅供參考,擷取 2026-12-08,https://data.gov.tw/dataset/120044,政府資料開放授權條款-第1版
+industry_codes,財政部,稅務行業標準分類,擷取 2026-12-08,https://data.gov.tw/dataset/28483,政府資料開放授權條款-第1版

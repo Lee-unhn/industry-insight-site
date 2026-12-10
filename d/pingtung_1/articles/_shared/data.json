@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "note": "_shared/ 不是一篇文章，是各篇共用的白話閱讀層（glossary.json、reader.css、reader.js、圖表函式庫）。這個 data.json 只為滿足 check_numbers 對 articles/ 下每個資料夾都要求 data.json + numbers.yaml 的結構，不是分析頁面。"
+  },
+  "glossary_term_count": 68
+}

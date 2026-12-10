@@ -1,0 +1,151 @@
+# table: meta
+field,value
+meta.article_no,9
+meta.title,店面租金與不動產：實價登錄
+meta.data_date,2026-12-08
+meta.sale_data_date,2026-12-08
+meta.addr_points_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.season_note,內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 90.5% 落在民國 115 年
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,1000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.map_ring,3000
+meta.layer_short.ring5,1 公里圈
+meta.layer_short.ring10,2 公里圈（累計）
+meta.layer_short.dist_east,屏東市
+meta.layer_short.city,屏東縣
+meta.layer_tag_label.ring5,1 公里圈
+meta.layer_tag_label.ring10,2 公里圈
+meta.layer_tag_label.ring15,3 公里圈
+meta.layer_tag_label.dist_east,屏東市（圈外）
+meta.layer_tag_label.other,其他行政區
+meta.sparse_ring_layers,ring5; ring10
+layers.ring5,1 公里圈（單圈，店家分析核心圈）
+layers.ring10,2 公里圈（累計 1 公里＋2 公里，與篇①一致）
+layers.dist_east,屏東市（全區，鄉鎮市區欄直接篩選，不需地址落點）
+layers.city,屏東縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）
+rent_shop.ring5.n,1
+rent_shop.ring5.stats_available,false
+rent_shop.ring10.n,6
+rent_shop.ring10.stats_available,true
+rent_shop.ring10.n_valid_price,6
+rent_shop.ring10.per_ping.median,1016.5
+rent_shop.ring10.per_ping.q1,727.3
+rent_shop.ring10.per_ping.q3,1281
+rent_shop.ring10.total.median,44912
+rent_shop.ring10.area_ping.median,55.15
+rent_shop.dist_east.n,6
+rent_shop.dist_east.stats_available,true
+rent_shop.dist_east.n_valid_price,6
+rent_shop.dist_east.per_ping.median,1016.5
+rent_shop.dist_east.per_ping.q1,727.3
+rent_shop.dist_east.per_ping.q3,1281
+rent_shop.dist_east.total.median,44912
+rent_shop.dist_east.area_ping.median,55.15
+rent_shop.city.n,10
+rent_shop.city.stats_available,true
+rent_shop.city.n_valid_price,10
+rent_shop.city.per_ping.median,786.8
+rent_shop.city.per_ping.q1,537.2
+rent_shop.city.per_ping.q3,1129.8
+rent_shop.city.total.median,32000
+rent_shop.city.area_ping.median,45.87
+sale_shop.ring5.n,0
+sale_shop.ring5.stats_available,false
+sale_shop.ring10.n,0
+sale_shop.ring10.stats_available,false
+sale_shop.dist_east.n,4
+sale_shop.dist_east.stats_available,false
+sale_shop.city.n,6
+sale_shop.city.stats_available,true
+sale_shop.city.n_valid_price,5
+sale_shop.city.per_ping.median,239950.4
+sale_shop.city.per_ping.q1,109725.6
+sale_shop.city.per_ping.q3,405196.7
+sale_shop.city.total.median,13900000
+sale_shop.city.area_ping.median,40.93
+rent_residential.ring5.n,15
+rent_residential.ring5.stats_available,true
+rent_residential.ring5.per_ping_median,462.8
+rent_residential.ring10.n,98
+rent_residential.ring10.stats_available,true
+rent_residential.ring10.per_ping_median,560.3
+rent_residential.dist_east.n,199
+rent_residential.dist_east.stats_available,true
+rent_residential.dist_east.per_ping_median,538.8
+rent_residential.city.n,709
+rent_residential.city.stats_available,true
+rent_residential.city.per_ping_median,568.6
+join_stats.rent_all.total_count,726
+join_stats.rent_all.matched_count,715
+join_stats.rent_all.unmatched_count,11
+join_stats.rent_all.join_rate_pct,98.5
+join_stats.rent_all.unmatched_pct,1.5
+join_stats.sale_all.total_count,2070
+join_stats.sale_all.matched_count,682
+join_stats.sale_all.unmatched_count,1388
+join_stats.sale_all.join_rate_pct,32.9
+join_stats.sale_all.unmatched_pct,67.1
+join_stats.rent_shop.total_count,10
+join_stats.rent_shop.matched_count,10
+join_stats.rent_shop.unmatched_count,0
+join_stats.rent_shop.join_rate_pct,100
+join_stats.rent_shop.unmatched_pct,0
+join_stats.sale_shop.total_count,6
+join_stats.sale_shop.matched_count,2
+join_stats.sale_shop.unmatched_count,4
+join_stats.sale_shop.join_rate_pct,33.3
+join_stats.sale_shop.unmatched_pct,66.7
+honest_notes,實價登錄門牌經模糊處理，租賃落點率約 98.5%，買賣約 32.9%; 1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數; 買賣店面以主要用途「商業用」近似，會漏掉住商用
+method_notes.scope,只含最新一季，單季揭露，不是累積資料
+method_notes.shop_criteria_rent,建物型態為「店面(店鋪)」
+method_notes.shop_criteria_sale,主要用途為「商業用」，買賣沒有乾淨的店面分類
+method_notes.residential_contrast_criteria,大樓、華廈、公寓、透天厝，不含店面、工廠、辦公
+method_notes.ping_conversion,1 坪＝3.305785 平方公尺
+method_notes.ping_m2_ratio,3.305785
+method_notes.rent_includes_parking_or_mgmt_fee,租金總額未拆分管理費，車位若有已含在總額內
+method_notes.join_method,沿用篇①的門牌落點方法
+method_notes.unmatched_note,未落點的案件仍計入屏東市與全縣，只有1 公里圈、2 公里圈會排除
+method_notes.min_n_for_stats,5
+method_notes.map_grid_cell_m,100
+method_notes.map_privacy_note,地圖點位偏移到 100 公尺網格中心，不顯示門牌
+method_notes.data_version,2026-12-08
+
+# table: scatter_rent_shop
+per_ping,area_ping,layer_tag
+532.2,56.42,other
+667.8,74.97,ring10
+337.2,94.58,ring10
+905.8,16.53,ring10
+552.1,57.87,other
+1130.6,26.52,other
+1332.2,90.17,ring5
+1127.3,35.32,ring10
+2297.5,34.68,ring10
+350.4,25.74,other
+
+# table: scatter_sale_shop
+per_ping,area_ping,layer_tag
+457814.9,16.82,other
+405196.7,49.36,dist_east
+109725.6,205.06,dist_east
+239950.4,32.51,dist_east
+68641.3,308.85,other
+
+# table: map_points
+type,lon,lat,ring,count
+rent,120.47789,22.67735,2000,1
+rent,120.48079,22.68187,2000,1
+rent,120.48473,22.66834,2000,1
+rent,120.49153,22.67288,1000,1
+rent,120.49342,22.68643,2000,1
+rent,120.49836,22.66748,2000,1
+
+# table: provenance
+id,agency,dataset,year,url,licence
+realprice_rent_pingtung,內政部,內政部實價登錄（租賃，屏東縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+realprice_sale_pingtung,內政部,內政部實價登錄（買賣，屏東縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+addr_points_pingtung,屏東縣政府,屏東縣全縣門牌檔,擷取 2026-12-08,https://data.gov.tw/dataset/170847,政府資料開放授權條款-第1版

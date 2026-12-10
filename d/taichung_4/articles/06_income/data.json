@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "西屯區"
+    ],
+    "city": "臺中市"
+  },
+  "villages": [
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "惠來里",
+      "tax_units": 7284,
+      "total_income": 15710797,
+      "mean": 2157,
+      "median": 1050,
+      "q1": 406,
+      "q3": 2504
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福林里",
+      "tax_units": 3460,
+      "total_income": 4847836,
+      "mean": 1401,
+      "median": 804,
+      "q1": 338,
+      "q3": 1742
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "西墩里",
+      "tax_units": 2636,
+      "total_income": 3913506,
+      "mean": 1485,
+      "median": 785,
+      "q1": 345,
+      "q3": 1832
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "龍潭里",
+      "tax_units": 396,
+      "total_income": 614427,
+      "mean": 1552,
+      "median": 777,
+      "q1": 366,
+      "q3": 2004
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "潮洋里",
+      "tax_units": 2731,
+      "total_income": 3985665,
+      "mean": 1459,
+      "median": 774,
+      "q1": 315,
+      "q3": 1687
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "林厝里",
+      "tax_units": 1280,
+      "total_income": 1707017,
+      "mean": 1334,
+      "median": 706,
+      "q1": 298,
+      "q3": 1622
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "永安里",
+      "tax_units": 5038,
+      "total_income": 6202702,
+      "mean": 1231,
+      "median": 692,
+      "q1": 306,
+      "q3": 1470
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福安里",
+      "tax_units": 1311,
+      "total_income": 1653788,
+      "mean": 1261,
+      "median": 666,
+      "q1": 297,
+      "q3": 1460
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "上安里",
+      "tax_units": 2259,
+      "total_income": 2396482,
+      "mean": 1061,
+      "median": 663,
+      "q1": 291,
+      "q3": 1337
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "西安里",
+      "tax_units": 2313,
+      "total_income": 2380002,
+      "mean": 1029,
+      "median": 641,
+      "q1": 278,
+      "q3": 1260
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福恩里",
+      "tax_units": 2081,
+      "total_income": 2256980,
+      "mean": 1085,
+      "median": 630,
+      "q1": 287,
+      "q3": 1292
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福雅里",
+      "tax_units": 2375,
+      "total_income": 2682673,
+      "mean": 1130,
+      "median": 630,
+      "q1": 292,
+      "q3": 1346
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福瑞里",
+      "tax_units": 1161,
+      "total_income": 1129014,
+      "mean": 972,
+      "median": 603,
+      "q1": 283,
+      "q3": 1226
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "至善里",
+      "tax_units": 1809,
+      "total_income": 1799317,
+      "mean": 995,
+      "median": 581,
+      "q1": 268,
+      "q3": 1223
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "上石里",
+      "tax_units": 2094,
+      "total_income": 1998205,
+      "mean": 954,
+      "median": 574,
+      "q1": 273,
+      "q3": 1158
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "上德里",
+      "tax_units": 1624,
+      "total_income": 1472737,
+      "mean": 907,
+      "median": 572,
+      "q1": 268,
+      "q3": 1144
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何南里",
+      "tax_units": 1758,
+      "total_income": 1619438,
+      "mean": 921,
+      "median": 563,
+      "q1": 263,
+      "q3": 1153
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福聯里",
+      "tax_units": 1258,
+      "total_income": 1340151,
+      "mean": 1065,
+      "median": 563,
+      "q1": 263,
+      "q3": 1213
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何成里",
+      "tax_units": 2951,
+      "total_income": 2725144,
+      "mean": 923,
+      "median": 554,
+      "q1": 256,
+      "q3": 1152
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何德里",
+      "tax_units": 1410,
+      "total_income": 1200485,
+      "mean": 851,
+      "median": 544,
+      "q1": 244,
+      "q3": 1074
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "逢福里",
+      "tax_units": 2042,
+      "total_income": 1902694,
+      "mean": 932,
+      "median": 541,
+      "q1": 264,
+      "q3": 1182
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何安里",
+      "tax_units": 2019,
+      "total_income": 1877027,
+      "mean": 930,
+      "median": 534,
+      "q1": 239,
+      "q3": 1129
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "西平里",
+      "tax_units": 1844,
+      "total_income": 1701637,
+      "mean": 923,
+      "median": 530,
+      "q1": 235,
+      "q3": 1168
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "逢甲里",
+      "tax_units": 1806,
+      "total_income": 1608884,
+      "mean": 891,
+      "median": 526,
+      "q1": 242,
+      "q3": 1077
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福中里",
+      "tax_units": 1258,
+      "total_income": 1036918,
+      "mean": 824,
+      "median": 519,
+      "q1": 246,
+      "q3": 945
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "港尾里",
+      "tax_units": 1827,
+      "total_income": 1592373,
+      "mean": 872,
+      "median": 518,
+      "q1": 246,
+      "q3": 1040
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "大河里",
+      "tax_units": 1392,
+      "total_income": 1359766,
+      "mean": 977,
+      "median": 515,
+      "q1": 257,
+      "q3": 1042
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何福里",
+      "tax_units": 1569,
+      "total_income": 1310541,
+      "mean": 835,
+      "median": 513,
+      "q1": 238,
+      "q3": 1032
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何仁里",
+      "tax_units": 2263,
+      "total_income": 1943615,
+      "mean": 859,
+      "median": 510,
+      "q1": 235,
+      "q3": 1040
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何源里",
+      "tax_units": 2431,
+      "total_income": 1994774,
+      "mean": 821,
+      "median": 497,
+      "q1": 234,
+      "q3": 992
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "大鵬里",
+      "tax_units": 1605,
+      "total_income": 1234278,
+      "mean": 769,
+      "median": 493,
+      "q1": 224,
+      "q3": 968
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "鵬程里",
+      "tax_units": 814,
+      "total_income": 619732,
+      "mean": 761,
+      "median": 493,
+      "q1": 228,
+      "q3": 919
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "大石里",
+      "tax_units": 689,
+      "total_income": 511655,
+      "mean": 743,
+      "median": 491,
+      "q1": 235,
+      "q3": 1012
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "廣福里",
+      "tax_units": 710,
+      "total_income": 545343,
+      "mean": 768,
+      "median": 476,
+      "q1": 219,
+      "q3": 953
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "協和里",
+      "tax_units": 1673,
+      "total_income": 1355124,
+      "mean": 810,
+      "median": 475,
+      "q1": 236,
+      "q3": 988
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "福和里",
+      "tax_units": 1600,
+      "total_income": 1375148,
+      "mean": 859,
+      "median": 472,
+      "q1": 234,
+      "q3": 969
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何明里",
+      "tax_units": 1283,
+      "total_income": 1022335,
+      "mean": 797,
+      "median": 467,
+      "q1": 245,
+      "q3": 950
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "何厝里",
+      "tax_units": 1132,
+      "total_income": 905559,
+      "mean": 800,
+      "median": 460,
+      "q1": 235,
+      "q3": 975
+    },
+    {
+      "district": "西屯區",
+      "district_full": "臺中市西屯區",
+      "name": "大福里",
+      "tax_units": 955,
+      "total_income": 799297,
+      "mean": 837,
+      "median": 445,
+      "q1": 207,
+      "q3": 972
+    }
+  ],
+  "district_stats": {
+    "西屯區": {
+      "n": 39,
+      "tax_units_sum": 76141,
+      "total_income_sum": 86333066,
+      "weighted_mean": 1133.9,
+      "mean_of_median": 585.8,
+      "median_of_median": 544.0,
+      "q1_of_median": 503.5,
+      "q3_of_median": 635.5,
+      "mean_of_q1": 267.6,
+      "mean_of_q3": 1237.2,
+      "n_raw_including_aggregates": 41,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 39,
+      "tax_units_sum": 76141,
+      "total_income_sum": 86333066,
+      "weighted_mean": 1133.9,
+      "mean_of_median": 585.8,
+      "median_of_median": 544.0,
+      "q1_of_median": 503.5,
+      "q3_of_median": 635.5,
+      "mean_of_q1": 267.6,
+      "mean_of_q3": 1237.2,
+      "n_raw_including_aggregates": 41,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 625,
+      "tax_units_sum": 840205,
+      "total_income_sum": 695530343,
+      "weighted_mean": 827.8,
+      "mean_of_median": 471.5,
+      "median_of_median": 453.0,
+      "q1_of_median": 412.0,
+      "q3_of_median": 510.0,
+      "mean_of_q1": 226.1,
+      "mean_of_q3": 915.9,
+      "n_raw_including_aggregates": 685,
+      "n_aggregate_rows_excluded": 60
+    },
+    "city_rest": {
+      "n": 586,
+      "tax_units_sum": 764064,
+      "total_income_sum": 609197277,
+      "weighted_mean": 797.3,
+      "mean_of_median": 463.9,
+      "median_of_median": 449.0,
+      "q1_of_median": 410.0,
+      "q3_of_median": 501.0,
+      "mean_of_q1": 223.3,
+      "mean_of_q3": 894.5,
+      "n_raw_including_aggregates": 644,
+      "n_aggregate_rows_excluded": 58
+    }
+  },
+  "ring_coverage": {
+    "西屯區": {
+      "n_minstat_areas": 993,
+      "total_pop": 236652,
+      "pop_in_ring10": 87370,
+      "coverage_pct": 36.9
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "西屯區": {
+        "total": 144600,
+        "農業": {
+          "n": 1088,
+          "pct": 0.8
+        },
+        "工業": {
+          "n": 49080,
+          "pct": 33.9
+        },
+        "服務業": {
+          "n": 94432,
+          "pct": 65.3
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 36.9%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,東區
+meta.city,臺南市
+district_stats.東區.n,45
+district_stats.東區.tax_units_sum,56117
+district_stats.東區.total_income_sum,58522202
+district_stats.東區.weighted_mean,1042.9
+district_stats.東區.mean_of_median,577.9
+district_stats.東區.median_of_median,560
+district_stats.東區.q1_of_median,502
+district_stats.東區.q3_of_median,593
+district_stats.東區.mean_of_q1,267.2
+district_stats.東區.mean_of_q3,1185.9
+district_stats.東區.n_raw_including_aggregates,47
+district_stats.東區.n_aggregate_rows_excluded,2
+district_stats.ring10.n,45
+district_stats.ring10.tax_units_sum,56117
+district_stats.ring10.total_income_sum,58522202
+district_stats.ring10.weighted_mean,1042.9
+district_stats.ring10.mean_of_median,577.9
+district_stats.ring10.median_of_median,560
+district_stats.ring10.q1_of_median,502
+district_stats.ring10.q3_of_median,593
+district_stats.ring10.mean_of_q1,267.2
+district_stats.ring10.mean_of_q3,1185.9
+district_stats.ring10.n_raw_including_aggregates,47
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,649
+district_stats.city.tax_units_sum,514250
+district_stats.city.total_income_sum,428423435
+district_stats.city.weighted_mean,833.1
+district_stats.city.mean_of_median,480.5
+district_stats.city.median_of_median,464
+district_stats.city.q1_of_median,423
+district_stats.city.q3_of_median,511
+district_stats.city.mean_of_q1,242.5
+district_stats.city.mean_of_q3,899.5
+district_stats.city.n_raw_including_aggregates,725
+district_stats.city.n_aggregate_rows_excluded,76
+district_stats.city_rest.n,604
+district_stats.city_rest.tax_units_sum,458133
+district_stats.city_rest.total_income_sum,369901233
+district_stats.city_rest.weighted_mean,807.4
+district_stats.city_rest.mean_of_median,473.2
+district_stats.city_rest.median_of_median,460.5
+district_stats.city_rest.q1_of_median,420
+district_stats.city_rest.q3_of_median,502
+district_stats.city_rest.mean_of_q1,240.7
+district_stats.city_rest.mean_of_q3,878.1
+district_stats.city_rest.n_raw_including_aggregates,678
+district_stats.city_rest.n_aggregate_rows_excluded,74
+ring_coverage.東區.n_minstat_areas,1074
+ring_coverage.東區.total_pop,181851
+ring_coverage.東區.pop_in_ring10,145128
+ring_coverage.東區.coverage_pct,79.8
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.東區.total,79770
+census_occupation.districts.東區.農業.n,957
+census_occupation.districts.東區.農業.pct,1.2
+census_occupation.districts.東區.工業.n,26220
+census_occupation.districts.東區.工業.pct,32.9
+census_occupation.districts.東區.服務業.n,52593
+census_occupation.districts.東區.服務業.pct,65.9
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 79.8%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+東區,臺南市東區,裕聖里,2037,3050365,1497,862,384,1878
+東區,臺南市東區,文聖里,1824,2532372,1388,807,359,1727
+東區,臺南市東區,南聖里,990,1350420,1364,789,340,1581
+東區,臺南市東區,龍山里,1969,2950457,1498,789,336,1734
+東區,臺南市東區,關聖里,1809,2639443,1459,765,345,1745
+東區,臺南市東區,大學里,422,561942,1332,761,316,1687
+東區,臺南市東區,和平里,2014,2337577,1161,700,301,1397
+東區,臺南市東區,東光里,1814,2452225,1352,685,318,1497
+東區,臺南市東區,崇明里,1529,1766946,1156,664,281,1376
+東區,臺南市東區,崇成里,1034,1063064,1028,622,300,1219
+東區,臺南市東區,自強里,2008,2087325,1040,606,292,1219
+東區,臺南市東區,崇善里,1878,1884761,1004,593,274,1204
+東區,臺南市東區,德光里,1509,1545035,1024,593,259,1203
+東區,臺南市東區,中西里,1090,1213373,1113,588,264,1309
+東區,臺南市東區,圍下里,657,747035,1137,588,234,1165
+東區,臺南市東區,虎尾里,1889,1961968,1039,588,278,1282
+東區,臺南市東區,東明里,1062,1072829,1010,588,275,1141
+東區,臺南市東區,小東里,1489,1418884,953,587,267,1131
+東區,臺南市東區,崇德里,1675,1581680,944,580,282,1161
+東區,臺南市東區,莊敬里,1347,1401695,1041,579,271,1220
+東區,臺南市東區,富強里,1574,1600092,1017,579,280,1165
+東區,臺南市東區,成大里,611,557862,913,562,258,1098
+東區,臺南市東區,路東里,581,535836,922,560,255,1090
+東區,臺南市東區,崇文里,2165,1981659,915,558,269,1154
+東區,臺南市東區,新東里,878,841387,958,553,282,1160
+東區,臺南市東區,崇學里,1025,1035151,1010,547,251,1165
+東區,臺南市東區,東智里,1101,1066675,969,547,276,1168
+東區,臺南市東區,德高里,1161,1060640,914,544,275,1105
+東區,臺南市東區,泉南里,1727,1908713,1105,539,251,1170
+東區,臺南市東區,大智里,2333,1930353,827,535,267,1001
+東區,臺南市東區,忠孝里,1451,1295711,893,517,246,1070
+東區,臺南市東區,東聖里,737,554536,752,513,253,934
+東區,臺南市東區,崇信里,1303,1102608,846,511,236,1042
+東區,臺南市東區,東門里,617,627427,1017,502,228,1075
+東區,臺南市東區,裕農里,1011,857695,848,491,218,988
+東區,臺南市東區,復興里,1137,957101,842,490,229,1023
+東區,臺南市東區,富裕里,742,583292,786,489,238,955
+東區,臺南市東區,後甲里,905,692715,765,482,218,951
+東區,臺南市東區,崇誨里,773,590303,764,465,196,958
+東區,臺南市東區,東安里,394,332530,844,464,231,933
+東區,臺南市東區,衛國里,478,372492,779,461,218,941
+東區,臺南市東區,大福里,491,339297,691,450,232,834
+東區,臺南市東區,仁和里,1549,1052073,679,447,222,849
+東區,臺南市東區,大同里,904,741214,820,446,214,887
+東區,臺南市東區,大德里,423,285444,675,419,207,773
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_tainan,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（臺南市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

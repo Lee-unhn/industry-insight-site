@@ -1,0 +1,54 @@
+# table: meta
+field,value
+meta.article_no,7
+meta.title,附近大學與醫院
+meta.data_date,2026-12-08
+meta.schools_cs_data_date,2026-12-08
+meta.hospitals_cs_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,3000
+meta.primary_ring,3000
+meta.district_id,taichung_4
+meta.district_name,臺中市西屯區西屯路商圈
+available,true
+schools.available,true
+schools.ring_m,3000
+schools.ring_label,3 公里
+schools.data_year,114
+schools.school_count,3
+schools.students_total,36266
+schools.bachelor,31804
+schools.master,3590
+schools.doctor,872
+schools.faculty,1336
+hospitals.available,true
+hospitals.ring_m,3000
+hospitals.ring_label,3 公里
+hospitals.hospital_count,0
+hospitals.acute_beds,0
+hospitals.chronic_beds,0
+hospitals.items,
+hospitals.staff.available,false
+hospitals.staff.note,無公開資料
+residential_comparison.ring_m,1000
+residential_comparison.ring_label,1 公里
+residential_comparison.population,35549
+residential_comparison.households,15643
+residential_comparison.method,引用篇⑤的 1 公里圈居住人口，最小統計區依交集面積比例分配
+method_notes.scope_note,列沿道路 3 公里內的大專校院與特約醫院，距離沿路網量。
+method_notes.school_source_note,學校取自教育部大專校院名錄與教育部大專校院校務資料庫，人數為學生總數與專任教師數。
+method_notes.hospital_source_note,醫院取自衛福部健保署特約醫院名單與醫事司機構基本資料，數字為病床數。
+method_notes.hospital_staff_note,醫院員工數：無公開資料。
+method_notes.data_version,2026-12-08
+honest_notes,醫院員工數：無公開資料，本篇只列病床數。
+
+# table: schools.items
+code,name,ownership,ring,students_total,bachelor,master,doctor,faculty
+1007,逢甲大學,私立,2000,21420,18160,2899,361,652
+1035,中國醫藥大學,私立,3000,7514,6455,548,511,506
+1062,僑光科技大學,私立,3000,7332,7189,143,0,178
+
+# table: provenance
+id,agency,dataset,year,url,licence
+schools_cs,,大專校院名錄（10 縣市）＋教育部校務資訊公開平臺各校學生數／專任教師數,擷取 2026-12-08,https://data.gov.tw/dataset/6091,名錄＝政府資料開放授權條款-第1版
+hospitals_cs,,全民健保特約醫院病床數（9402）＋醫療機構基本資料地址（15393），10 縣市,擷取 2026-12-08,https://data.gov.tw/dataset/9402,政府資料開放授權條款-第1版

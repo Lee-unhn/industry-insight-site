@@ -1,0 +1,1108 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "三民區"
+    ],
+    "city": "高雄市"
+  },
+  "villages": [
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶業里",
+      "tax_units": 2291,
+      "total_income": 2659231,
+      "mean": 1161,
+      "median": 697,
+      "q1": 308,
+      "q3": 1442
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德西里",
+      "tax_units": 982,
+      "total_income": 964160,
+      "mean": 982,
+      "median": 654,
+      "q1": 320,
+      "q3": 1232
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "港新里",
+      "tax_units": 579,
+      "total_income": 599317,
+      "mean": 1035,
+      "median": 639,
+      "q1": 271,
+      "q3": 1323
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本上里",
+      "tax_units": 1717,
+      "total_income": 1653150,
+      "mean": 963,
+      "median": 634,
+      "q1": 285,
+      "q3": 1192
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本揚里",
+      "tax_units": 2724,
+      "total_income": 2663529,
+      "mean": 978,
+      "median": 632,
+      "q1": 312,
+      "q3": 1177
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安東里",
+      "tax_units": 1176,
+      "total_income": 1158084,
+      "mean": 985,
+      "median": 623,
+      "q1": 293,
+      "q3": 1253
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎泰里",
+      "tax_units": 8175,
+      "total_income": 8036493,
+      "mean": 983,
+      "median": 616,
+      "q1": 294,
+      "q3": 1215
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德北里",
+      "tax_units": 784,
+      "total_income": 739734,
+      "mean": 944,
+      "median": 603,
+      "q1": 306,
+      "q3": 1176
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本安里",
+      "tax_units": 1584,
+      "total_income": 1533442,
+      "mean": 968,
+      "median": 601,
+      "q1": 270,
+      "q3": 1188
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "達明里",
+      "tax_units": 531,
+      "total_income": 553276,
+      "mean": 1042,
+      "median": 598,
+      "q1": 267,
+      "q3": 1383
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安和里",
+      "tax_units": 871,
+      "total_income": 886425,
+      "mean": 1018,
+      "median": 587,
+      "q1": 259,
+      "q3": 1136
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "達德里",
+      "tax_units": 440,
+      "total_income": 437452,
+      "mean": 994,
+      "median": 578,
+      "q1": 256,
+      "q3": 1140
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安邦里",
+      "tax_units": 1303,
+      "total_income": 1122653,
+      "mean": 862,
+      "median": 572,
+      "q1": 274,
+      "q3": 1117
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "正興里",
+      "tax_units": 4627,
+      "total_income": 4022344,
+      "mean": 869,
+      "median": 565,
+      "q1": 268,
+      "q3": 1106
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣成里",
+      "tax_units": 967,
+      "total_income": 738908,
+      "mean": 764,
+      "median": 561,
+      "q1": 260,
+      "q3": 1003
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶華里",
+      "tax_units": 1118,
+      "total_income": 999331,
+      "mean": 894,
+      "median": 561,
+      "q1": 276,
+      "q3": 1109
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "達仁里",
+      "tax_units": 477,
+      "total_income": 470985,
+      "mean": 987,
+      "median": 558,
+      "q1": 260,
+      "q3": 1055
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鳳南里",
+      "tax_units": 307,
+      "total_income": 245780,
+      "mean": 801,
+      "median": 553,
+      "q1": 253,
+      "q3": 1039
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶盛里",
+      "tax_units": 1717,
+      "total_income": 1462955,
+      "mean": 852,
+      "median": 552,
+      "q1": 257,
+      "q3": 1070
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶龍里",
+      "tax_units": 1286,
+      "total_income": 1092405,
+      "mean": 849,
+      "median": 550,
+      "q1": 272,
+      "q3": 1019
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣興里",
+      "tax_units": 612,
+      "total_income": 616646,
+      "mean": 1008,
+      "median": 550,
+      "q1": 243,
+      "q3": 1309
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安泰里",
+      "tax_units": 1212,
+      "total_income": 981828,
+      "mean": 810,
+      "median": 550,
+      "q1": 235,
+      "q3": 1013
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本武里",
+      "tax_units": 573,
+      "total_income": 464638,
+      "mean": 811,
+      "median": 548,
+      "q1": 287,
+      "q3": 1053
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎中里",
+      "tax_units": 1304,
+      "total_income": 1050692,
+      "mean": 806,
+      "median": 547,
+      "q1": 263,
+      "q3": 1022
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "十全里",
+      "tax_units": 551,
+      "total_income": 484922,
+      "mean": 880,
+      "median": 546,
+      "q1": 246,
+      "q3": 1081
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "裕民里",
+      "tax_units": 440,
+      "total_income": 363932,
+      "mean": 827,
+      "median": 545,
+      "q1": 238,
+      "q3": 1062
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德智里",
+      "tax_units": 732,
+      "total_income": 632010,
+      "mean": 863,
+      "median": 544,
+      "q1": 235,
+      "q3": 1080
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶民里",
+      "tax_units": 1092,
+      "total_income": 881924,
+      "mean": 808,
+      "median": 539,
+      "q1": 268,
+      "q3": 1057
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安生里",
+      "tax_units": 602,
+      "total_income": 496661,
+      "mean": 825,
+      "median": 539,
+      "q1": 250,
+      "q3": 958
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶安里",
+      "tax_units": 2454,
+      "total_income": 2114891,
+      "mean": 862,
+      "median": 538,
+      "q1": 259,
+      "q3": 1063
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德仁里",
+      "tax_units": 617,
+      "total_income": 543450,
+      "mean": 881,
+      "median": 536,
+      "q1": 239,
+      "q3": 1027
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本元里",
+      "tax_units": 1740,
+      "total_income": 1431800,
+      "mean": 823,
+      "median": 536,
+      "q1": 251,
+      "q3": 1047
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶國里",
+      "tax_units": 2620,
+      "total_income": 2069584,
+      "mean": 790,
+      "median": 535,
+      "q1": 246,
+      "q3": 1035
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "興德里",
+      "tax_units": 676,
+      "total_income": 598931,
+      "mean": 886,
+      "median": 534,
+      "q1": 232,
+      "q3": 1042
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本和里",
+      "tax_units": 2627,
+      "total_income": 2149380,
+      "mean": 818,
+      "median": 531,
+      "q1": 261,
+      "q3": 1019
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "精華里",
+      "tax_units": 475,
+      "total_income": 396532,
+      "mean": 835,
+      "median": 529,
+      "q1": 231,
+      "q3": 1014
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎力里",
+      "tax_units": 1354,
+      "total_income": 1055027,
+      "mean": 779,
+      "median": 528,
+      "q1": 246,
+      "q3": 973
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安吉里",
+      "tax_units": 1640,
+      "total_income": 1305641,
+      "mean": 796,
+      "median": 528,
+      "q1": 225,
+      "q3": 1050
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "立誠里",
+      "tax_units": 210,
+      "total_income": 180074,
+      "mean": 857,
+      "median": 528,
+      "q1": 222,
+      "q3": 1137
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣子里",
+      "tax_units": 1330,
+      "total_income": 1111959,
+      "mean": 836,
+      "median": 527,
+      "q1": 247,
+      "q3": 1033
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣中里",
+      "tax_units": 1729,
+      "total_income": 1334301,
+      "mean": 772,
+      "median": 526,
+      "q1": 254,
+      "q3": 968
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安發里",
+      "tax_units": 1408,
+      "total_income": 1192693,
+      "mean": 847,
+      "median": 524,
+      "q1": 230,
+      "q3": 999
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "千歲里",
+      "tax_units": 366,
+      "total_income": 271571,
+      "mean": 742,
+      "median": 520,
+      "q1": 211,
+      "q3": 1014
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "正順里",
+      "tax_units": 1286,
+      "total_income": 1097316,
+      "mean": 853,
+      "median": 520,
+      "q1": 258,
+      "q3": 1048
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎盛里",
+      "tax_units": 2590,
+      "total_income": 1946402,
+      "mean": 752,
+      "median": 519,
+      "q1": 257,
+      "q3": 970
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德行里",
+      "tax_units": 362,
+      "total_income": 309610,
+      "mean": 855,
+      "median": 518,
+      "q1": 264,
+      "q3": 1069
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶慶里",
+      "tax_units": 848,
+      "total_income": 643488,
+      "mean": 759,
+      "median": 518,
+      "q1": 234,
+      "q3": 920
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "民享里",
+      "tax_units": 637,
+      "total_income": 528207,
+      "mean": 829,
+      "median": 517,
+      "q1": 250,
+      "q3": 990
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "十美里",
+      "tax_units": 545,
+      "total_income": 448277,
+      "mean": 823,
+      "median": 516,
+      "q1": 243,
+      "q3": 993
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶興里",
+      "tax_units": 2232,
+      "total_income": 1680735,
+      "mean": 753,
+      "median": 513,
+      "q1": 247,
+      "q3": 978
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本館里",
+      "tax_units": 2846,
+      "total_income": 2134379,
+      "mean": 750,
+      "median": 509,
+      "q1": 242,
+      "q3": 956
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安宜里",
+      "tax_units": 1021,
+      "total_income": 830558,
+      "mean": 813,
+      "median": 508,
+      "q1": 225,
+      "q3": 1030
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "德東里",
+      "tax_units": 238,
+      "total_income": 210835,
+      "mean": 886,
+      "median": 508,
+      "q1": 190,
+      "q3": 1019
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "博惠里",
+      "tax_units": 1264,
+      "total_income": 1008556,
+      "mean": 798,
+      "median": 507,
+      "q1": 242,
+      "q3": 979
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "同德里",
+      "tax_units": 872,
+      "total_income": 720826,
+      "mean": 827,
+      "median": 507,
+      "q1": 238,
+      "q3": 1036
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "長明里",
+      "tax_units": 295,
+      "total_income": 251317,
+      "mean": 852,
+      "median": 506,
+      "q1": 251,
+      "q3": 989
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶珠里",
+      "tax_units": 1669,
+      "total_income": 1183494,
+      "mean": 709,
+      "median": 500,
+      "q1": 229,
+      "q3": 970
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎西里",
+      "tax_units": 2348,
+      "total_income": 1704688,
+      "mean": 726,
+      "median": 500,
+      "q1": 246,
+      "q3": 931
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶泰里",
+      "tax_units": 1363,
+      "total_income": 1112197,
+      "mean": 816,
+      "median": 499,
+      "q1": 244,
+      "q3": 990
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶德里",
+      "tax_units": 1663,
+      "total_income": 1235513,
+      "mean": 743,
+      "median": 497,
+      "q1": 266,
+      "q3": 935
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶玉里",
+      "tax_units": 2838,
+      "total_income": 2056460,
+      "mean": 725,
+      "median": 496,
+      "q1": 241,
+      "q3": 956
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "達勇里",
+      "tax_units": 334,
+      "total_income": 283935,
+      "mean": 850,
+      "median": 495,
+      "q1": 221,
+      "q3": 1037
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "本文里",
+      "tax_units": 596,
+      "total_income": 425752,
+      "mean": 714,
+      "median": 494,
+      "q1": 250,
+      "q3": 919
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎金里",
+      "tax_units": 1207,
+      "total_income": 870045,
+      "mean": 721,
+      "median": 488,
+      "q1": 251,
+      "q3": 861
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶中里",
+      "tax_units": 871,
+      "total_income": 623305,
+      "mean": 716,
+      "median": 486,
+      "q1": 253,
+      "q3": 950
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "立業里",
+      "tax_units": 251,
+      "total_income": 162417,
+      "mean": 647,
+      "median": 469,
+      "q1": 207,
+      "q3": 822
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣華里",
+      "tax_units": 807,
+      "total_income": 563259,
+      "mean": 698,
+      "median": 466,
+      "q1": 237,
+      "q3": 920
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "千北里",
+      "tax_units": 309,
+      "total_income": 217028,
+      "mean": 702,
+      "median": 462,
+      "q1": 197,
+      "q3": 895
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鳳北里",
+      "tax_units": 385,
+      "total_income": 306431,
+      "mean": 796,
+      "median": 462,
+      "q1": 208,
+      "q3": 1002
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "鼎強里",
+      "tax_units": 1219,
+      "total_income": 846178,
+      "mean": 694,
+      "median": 461,
+      "q1": 228,
+      "q3": 879
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "立德里",
+      "tax_units": 384,
+      "total_income": 258069,
+      "mean": 672,
+      "median": 450,
+      "q1": 207,
+      "q3": 902
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "寶獅里",
+      "tax_units": 1125,
+      "total_income": 820704,
+      "mean": 730,
+      "median": 448,
+      "q1": 230,
+      "q3": 898
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣復里",
+      "tax_units": 1068,
+      "total_income": 718250,
+      "mean": 673,
+      "median": 445,
+      "q1": 216,
+      "q3": 861
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "力行里",
+      "tax_units": 273,
+      "total_income": 175134,
+      "mean": 642,
+      "median": 441,
+      "q1": 190,
+      "q3": 858
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "川東里",
+      "tax_units": 347,
+      "total_income": 229032,
+      "mean": 660,
+      "median": 437,
+      "q1": 213,
+      "q3": 814
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "港東里",
+      "tax_units": 383,
+      "total_income": 286384,
+      "mean": 748,
+      "median": 435,
+      "q1": 189,
+      "q3": 890
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣利里",
+      "tax_units": 975,
+      "total_income": 601011,
+      "mean": 616,
+      "median": 428,
+      "q1": 202,
+      "q3": 785
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "博愛里",
+      "tax_units": 360,
+      "total_income": 278984,
+      "mean": 775,
+      "median": 421,
+      "q1": 204,
+      "q3": 919
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "豐裕里",
+      "tax_units": 680,
+      "total_income": 419199,
+      "mean": 616,
+      "median": 419,
+      "q1": 208,
+      "q3": 746
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣勝里",
+      "tax_units": 538,
+      "total_income": 333919,
+      "mean": 621,
+      "median": 416,
+      "q1": 210,
+      "q3": 750
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "建東里",
+      "tax_units": 335,
+      "total_income": 230810,
+      "mean": 689,
+      "median": 415,
+      "q1": 178,
+      "q3": 811
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "灣愛里",
+      "tax_units": 796,
+      "total_income": 516183,
+      "mean": 648,
+      "median": 414,
+      "q1": 216,
+      "q3": 777
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "港西里",
+      "tax_units": 191,
+      "total_income": 126654,
+      "mean": 663,
+      "median": 408,
+      "q1": 204,
+      "q3": 742
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安寧里",
+      "tax_units": 352,
+      "total_income": 186546,
+      "mean": 530,
+      "median": 375,
+      "q1": 174,
+      "q3": 645
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "安康里",
+      "tax_units": 574,
+      "total_income": 299230,
+      "mean": 521,
+      "median": 360,
+      "q1": 173,
+      "q3": 687
+    },
+    {
+      "district": "三民區",
+      "district_full": "高雄市三民區",
+      "name": "千秋里",
+      "tax_units": 538,
+      "total_income": 282838,
+      "mean": 526,
+      "median": 359,
+      "q1": 164,
+      "q3": 628
+    }
+  ],
+  "district_stats": {
+    "三民區": {
+      "n": 86,
+      "tax_units_sum": 99835,
+      "total_income_sum": 82932896,
+      "weighted_mean": 830.7,
+      "mean_of_median": 516.0,
+      "median_of_median": 520.0,
+      "q1_of_median": 486.5,
+      "q3_of_median": 549.5,
+      "mean_of_q1": 241.6,
+      "mean_of_q3": 1002.2,
+      "n_raw_including_aggregates": 88,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 86,
+      "tax_units_sum": 99835,
+      "total_income_sum": 82932896,
+      "weighted_mean": 830.7,
+      "mean_of_median": 516.0,
+      "median_of_median": 520.0,
+      "q1_of_median": 486.5,
+      "q3_of_median": 549.5,
+      "mean_of_q1": 241.6,
+      "mean_of_q3": 1002.2,
+      "n_raw_including_aggregates": 88,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 890,
+      "tax_units_sum": 782549,
+      "total_income_sum": 618225116,
+      "weighted_mean": 790.0,
+      "mean_of_median": 479.6,
+      "median_of_median": 466.0,
+      "q1_of_median": 422.0,
+      "q3_of_median": 520.0,
+      "mean_of_q1": 235.6,
+      "mean_of_q3": 888.9,
+      "n_raw_including_aggregates": 968,
+      "n_aggregate_rows_excluded": 78
+    },
+    "city_rest": {
+      "n": 804,
+      "tax_units_sum": 682714,
+      "total_income_sum": 535292220,
+      "weighted_mean": 784.1,
+      "mean_of_median": 475.7,
+      "median_of_median": 460.5,
+      "q1_of_median": 419.0,
+      "q3_of_median": 512.0,
+      "mean_of_q1": 234.9,
+      "mean_of_q3": 876.8,
+      "n_raw_including_aggregates": 880,
+      "n_aggregate_rows_excluded": 76
+    }
+  },
+  "ring_coverage": {
+    "三民區": {
+      "n_minstat_areas": 1531,
+      "total_pop": 330514,
+      "pop_in_ring10": 163491,
+      "coverage_pct": 49.5
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "三民區": {
+        "total": 156914,
+        "農業": {
+          "n": 929,
+          "pct": 0.6
+        },
+        "工業": {
+          "n": 42728,
+          "pct": 27.2
+        },
+        "服務業": {
+          "n": 113257,
+          "pct": 72.2
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 49.5%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "census_occ_cs",
+      "agency": "行政院主計總處",
+      "dataset": "2020 人口及住宅普查行業結構（中南部 10 縣市商圈所在行政區）",
+      "year": "擷取 2026-12-08",
+      "url": "https://census.dgbas.gov.tw/",
+      "licence": "待查"
+    }
+  ]
+}

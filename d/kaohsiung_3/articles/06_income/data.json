@@ -1,0 +1,1683 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "鳳山區",
+      "前鎮區"
+    ],
+    "city": "高雄市"
+  },
+  "villages": [
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "建隆里",
+      "tax_units": 535,
+      "total_income": 1176846,
+      "mean": 2200,
+      "median": 952,
+      "q1": 373,
+      "q3": 2349
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞竹里",
+      "tax_units": 879,
+      "total_income": 819617,
+      "mean": 932,
+      "median": 740,
+      "q1": 352,
+      "q3": 1265
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹南里",
+      "tax_units": 2666,
+      "total_income": 2871651,
+      "mean": 1077,
+      "median": 725,
+      "q1": 325,
+      "q3": 1422
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "和德里",
+      "tax_units": 1165,
+      "total_income": 1127196,
+      "mean": 968,
+      "median": 664,
+      "q1": 289,
+      "q3": 1229
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "誠義里",
+      "tax_units": 1490,
+      "total_income": 1363096,
+      "mean": 915,
+      "median": 658,
+      "q1": 317,
+      "q3": 1232
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "保安里",
+      "tax_units": 2509,
+      "total_income": 2293677,
+      "mean": 914,
+      "median": 652,
+      "q1": 303,
+      "q3": 1205
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹北里",
+      "tax_units": 918,
+      "total_income": 847691,
+      "mean": 923,
+      "median": 639,
+      "q1": 285,
+      "q3": 1175
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "振興里",
+      "tax_units": 972,
+      "total_income": 1123274,
+      "mean": 1156,
+      "median": 624,
+      "q1": 268,
+      "q3": 1338
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "過埤里",
+      "tax_units": 5557,
+      "total_income": 4692555,
+      "mean": 844,
+      "median": 619,
+      "q1": 288,
+      "q3": 1123
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "民權里",
+      "tax_units": 1459,
+      "total_income": 1346886,
+      "mean": 923,
+      "median": 603,
+      "q1": 277,
+      "q3": 1175
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "興邦里",
+      "tax_units": 1143,
+      "total_income": 1034498,
+      "mean": 905,
+      "median": 603,
+      "q1": 298,
+      "q3": 1146
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "興東里",
+      "tax_units": 2099,
+      "total_income": 1837063,
+      "mean": 875,
+      "median": 600,
+      "q1": 274,
+      "q3": 1167
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "良和里",
+      "tax_units": 1011,
+      "total_income": 1017286,
+      "mean": 1006,
+      "median": 599,
+      "q1": 253,
+      "q3": 1179
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "福誠里",
+      "tax_units": 1754,
+      "total_income": 1547135,
+      "mean": 882,
+      "median": 598,
+      "q1": 283,
+      "q3": 1142
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "興中里",
+      "tax_units": 306,
+      "total_income": 256046,
+      "mean": 837,
+      "median": 589,
+      "q1": 267,
+      "q3": 1132
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "曹公里",
+      "tax_units": 667,
+      "total_income": 557956,
+      "mean": 837,
+      "median": 587,
+      "q1": 275,
+      "q3": 1046
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文衡里",
+      "tax_units": 1507,
+      "total_income": 1258444,
+      "mean": 835,
+      "median": 581,
+      "q1": 282,
+      "q3": 1053
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "忠誠里",
+      "tax_units": 590,
+      "total_income": 401203,
+      "mean": 680,
+      "median": 578,
+      "q1": 257,
+      "q3": 929
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鎮北里",
+      "tax_units": 4147,
+      "total_income": 3181687,
+      "mean": 767,
+      "median": 578,
+      "q1": 293,
+      "q3": 980
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "協和里",
+      "tax_units": 991,
+      "total_income": 820046,
+      "mean": 827,
+      "median": 578,
+      "q1": 263,
+      "q3": 1093
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文德里",
+      "tax_units": 3386,
+      "total_income": 3125576,
+      "mean": 923,
+      "median": 571,
+      "q1": 268,
+      "q3": 1152
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "西甲里",
+      "tax_units": 724,
+      "total_income": 695647,
+      "mean": 961,
+      "median": 566,
+      "q1": 279,
+      "q3": 1200
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文福里",
+      "tax_units": 3571,
+      "total_income": 3007245,
+      "mean": 842,
+      "median": 564,
+      "q1": 269,
+      "q3": 1062
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "三民里",
+      "tax_units": 372,
+      "total_income": 326566,
+      "mean": 878,
+      "median": 562,
+      "q1": 266,
+      "q3": 1093
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "忠孝里",
+      "tax_units": 1315,
+      "total_income": 1342919,
+      "mean": 1021,
+      "median": 561,
+      "q1": 265,
+      "q3": 1124
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "南成里",
+      "tax_units": 3489,
+      "total_income": 2708970,
+      "mean": 776,
+      "median": 560,
+      "q1": 273,
+      "q3": 1053
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "國富里",
+      "tax_units": 926,
+      "total_income": 684546,
+      "mean": 739,
+      "median": 545,
+      "q1": 250,
+      "q3": 959
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "盛興里",
+      "tax_units": 928,
+      "total_income": 810771,
+      "mean": 874,
+      "median": 544,
+      "q1": 273,
+      "q3": 1036
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "成功里",
+      "tax_units": 172,
+      "total_income": 131872,
+      "mean": 767,
+      "median": 541,
+      "q1": 252,
+      "q3": 878
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鳳東里",
+      "tax_units": 2286,
+      "total_income": 1784937,
+      "mean": 781,
+      "median": 537,
+      "q1": 259,
+      "q3": 1010
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新強里",
+      "tax_units": 1805,
+      "total_income": 1527047,
+      "mean": 846,
+      "median": 533,
+      "q1": 255,
+      "q3": 1083
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文山里",
+      "tax_units": 2107,
+      "total_income": 1650588,
+      "mean": 783,
+      "median": 531,
+      "q1": 250,
+      "q3": 990
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞昌里",
+      "tax_units": 1051,
+      "total_income": 794444,
+      "mean": 756,
+      "median": 530,
+      "q1": 260,
+      "q3": 980
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文華里",
+      "tax_units": 2731,
+      "total_income": 2251717,
+      "mean": 825,
+      "median": 526,
+      "q1": 250,
+      "q3": 1053
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鳳崗里",
+      "tax_units": 329,
+      "total_income": 246651,
+      "mean": 750,
+      "median": 523,
+      "q1": 222,
+      "q3": 946
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹西里",
+      "tax_units": 1427,
+      "total_income": 1121338,
+      "mean": 786,
+      "median": 521,
+      "q1": 233,
+      "q3": 982
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "海洋里",
+      "tax_units": 1230,
+      "total_income": 907860,
+      "mean": 738,
+      "median": 520,
+      "q1": 244,
+      "q3": 946
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "平等里",
+      "tax_units": 630,
+      "total_income": 514819,
+      "mean": 817,
+      "median": 520,
+      "q1": 256,
+      "q3": 1051
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "文英里",
+      "tax_units": 1190,
+      "total_income": 879666,
+      "mean": 739,
+      "median": 518,
+      "q1": 242,
+      "q3": 989
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞華里",
+      "tax_units": 1461,
+      "total_income": 1167632,
+      "mean": 799,
+      "median": 518,
+      "q1": 248,
+      "q3": 1025
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "忠義里",
+      "tax_units": 1499,
+      "total_income": 1189710,
+      "mean": 794,
+      "median": 516,
+      "q1": 262,
+      "q3": 980
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹中里",
+      "tax_units": 1237,
+      "total_income": 1007309,
+      "mean": 814,
+      "median": 516,
+      "q1": 235,
+      "q3": 1032
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新甲里",
+      "tax_units": 1022,
+      "total_income": 749669,
+      "mean": 734,
+      "median": 516,
+      "q1": 242,
+      "q3": 924
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞豐里",
+      "tax_units": 827,
+      "total_income": 640914,
+      "mean": 775,
+      "median": 515,
+      "q1": 229,
+      "q3": 958
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "忠誠里",
+      "tax_units": 1176,
+      "total_income": 935902,
+      "mean": 796,
+      "median": 514,
+      "q1": 263,
+      "q3": 1011
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新武里",
+      "tax_units": 809,
+      "total_income": 565299,
+      "mean": 699,
+      "median": 513,
+      "q1": 249,
+      "q3": 874
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "南興里",
+      "tax_units": 245,
+      "total_income": 199756,
+      "mean": 815,
+      "median": 513,
+      "q1": 258,
+      "q3": 971
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "富榮里",
+      "tax_units": 773,
+      "total_income": 532165,
+      "mean": 688,
+      "median": 512,
+      "q1": 250,
+      "q3": 910
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新泰里",
+      "tax_units": 1369,
+      "total_income": 1063284,
+      "mean": 777,
+      "median": 511,
+      "q1": 251,
+      "q3": 1013
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "西山里",
+      "tax_units": 1082,
+      "total_income": 885288,
+      "mean": 818,
+      "median": 508,
+      "q1": 234,
+      "q3": 961
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "忠純里",
+      "tax_units": 1698,
+      "total_income": 1402338,
+      "mean": 826,
+      "median": 506,
+      "q1": 244,
+      "q3": 1056
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "興仁里",
+      "tax_units": 1049,
+      "total_income": 758497,
+      "mean": 723,
+      "median": 505,
+      "q1": 243,
+      "q3": 934
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮海里",
+      "tax_units": 1273,
+      "total_income": 995236,
+      "mean": 782,
+      "median": 504,
+      "q1": 237,
+      "q3": 939
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "武慶里",
+      "tax_units": 740,
+      "total_income": 562134,
+      "mean": 760,
+      "median": 503,
+      "q1": 241,
+      "q3": 925
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮中里",
+      "tax_units": 226,
+      "total_income": 163261,
+      "mean": 722,
+      "median": 500,
+      "q1": 253,
+      "q3": 941
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "瑞興里",
+      "tax_units": 1617,
+      "total_income": 1238239,
+      "mean": 766,
+      "median": 500,
+      "q1": 241,
+      "q3": 959
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "明正里",
+      "tax_units": 1748,
+      "total_income": 1300251,
+      "mean": 744,
+      "median": 498,
+      "q1": 255,
+      "q3": 972
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞南里",
+      "tax_units": 1424,
+      "total_income": 1115075,
+      "mean": 783,
+      "median": 498,
+      "q1": 263,
+      "q3": 992
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "復國里",
+      "tax_units": 804,
+      "total_income": 624623,
+      "mean": 777,
+      "median": 497,
+      "q1": 265,
+      "q3": 928
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "誠德里",
+      "tax_units": 832,
+      "total_income": 609198,
+      "mean": 732,
+      "median": 495,
+      "q1": 234,
+      "q3": 945
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鎮東里",
+      "tax_units": 800,
+      "total_income": 552911,
+      "mean": 691,
+      "median": 495,
+      "q1": 245,
+      "q3": 925
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞祥里",
+      "tax_units": 1419,
+      "total_income": 1036596,
+      "mean": 731,
+      "median": 491,
+      "q1": 253,
+      "q3": 922
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "埤頂里",
+      "tax_units": 1866,
+      "total_income": 1312522,
+      "mean": 703,
+      "median": 491,
+      "q1": 248,
+      "q3": 906
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞平里",
+      "tax_units": 1048,
+      "total_income": 758348,
+      "mean": 724,
+      "median": 489,
+      "q1": 226,
+      "q3": 918
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "和興里",
+      "tax_units": 1466,
+      "total_income": 1096795,
+      "mean": 748,
+      "median": 489,
+      "q1": 243,
+      "q3": 945
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新樂里",
+      "tax_units": 1511,
+      "total_income": 1087259,
+      "mean": 720,
+      "median": 488,
+      "q1": 241,
+      "q3": 921
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "忠孝里",
+      "tax_units": 1683,
+      "total_income": 1161731,
+      "mean": 690,
+      "median": 488,
+      "q1": 241,
+      "q3": 890
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "縣衙里",
+      "tax_units": 236,
+      "total_income": 162371,
+      "mean": 688,
+      "median": 487,
+      "q1": 221,
+      "q3": 972
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹內里",
+      "tax_units": 786,
+      "total_income": 570502,
+      "mean": 726,
+      "median": 485,
+      "q1": 230,
+      "q3": 932
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "明禮里",
+      "tax_units": 425,
+      "total_income": 272141,
+      "mean": 640,
+      "median": 483,
+      "q1": 244,
+      "q3": 797
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鎮南里",
+      "tax_units": 1492,
+      "total_income": 1093790,
+      "mean": 733,
+      "median": 483,
+      "q1": 234,
+      "q3": 918
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "明義里",
+      "tax_units": 682,
+      "total_income": 440008,
+      "mean": 645,
+      "median": 483,
+      "q1": 256,
+      "q3": 837
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "一甲里",
+      "tax_units": 953,
+      "total_income": 667079,
+      "mean": 700,
+      "median": 481,
+      "q1": 244,
+      "q3": 877
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞東里",
+      "tax_units": 723,
+      "total_income": 535034,
+      "mean": 740,
+      "median": 481,
+      "q1": 229,
+      "q3": 895
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "大德里",
+      "tax_units": 1432,
+      "total_income": 953438,
+      "mean": 666,
+      "median": 479,
+      "q1": 245,
+      "q3": 864
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新富里",
+      "tax_units": 1167,
+      "total_income": 835363,
+      "mean": 716,
+      "median": 478,
+      "q1": 239,
+      "q3": 896
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "瑞竹里",
+      "tax_units": 1704,
+      "total_income": 1202601,
+      "mean": 706,
+      "median": 478,
+      "q1": 245,
+      "q3": 875
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "五福里",
+      "tax_units": 919,
+      "total_income": 631729,
+      "mean": 687,
+      "median": 476,
+      "q1": 227,
+      "q3": 897
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "二甲里",
+      "tax_units": 1470,
+      "total_income": 1070442,
+      "mean": 728,
+      "median": 476,
+      "q1": 246,
+      "q3": 906
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "盛豐里",
+      "tax_units": 1024,
+      "total_income": 787695,
+      "mean": 769,
+      "median": 475,
+      "q1": 247,
+      "q3": 973
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "鎮西里",
+      "tax_units": 1458,
+      "total_income": 1052010,
+      "mean": 722,
+      "median": 475,
+      "q1": 220,
+      "q3": 902
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "中正里",
+      "tax_units": 1210,
+      "total_income": 799522,
+      "mean": 661,
+      "median": 473,
+      "q1": 238,
+      "q3": 867
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞北里",
+      "tax_units": 981,
+      "total_income": 702948,
+      "mean": 717,
+      "median": 472,
+      "q1": 230,
+      "q3": 889
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "善美里",
+      "tax_units": 1825,
+      "total_income": 1226813,
+      "mean": 672,
+      "median": 469,
+      "q1": 229,
+      "q3": 866
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "光明里",
+      "tax_units": 416,
+      "total_income": 393702,
+      "mean": 946,
+      "median": 468,
+      "q1": 203,
+      "q3": 956
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "中和里",
+      "tax_units": 1079,
+      "total_income": 784768,
+      "mean": 727,
+      "median": 468,
+      "q1": 217,
+      "q3": 931
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "南和里",
+      "tax_units": 772,
+      "total_income": 514114,
+      "mean": 666,
+      "median": 468,
+      "q1": 224,
+      "q3": 827
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞興里",
+      "tax_units": 712,
+      "total_income": 499972,
+      "mean": 702,
+      "median": 467,
+      "q1": 218,
+      "q3": 914
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "天興里",
+      "tax_units": 1010,
+      "total_income": 650046,
+      "mean": 644,
+      "median": 467,
+      "q1": 228,
+      "q3": 815
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "武漢里",
+      "tax_units": 1535,
+      "total_income": 1043228,
+      "mean": 680,
+      "median": 466,
+      "q1": 230,
+      "q3": 881
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞西里",
+      "tax_units": 749,
+      "total_income": 479371,
+      "mean": 640,
+      "median": 464,
+      "q1": 224,
+      "q3": 819
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "福祥里",
+      "tax_units": 792,
+      "total_income": 583370,
+      "mean": 737,
+      "median": 464,
+      "q1": 227,
+      "q3": 903
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "國泰里",
+      "tax_units": 1043,
+      "total_income": 691868,
+      "mean": 663,
+      "median": 461,
+      "q1": 227,
+      "q3": 838
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "龍成里",
+      "tax_units": 859,
+      "total_income": 596268,
+      "mean": 694,
+      "median": 459,
+      "q1": 218,
+      "q3": 897
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞崗里",
+      "tax_units": 735,
+      "total_income": 524831,
+      "mean": 714,
+      "median": 458,
+      "q1": 216,
+      "q3": 871
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "興中里",
+      "tax_units": 900,
+      "total_income": 662228,
+      "mean": 736,
+      "median": 458,
+      "q1": 214,
+      "q3": 840
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞文里",
+      "tax_units": 743,
+      "total_income": 476638,
+      "mean": 642,
+      "median": 457,
+      "q1": 216,
+      "q3": 807
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞誠里",
+      "tax_units": 759,
+      "total_income": 467601,
+      "mean": 616,
+      "median": 455,
+      "q1": 228,
+      "q3": 826
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞和里",
+      "tax_units": 542,
+      "total_income": 357412,
+      "mean": 659,
+      "median": 454,
+      "q1": 225,
+      "q3": 835
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "老爺里",
+      "tax_units": 2071,
+      "total_income": 1337376,
+      "mean": 646,
+      "median": 453,
+      "q1": 224,
+      "q3": 835
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "瑞隆里",
+      "tax_units": 1037,
+      "total_income": 679682,
+      "mean": 655,
+      "median": 451,
+      "q1": 232,
+      "q3": 844
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "縣口里",
+      "tax_units": 131,
+      "total_income": 96590,
+      "mean": 737,
+      "median": 450,
+      "q1": 182,
+      "q3": 828
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "正義里",
+      "tax_units": 1864,
+      "total_income": 1214793,
+      "mean": 652,
+      "median": 447,
+      "q1": 215,
+      "q3": 822
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "竹東里",
+      "tax_units": 620,
+      "total_income": 440727,
+      "mean": 711,
+      "median": 444,
+      "q1": 201,
+      "q3": 886
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "生明里",
+      "tax_units": 620,
+      "total_income": 399654,
+      "mean": 645,
+      "median": 444,
+      "q1": 227,
+      "q3": 816
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "明孝里",
+      "tax_units": 663,
+      "total_income": 432084,
+      "mean": 652,
+      "median": 441,
+      "q1": 230,
+      "q3": 784
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "信義里",
+      "tax_units": 359,
+      "total_income": 231336,
+      "mean": 644,
+      "median": 441,
+      "q1": 226,
+      "q3": 781
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "新興里",
+      "tax_units": 448,
+      "total_income": 307456,
+      "mean": 686,
+      "median": 440,
+      "q1": 225,
+      "q3": 827
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮北里",
+      "tax_units": 319,
+      "total_income": 218002,
+      "mean": 683,
+      "median": 440,
+      "q1": 220,
+      "q3": 871
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "誠智里",
+      "tax_units": 859,
+      "total_income": 535095,
+      "mean": 623,
+      "median": 438,
+      "q1": 216,
+      "q3": 838
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮昌里",
+      "tax_units": 548,
+      "total_income": 331690,
+      "mean": 605,
+      "median": 435,
+      "q1": 225,
+      "q3": 778
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "北門里",
+      "tax_units": 1136,
+      "total_income": 706558,
+      "mean": 622,
+      "median": 433,
+      "q1": 202,
+      "q3": 820
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "福興里",
+      "tax_units": 1675,
+      "total_income": 1032742,
+      "mean": 617,
+      "median": 433,
+      "q1": 223,
+      "q3": 770
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮東里",
+      "tax_units": 432,
+      "total_income": 247523,
+      "mean": 573,
+      "median": 433,
+      "q1": 204,
+      "q3": 750
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "中崙里",
+      "tax_units": 814,
+      "total_income": 489591,
+      "mean": 601,
+      "median": 430,
+      "q1": 227,
+      "q3": 785
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "武松里",
+      "tax_units": 785,
+      "total_income": 499274,
+      "mean": 636,
+      "median": 428,
+      "q1": 214,
+      "q3": 775
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "草衙里",
+      "tax_units": 2657,
+      "total_income": 1590919,
+      "mean": 599,
+      "median": 425,
+      "q1": 211,
+      "q3": 740
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "海光里",
+      "tax_units": 933,
+      "total_income": 545647,
+      "mean": 585,
+      "median": 423,
+      "q1": 209,
+      "q3": 746
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "東門里",
+      "tax_units": 1714,
+      "total_income": 1052745,
+      "mean": 614,
+      "median": 422,
+      "q1": 223,
+      "q3": 818
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮榮里",
+      "tax_units": 515,
+      "total_income": 302541,
+      "mean": 587,
+      "median": 419,
+      "q1": 195,
+      "q3": 732
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "仁愛里",
+      "tax_units": 326,
+      "total_income": 211830,
+      "mean": 650,
+      "median": 419,
+      "q1": 200,
+      "q3": 802
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "誠信里",
+      "tax_units": 709,
+      "total_income": 395449,
+      "mean": 558,
+      "median": 415,
+      "q1": 200,
+      "q3": 701
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "前鎮里",
+      "tax_units": 337,
+      "total_income": 204104,
+      "mean": 606,
+      "median": 412,
+      "q1": 222,
+      "q3": 683
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "國光里",
+      "tax_units": 922,
+      "total_income": 548343,
+      "mean": 595,
+      "median": 409,
+      "q1": 196,
+      "q3": 731
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "明道里",
+      "tax_units": 238,
+      "total_income": 152896,
+      "mean": 642,
+      "median": 409,
+      "q1": 211,
+      "q3": 765
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "中榮里",
+      "tax_units": 1311,
+      "total_income": 734315,
+      "mean": 560,
+      "median": 403,
+      "q1": 201,
+      "q3": 728
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "中民里",
+      "tax_units": 1404,
+      "total_income": 813156,
+      "mean": 579,
+      "median": 401,
+      "q1": 206,
+      "q3": 752
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "興化里",
+      "tax_units": 135,
+      "total_income": 83406,
+      "mean": 618,
+      "median": 400,
+      "q1": 203,
+      "q3": 678
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "國隆里",
+      "tax_units": 669,
+      "total_income": 404818,
+      "mean": 605,
+      "median": 400,
+      "q1": 207,
+      "q3": 787
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "平昌里",
+      "tax_units": 165,
+      "total_income": 95381,
+      "mean": 578,
+      "median": 399,
+      "q1": 189,
+      "q3": 767
+    },
+    {
+      "district": "鳳山區",
+      "district_full": "高雄市鳳山區",
+      "name": "富甲里",
+      "tax_units": 510,
+      "total_income": 279181,
+      "mean": 547,
+      "median": 396,
+      "q1": 187,
+      "q3": 688
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "興仁里",
+      "tax_units": 146,
+      "total_income": 66930,
+      "mean": 458,
+      "median": 393,
+      "q1": 202,
+      "q3": 534
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "德昌里",
+      "tax_units": 512,
+      "total_income": 261857,
+      "mean": 511,
+      "median": 385,
+      "q1": 212,
+      "q3": 671
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "鎮陽里",
+      "tax_units": 227,
+      "total_income": 143032,
+      "mean": 630,
+      "median": 380,
+      "q1": 189,
+      "q3": 722
+    },
+    {
+      "district": "前鎮區",
+      "district_full": "高雄市前鎮區",
+      "name": "信德里",
+      "tax_units": 533,
+      "total_income": 285424,
+      "mean": 536,
+      "median": 371,
+      "q1": 195,
+      "q3": 694
+    }
+  ],
+  "district_stats": {
+    "鳳山區": {
+      "n": 76,
+      "tax_units_sum": 102091,
+      "total_income_sum": 76291455,
+      "weighted_mean": 747.3,
+      "mean_of_median": 497.7,
+      "median_of_median": 488.0,
+      "q1_of_median": 460.5,
+      "q3_of_median": 527.2,
+      "mean_of_q1": 240.2,
+      "mean_of_q3": 926.8,
+      "n_raw_including_aggregates": 78,
+      "n_aggregate_rows_excluded": 2
+    },
+    "前鎮區": {
+      "n": 59,
+      "tax_units_sum": 52124,
+      "total_income_sum": 41608569,
+      "weighted_mean": 798.3,
+      "mean_of_median": 500.6,
+      "median_of_median": 483.0,
+      "q1_of_median": 441.0,
+      "q3_of_median": 520.5,
+      "mean_of_q1": 240.9,
+      "mean_of_q3": 947.1,
+      "n_raw_including_aggregates": 61,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 135,
+      "tax_units_sum": 154215,
+      "total_income_sum": 117900024,
+      "weighted_mean": 764.5,
+      "mean_of_median": 499.0,
+      "median_of_median": 487.0,
+      "q1_of_median": 450.5,
+      "q3_of_median": 524.5,
+      "mean_of_q1": 240.5,
+      "mean_of_q3": 935.7,
+      "n_raw_including_aggregates": 139,
+      "n_aggregate_rows_excluded": 4
+    },
+    "city": {
+      "n": 890,
+      "tax_units_sum": 782549,
+      "total_income_sum": 618225116,
+      "weighted_mean": 790.0,
+      "mean_of_median": 479.6,
+      "median_of_median": 466.0,
+      "q1_of_median": 422.0,
+      "q3_of_median": 520.0,
+      "mean_of_q1": 235.6,
+      "mean_of_q3": 888.9,
+      "n_raw_including_aggregates": 968,
+      "n_aggregate_rows_excluded": 78
+    },
+    "city_rest": {
+      "n": 755,
+      "tax_units_sum": 628334,
+      "total_income_sum": 500325092,
+      "weighted_mean": 796.3,
+      "mean_of_median": 476.1,
+      "median_of_median": 461.0,
+      "q1_of_median": 418.5,
+      "q3_of_median": 518.0,
+      "mean_of_q1": 234.7,
+      "mean_of_q3": 880.5,
+      "n_raw_including_aggregates": 829,
+      "n_aggregate_rows_excluded": 74
+    }
+  },
+  "ring_coverage": {
+    "鳳山區": {
+      "n_minstat_areas": 1809,
+      "total_pop": 354880,
+      "pop_in_ring10": 105693,
+      "coverage_pct": 29.8
+    },
+    "前鎮區": {
+      "n_minstat_areas": 739,
+      "total_pop": 178508,
+      "pop_in_ring10": 77954,
+      "coverage_pct": 43.7
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "鳳山區": {
+        "total": 170380,
+        "農業": {
+          "n": 1709,
+          "pct": 1.0
+        },
+        "工業": {
+          "n": 57989,
+          "pct": 34.0
+        },
+        "服務業": {
+          "n": 110682,
+          "pct": 65.0
+        }
+      },
+      "前鎮區": {
+        "total": 82464,
+        "農業": {
+          "n": 948,
+          "pct": 1.1
+        },
+        "工業": {
+          "n": 27078,
+          "pct": 32.8
+        },
+        "服務業": {
+          "n": 54438,
+          "pct": 66.0
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "2 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占2 個區人口 34.4%，所得是2 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "census_occ_cs",
+      "agency": "行政院主計總處",
+      "dataset": "2020 人口及住宅普查行業結構（中南部 10 縣市商圈所在行政區）",
+      "year": "擷取 2026-12-08",
+      "url": "https://census.dgbas.gov.tw/",
+      "licence": "待查"
+    }
+  ]
+}

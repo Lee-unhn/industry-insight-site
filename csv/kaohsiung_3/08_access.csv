@@ -1,0 +1,84 @@
+# table: meta
+field,value
+meta.article_no,8
+meta.title,到達人流：臺鐵、捷運、停車場、單車站
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.district_id,kaohsiung_3
+meta.district_name,高雄市鳳山區瑞隆路商圈
+store_counts.single.1000,4555
+store_counts.single.2000,6024
+store_counts.single.3000,10154
+store_counts.cumulative.1000,4555
+store_counts.cumulative.2000,10579
+store_counts.cumulative.3000,20733
+tra.available,false
+tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
+tra.nearest_station.station_code,4430
+tra.nearest_station.station_name,正義
+tra.nearest_station.straight_distance_m,4017.8
+tra.nearest_station.network_distance_m,4832
+tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 4430／站名 正義／gps=22.63425 120.34245）
+parking.available,true
+parking.data_date,2026-12-08
+parking.note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。
+parking.by_ring.single.1000.facility_count,2
+parking.by_ring.single.1000.spaces,80
+parking.by_ring.single.1000.moto_spaces,34
+parking.by_ring.single.2000.facility_count,13
+parking.by_ring.single.2000.spaces,1598
+parking.by_ring.single.2000.moto_spaces,264
+parking.by_ring.single.3000.facility_count,22
+parking.by_ring.single.3000.spaces,3221
+parking.by_ring.single.3000.moto_spaces,666
+parking.by_ring.cumulative.1000.facility_count,2
+parking.by_ring.cumulative.1000.spaces,80
+parking.by_ring.cumulative.1000.moto_spaces,34
+parking.by_ring.cumulative.2000.facility_count,15
+parking.by_ring.cumulative.2000.spaces,1678
+parking.by_ring.cumulative.2000.moto_spaces,298
+parking.by_ring.cumulative.3000.facility_count,37
+parking.by_ring.cumulative.3000.spaces,4899
+parking.by_ring.cumulative.3000.moto_spaces,964
+parking.density_per_1000_stores.facility.1000,0.44
+parking.density_per_1000_stores.facility.2000,1.42
+parking.density_per_1000_stores.facility.3000,1.78
+bike.available,false
+bike.note,無公開資料
+metro.available,true
+metro.data_date,2026-12-08
+metro.year,2025
+metro.station_count,3
+metro.note,只有出站人次，沒有進站人次
+bus.available,false
+bus.note,公車站牌座標需申請交通部 TDX 金鑰，無公開資料
+method_notes.tra_note,沿路網 3 公里內沒有臺鐵車站，不接進出站人數。
+method_notes.tra_partial_months,無
+method_notes.parking_note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。
+method_notes.bike_note,單車站：無公開資料。
+method_notes.metro_note,只有出站人次。
+method_notes.bus_note,公車站牌：無公開資料。
+method_notes.isochrone_method,OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。
+method_notes.osm_attribution,底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)
+method_notes.data_version,2026-12-08
+honest_notes,無公開資料的項目：公車站牌、單車站。; 停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。; 最近臺鐵站 正義 在 3 公里之外，不列進出站人次。
+
+# table: meta.centers
+id,name,lat,lon
+center,鳳山區瑞隆路商圈,22.5998888,120.3303431
+
+# table: metro.items
+name,ring,exits
+凱旋站,2000,2106982
+前鎮高中站,2000,1538878
+草衙站,3000,1874086
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tra_stations_meta,,臺鐵車站基本資料（全國）,擷取 2026-12-08,https://data.gov.tw/dataset/33425,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

@@ -1,0 +1,187 @@
+# table: meta
+field,value
+meta.article_no,11
+meta.title,人流：誰在什麼時候來、從哪條路來
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.district_id,kaohsiung_2
+meta.district_name,高雄市三民區建工路商圈
+meta.rings_used,1000; 2000; 3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.ring_roles.store,1000
+meta.ring_roles.pop,2000
+meta.ring_roles.access,3000
+composition.kind_note,存量是住在或待在範圍內的人數。實測流量是當天平均出現人次。兩種不能相加，並列只為對照量級。
+composition.by_key.residents.population,177127
+composition.by_key.residents.households,78874
+composition.by_key.tra.avg_in,1980.4
+composition.by_key.tra.avg_out,1968.5
+time_dimension.calendar.available,false
+time_dimension.calendar.note,行事曆：無公開資料
+time_dimension.tra_seasonal.10.avg_in,1899.6
+time_dimension.tra_seasonal.10.avg_out,1864.5
+time_dimension.tra_seasonal.10.days,124
+time_dimension.tra_seasonal.10.months_included,202310; 202410; 202510; 202610
+time_dimension.tra_seasonal.10.n_years,4
+time_dimension.tra_seasonal.11.avg_in,1967
+time_dimension.tra_seasonal.11.avg_out,1919.3
+time_dimension.tra_seasonal.11.days,120
+time_dimension.tra_seasonal.11.months_included,202311; 202411; 202511; 202611
+time_dimension.tra_seasonal.11.n_years,4
+time_dimension.tra_seasonal.12.avg_in,1931.3
+time_dimension.tra_seasonal.12.avg_out,1883.5
+time_dimension.tra_seasonal.12.days,93
+time_dimension.tra_seasonal.12.months_included,202312; 202412; 202512
+time_dimension.tra_seasonal.12.n_years,3
+time_dimension.tra_seasonal.01.avg_in,1701.7
+time_dimension.tra_seasonal.01.avg_out,1673.4
+time_dimension.tra_seasonal.01.days,124
+time_dimension.tra_seasonal.01.months_included,202301; 202401; 202501; 202601
+time_dimension.tra_seasonal.01.n_years,4
+time_dimension.tra_seasonal.02.avg_in,1751.4
+time_dimension.tra_seasonal.02.avg_out,1743.9
+time_dimension.tra_seasonal.02.days,113
+time_dimension.tra_seasonal.02.months_included,202302; 202402; 202502; 202602
+time_dimension.tra_seasonal.02.n_years,4
+time_dimension.tra_seasonal.03.avg_in,1818.4
+time_dimension.tra_seasonal.03.avg_out,1765.4
+time_dimension.tra_seasonal.03.days,124
+time_dimension.tra_seasonal.03.months_included,202303; 202403; 202503; 202603
+time_dimension.tra_seasonal.03.n_years,4
+time_dimension.tra_seasonal.04.avg_in,1803.7
+time_dimension.tra_seasonal.04.avg_out,1742
+time_dimension.tra_seasonal.04.days,120
+time_dimension.tra_seasonal.04.months_included,202304; 202404; 202504; 202604
+time_dimension.tra_seasonal.04.n_years,4
+time_dimension.tra_seasonal.05.avg_in,1764.2
+time_dimension.tra_seasonal.05.avg_out,1711.6
+time_dimension.tra_seasonal.05.days,124
+time_dimension.tra_seasonal.05.months_included,202305; 202405; 202505; 202605
+time_dimension.tra_seasonal.05.n_years,4
+time_dimension.tra_seasonal.06.avg_in,1697.9
+time_dimension.tra_seasonal.06.avg_out,1653.4
+time_dimension.tra_seasonal.06.days,120
+time_dimension.tra_seasonal.06.months_included,202306; 202406; 202506; 202606
+time_dimension.tra_seasonal.06.n_years,4
+time_dimension.tra_seasonal.07.avg_in,1534.2
+time_dimension.tra_seasonal.07.avg_out,1549.9
+time_dimension.tra_seasonal.07.days,124
+time_dimension.tra_seasonal.07.months_included,202307; 202407; 202507; 202607
+time_dimension.tra_seasonal.07.n_years,4
+time_dimension.tra_seasonal.08.avg_in,1620.3
+time_dimension.tra_seasonal.08.avg_out,1623.3
+time_dimension.tra_seasonal.08.days,124
+time_dimension.tra_seasonal.08.months_included,202308; 202408; 202508; 202608
+time_dimension.tra_seasonal.08.n_years,4
+time_dimension.tra_seasonal.09.avg_in,1852.1
+time_dimension.tra_seasonal.09.avg_out,1802.1
+time_dimension.tra_seasonal.09.days,120
+time_dimension.tra_seasonal.09.months_included,202309; 202409; 202509; 202609
+time_dimension.tra_seasonal.09.n_years,4
+time_dimension.summer_vs_rest.summer.avg_in,1577.3
+time_dimension.summer_vs_rest.summer.avg_out,1586.6
+time_dimension.summer_vs_rest.summer.days,248
+time_dimension.summer_vs_rest.rest.avg_in,1816.3
+time_dimension.summer_vs_rest.rest.avg_out,1773.3
+time_dimension.summer_vs_rest.rest.days,1182
+time_dimension.summer_vs_rest.summer_months_mm,07; 08
+time_dimension.summer_vs_rest.rest_months_count,39
+time_dimension.weekday_weekend.weekday.avg_in,1838.5
+time_dimension.weekday_weekend.weekday.avg_out,1770.1
+time_dimension.weekday_weekend.weekday.days,1022
+time_dimension.weekday_weekend.weekend.avg_in,1617
+time_dimension.weekday_weekend.weekend.avg_out,1669.2
+time_dimension.weekday_weekend.weekend.days,409
+tourism.available,true
+tourism.poi_data_date,2026-12-08
+tourism.ring_m,3000
+tourism.ring_label,3 公里
+tourism.sites,
+tourism.site_count,0
+tourism.visits.available,false
+tourism.visits.note,景點人次：無公開資料
+streets.ring5_store_count,4288
+streets.classified_store_count,3942
+streets.unclassified_store_count,346
+streets.unclassified_pct,8.1
+streets.overall_density_per_km2,2299.7
+streets.union_buffer_area_km2,1.714
+streets.tier_order,major; mid; minor
+streets.tiers.major.label,臨主要幹道
+streets.tiers.major.length_km,0.55
+streets.tiers.major.edge_count,9
+streets.tiers.major.buffer_area_km2,0.039
+streets.tiers.major.store_count,121
+streets.tiers.major.store_pct_of_ring5,2.8
+streets.tiers.major.density_per_km2,3100.3
+streets.tiers.major.location_factor,1.35
+streets.tiers.mid.label,臨次要道路
+streets.tiers.mid.length_km,11.13
+streets.tiers.mid.edge_count,97
+streets.tiers.mid.buffer_area_km2,0.595
+streets.tiers.mid.store_count,1252
+streets.tiers.mid.store_pct_of_ring5,29.2
+streets.tiers.mid.density_per_km2,2103.4
+streets.tiers.mid.location_factor,0.91
+streets.tiers.minor.label,臨巷弄／小路
+streets.tiers.minor.length_km,34.01
+streets.tiers.minor.edge_count,329
+streets.tiers.minor.buffer_area_km2,1.443
+streets.tiers.minor.store_count,2569
+streets.tiers.minor.store_pct_of_ring5,59.9
+streets.tiers.minor.density_per_km2,1780.7
+streets.tiers.minor.location_factor,0.77
+streets.buffer_m,50
+streets.method,"1 公里圈內道路（drive.graphml OpenStreetMap 道路網）依 highway 標籤分三檔：主要幹道=['primary', 'primary_link', 'secondary', 'secondary_link', 'trunk', 'trunk_link']、次要道路=['tertiary', 'tertiary_link']、巷弄等=['living_street', 'residential', 'service', 'unclassified']（排除 motorway/motorway_link 快速道路，同篇①距離圈路網處理）；每檔道路（clip 到 1 公里圈後）在 TWD97(EPSG:3826) 投影下buffer 50 公尺聯集；店家（ring==1000）依「優先序 major>mid>minor」指派到第一個涵蓋它的緩衝範圍內（同時臨多檔道路者算最高檔，避免重複計算）；店家密度比＝該檔『店數/該檔緩衝區面積』÷『三檔緩衝區聯集內全部已分類店數/聯集面積』（全圈平均密度），即「這檔道路店家密度是全圈平均的幾倍」，作為總覽頁的資料依據（路口車流量調查沒有公開資料，改用此 OpenStreetMap 道路等級代替）"
+stat_tiles.tra_daily.value,1980.4
+stat_tiles.tra_daily.unit,人次/天
+stat_tiles.tra_daily.label,臺鐵科工館站日均進站
+stat_tiles.major_road_location_factor.value,1.35
+stat_tiles.major_road_location_factor.unit,倍（相對全圈平均密度）
+stat_tiles.major_road_location_factor.label,臨主要幹道店家密度是全圈平均的幾倍
+stat_tiles.major_road_location_factor.sub,臨巷弄為 0.77 倍（路口車流量調查沒有公開資料，改用道路等級計算）
+honest_notes,路口車流量沒有公開資料，改用道路等級算店家密度比。; 無公開資料的項目：行事曆（寒暑假）、醫院員工數。; 只用一次性公開資料，沒有逐時段的人流曲線。
+method_notes.not_available.intersection_traffic_survey,路口車流量沒有公開資料，改用道路等級算店家密度比。
+method_notes.not_available.calendar,行事曆：無公開資料。
+method_notes.not_available.hospital_staff,醫院員工數：無公開資料。
+method_notes.not_available.polling_footfall,只用一次性公開資料，沒有逐時段的人流曲線。
+method_notes.streets_method,1 公里圈內道路依開放地圖分三級，各取兩側 50 公尺。店家密度比＝該級密度 ÷ 全圈平均。
+method_notes.ring_use.1000,店家密度比
+method_notes.ring_use.2000,居民
+method_notes.ring_use.3000,景點
+method_notes.isochrone_method,距離沿實際道路量，不含機車不能走的快速道路與高架橋。
+method_notes.reuse_note,居民人數沿用篇⑤，台鐵量級沿用篇⑧，地圖底圖沿用篇①，都不重算。
+method_notes.osm_attribution,底圖與街道分級用 OpenStreetMap 路網，© OpenStreetMap contributors (ODbL)
+method_notes.data_version,2026-12-08
+
+# table: meta.centers
+id,name,lat,lon
+center,三民區建工路商圈,22.6471224,120.3249298
+
+# table: composition.items
+key,label,kind,value,unit
+residents,住在附近的居民,stock,177127,人（2 公里圈住戶人口，不是當天出現人次）
+tra,臺鐵科工館站進站,flow,1980.4,人次/天（日均進站，沿用篇⑧）
+
+# table: time_dimension.monthly_indexes
+month,tra_index
+01,0.957
+02,0.985
+03,1.022
+04,1.014
+05,0.992
+06,0.955
+07,0.863
+08,0.911
+09,1.041
+10,1.068
+11,1.106
+12,1.086
+
+# table: provenance
+id,agency,dataset,year,url,licence
+segis_pop_kaohsiung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（高雄市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL
+tra,國營臺灣鐵路股份有限公司,臺鐵每日各站點進出站人數,擷取 2026-12-08,https://data.gov.tw/dataset/8792,政府資料開放授權條款-第1版

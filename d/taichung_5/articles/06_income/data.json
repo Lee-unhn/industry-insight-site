@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "豐原區"
+    ],
+    "city": "臺中市"
+  },
+  "villages": [
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "大湳里",
+      "tax_units": 882,
+      "total_income": 723600,
+      "mean": 820,
+      "median": 502,
+      "q1": 230,
+      "q3": 1038
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "中陽里",
+      "tax_units": 1934,
+      "total_income": 1489178,
+      "mean": 770,
+      "median": 500,
+      "q1": 231,
+      "q3": 980
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "葫蘆里",
+      "tax_units": 197,
+      "total_income": 137908,
+      "mean": 700,
+      "median": 497,
+      "q1": 239,
+      "q3": 917
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "西勢里",
+      "tax_units": 794,
+      "total_income": 709002,
+      "mean": 893,
+      "median": 497,
+      "q1": 221,
+      "q3": 1045
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "北湳里",
+      "tax_units": 1121,
+      "total_income": 841950,
+      "mean": 751,
+      "median": 473,
+      "q1": 229,
+      "q3": 934
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "田心里",
+      "tax_units": 2050,
+      "total_income": 1599543,
+      "mean": 780,
+      "median": 472,
+      "q1": 225,
+      "q3": 931
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "西安里",
+      "tax_units": 1707,
+      "total_income": 1254908,
+      "mean": 735,
+      "median": 471,
+      "q1": 227,
+      "q3": 883
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "豐榮里",
+      "tax_units": 424,
+      "total_income": 387453,
+      "mean": 914,
+      "median": 469,
+      "q1": 225,
+      "q3": 1070
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "豐西里",
+      "tax_units": 583,
+      "total_income": 477955,
+      "mean": 820,
+      "median": 466,
+      "q1": 218,
+      "q3": 968
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "三村里",
+      "tax_units": 2253,
+      "total_income": 1710407,
+      "mean": 759,
+      "median": 465,
+      "q1": 213,
+      "q3": 898
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "陽明里",
+      "tax_units": 943,
+      "total_income": 707724,
+      "mean": 751,
+      "median": 464,
+      "q1": 222,
+      "q3": 909
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "北陽里",
+      "tax_units": 4788,
+      "total_income": 3632664,
+      "mean": 759,
+      "median": 463,
+      "q1": 220,
+      "q3": 899
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "南陽里",
+      "tax_units": 3937,
+      "total_income": 2931783,
+      "mean": 745,
+      "median": 462,
+      "q1": 213,
+      "q3": 910
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "下街里",
+      "tax_units": 243,
+      "total_income": 208030,
+      "mean": 856,
+      "median": 459,
+      "q1": 233,
+      "q3": 987
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "西湳里",
+      "tax_units": 3373,
+      "total_income": 2498882,
+      "mean": 741,
+      "median": 457,
+      "q1": 228,
+      "q3": 871
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "中山里",
+      "tax_units": 313,
+      "total_income": 295612,
+      "mean": 944,
+      "median": 456,
+      "q1": 197,
+      "q3": 1123
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "南村里",
+      "tax_units": 1957,
+      "total_income": 1483288,
+      "mean": 758,
+      "median": 452,
+      "q1": 205,
+      "q3": 896
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "中興里",
+      "tax_units": 1016,
+      "total_income": 761825,
+      "mean": 750,
+      "median": 449,
+      "q1": 215,
+      "q3": 890
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "豐圳里",
+      "tax_units": 1205,
+      "total_income": 901639,
+      "mean": 748,
+      "median": 445,
+      "q1": 209,
+      "q3": 853
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "東勢里",
+      "tax_units": 502,
+      "total_income": 359056,
+      "mean": 715,
+      "median": 444,
+      "q1": 208,
+      "q3": 889
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "民生里",
+      "tax_units": 354,
+      "total_income": 252227,
+      "mean": 713,
+      "median": 441,
+      "q1": 219,
+      "q3": 804
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "圳寮里",
+      "tax_units": 422,
+      "total_income": 302279,
+      "mean": 716,
+      "median": 441,
+      "q1": 236,
+      "q3": 814
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "南嵩里",
+      "tax_units": 1065,
+      "total_income": 742114,
+      "mean": 697,
+      "median": 437,
+      "q1": 197,
+      "q3": 781
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "翁子里",
+      "tax_units": 1209,
+      "total_income": 788568,
+      "mean": 652,
+      "median": 435,
+      "q1": 201,
+      "q3": 822
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "翁明里",
+      "tax_units": 890,
+      "total_income": 644100,
+      "mean": 724,
+      "median": 428,
+      "q1": 199,
+      "q3": 832
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "社皮里",
+      "tax_units": 3510,
+      "total_income": 2289982,
+      "mean": 652,
+      "median": 423,
+      "q1": 216,
+      "q3": 784
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "豐原里",
+      "tax_units": 794,
+      "total_income": 594326,
+      "mean": 749,
+      "median": 420,
+      "q1": 196,
+      "q3": 901
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "豐田里",
+      "tax_units": 3456,
+      "total_income": 2279985,
+      "mean": 660,
+      "median": 417,
+      "q1": 204,
+      "q3": 810
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "鎌村里",
+      "tax_units": 1499,
+      "total_income": 947305,
+      "mean": 632,
+      "median": 417,
+      "q1": 197,
+      "q3": 772
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "頂街里",
+      "tax_units": 340,
+      "total_income": 282649,
+      "mean": 831,
+      "median": 413,
+      "q1": 220,
+      "q3": 935
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "富春里",
+      "tax_units": 243,
+      "total_income": 177384,
+      "mean": 730,
+      "median": 413,
+      "q1": 189,
+      "q3": 813
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "朴子里",
+      "tax_units": 1019,
+      "total_income": 651019,
+      "mean": 639,
+      "median": 410,
+      "q1": 203,
+      "q3": 746
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "南田里",
+      "tax_units": 1082,
+      "total_income": 688150,
+      "mean": 636,
+      "median": 400,
+      "q1": 191,
+      "q3": 756
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "東湳里",
+      "tax_units": 1299,
+      "total_income": 812031,
+      "mean": 625,
+      "median": 395,
+      "q1": 201,
+      "q3": 751
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "翁社里",
+      "tax_units": 634,
+      "total_income": 393141,
+      "mean": 620,
+      "median": 387,
+      "q1": 214,
+      "q3": 709
+    },
+    {
+      "district": "豐原區",
+      "district_full": "臺中市豐原區",
+      "name": "東陽里",
+      "tax_units": 472,
+      "total_income": 280234,
+      "mean": 594,
+      "median": 371,
+      "q1": 210,
+      "q3": 719
+    }
+  ],
+  "district_stats": {
+    "豐原區": {
+      "n": 36,
+      "tax_units_sum": 48510,
+      "total_income_sum": 35237901,
+      "weighted_mean": 726.4,
+      "mean_of_median": 444.8,
+      "median_of_median": 447.0,
+      "q1_of_median": 419.2,
+      "q3_of_median": 465.2,
+      "mean_of_q1": 213.9,
+      "mean_of_q3": 878.9,
+      "n_raw_including_aggregates": 38,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 36,
+      "tax_units_sum": 48510,
+      "total_income_sum": 35237901,
+      "weighted_mean": 726.4,
+      "mean_of_median": 444.8,
+      "median_of_median": 447.0,
+      "q1_of_median": 419.2,
+      "q3_of_median": 465.2,
+      "mean_of_q1": 213.9,
+      "mean_of_q3": 878.9,
+      "n_raw_including_aggregates": 38,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 625,
+      "tax_units_sum": 840205,
+      "total_income_sum": 695530343,
+      "weighted_mean": 827.8,
+      "mean_of_median": 471.5,
+      "median_of_median": 453.0,
+      "q1_of_median": 412.0,
+      "q3_of_median": 510.0,
+      "mean_of_q1": 226.1,
+      "mean_of_q3": 915.9,
+      "n_raw_including_aggregates": 685,
+      "n_aggregate_rows_excluded": 60
+    },
+    "city_rest": {
+      "n": 589,
+      "tax_units_sum": 791695,
+      "total_income_sum": 660292442,
+      "weighted_mean": 834.0,
+      "mean_of_median": 473.1,
+      "median_of_median": 453.0,
+      "q1_of_median": 411.0,
+      "q3_of_median": 514.0,
+      "mean_of_q1": 226.8,
+      "mean_of_q3": 918.2,
+      "n_raw_including_aggregates": 647,
+      "n_aggregate_rows_excluded": 58
+    }
+  },
+  "ring_coverage": {
+    "豐原區": {
+      "n_minstat_areas": 979,
+      "total_pop": 163059,
+      "pop_in_ring10": 103608,
+      "coverage_pct": 63.5
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "豐原區": {
+        "total": 71728,
+        "農業": {
+          "n": 1194,
+          "pct": 1.7
+        },
+        "工業": {
+          "n": 33480,
+          "pct": 46.7
+        },
+        "服務業": {
+          "n": 37054,
+          "pct": 51.7
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 63.5%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

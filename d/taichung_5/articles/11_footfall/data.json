@@ -1,0 +1,413 @@
+{
+  "meta": {
+    "article_no": 11,
+    "title": "人流：誰在什麼時候來、從哪條路來",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "district_id": "taichung_5",
+    "district_name": "臺中市豐原區中正路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "豐原區中正路商圈",
+        "lat": 24.24941,
+        "lon": 120.7203287
+      }
+    ],
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "pop": 2000,
+      "access": 3000
+    }
+  },
+  "composition": {
+    "items": [
+      {
+        "key": "residents",
+        "label": "住在附近的居民",
+        "kind": "stock",
+        "value": 106853,
+        "unit": "人（2 公里圈住戶人口，不是當天出現人次）"
+      },
+      {
+        "key": "tra",
+        "label": "臺鐵栗林站進站",
+        "kind": "flow",
+        "value": 1076.3,
+        "unit": "人次/天（日均進站，沿用篇⑧）"
+      }
+    ],
+    "kind_note": "存量是住在或待在範圍內的人數。實測流量是當天平均出現人次。兩種不能相加，並列只為對照量級。",
+    "by_key": {
+      "residents": {
+        "population": 106853,
+        "households": 39439
+      },
+      "tra": {
+        "avg_in": 1076.3,
+        "avg_out": 1029.7
+      }
+    }
+  },
+  "time_dimension": {
+    "calendar": {
+      "available": false,
+      "note": "行事曆：無公開資料"
+    },
+    "tra_seasonal": {
+      "01": {
+        "avg_in": 970.8,
+        "avg_out": 920.0,
+        "days": 124,
+        "months_included": [
+          "202301",
+          "202401",
+          "202501",
+          "202601"
+        ],
+        "n_years": 4
+      },
+      "02": {
+        "avg_in": 988.2,
+        "avg_out": 939.5,
+        "days": 113,
+        "months_included": [
+          "202302",
+          "202402",
+          "202502",
+          "202602"
+        ],
+        "n_years": 4
+      },
+      "03": {
+        "avg_in": 1049.1,
+        "avg_out": 990.9,
+        "days": 124,
+        "months_included": [
+          "202303",
+          "202403",
+          "202503",
+          "202603"
+        ],
+        "n_years": 4
+      },
+      "04": {
+        "avg_in": 1057.9,
+        "avg_out": 999.8,
+        "days": 120,
+        "months_included": [
+          "202304",
+          "202404",
+          "202504",
+          "202604"
+        ],
+        "n_years": 4
+      },
+      "05": {
+        "avg_in": 1013.3,
+        "avg_out": 970.2,
+        "days": 124,
+        "months_included": [
+          "202305",
+          "202405",
+          "202505",
+          "202605"
+        ],
+        "n_years": 4
+      },
+      "06": {
+        "avg_in": 965.5,
+        "avg_out": 924.6,
+        "days": 120,
+        "months_included": [
+          "202306",
+          "202406",
+          "202506",
+          "202606"
+        ],
+        "n_years": 4
+      },
+      "07": {
+        "avg_in": 865.7,
+        "avg_out": 834.2,
+        "days": 124,
+        "months_included": [
+          "202307",
+          "202407",
+          "202507",
+          "202607"
+        ],
+        "n_years": 4
+      },
+      "08": {
+        "avg_in": 969.7,
+        "avg_out": 916.6,
+        "days": 124,
+        "months_included": [
+          "202308",
+          "202408",
+          "202508",
+          "202608"
+        ],
+        "n_years": 4
+      },
+      "09": {
+        "avg_in": 1055.2,
+        "avg_out": 1006.2,
+        "days": 120,
+        "months_included": [
+          "202309",
+          "202409",
+          "202509",
+          "202609"
+        ],
+        "n_years": 4
+      },
+      "10": {
+        "avg_in": 1061.0,
+        "avg_out": 1010.6,
+        "days": 124,
+        "months_included": [
+          "202310",
+          "202410",
+          "202510",
+          "202610"
+        ],
+        "n_years": 4
+      },
+      "11": {
+        "avg_in": 1092.1,
+        "avg_out": 1048.5,
+        "days": 120,
+        "months_included": [
+          "202311",
+          "202411",
+          "202511",
+          "202611"
+        ],
+        "n_years": 4
+      },
+      "12": {
+        "avg_in": 1138.3,
+        "avg_out": 1077.2,
+        "days": 93,
+        "months_included": [
+          "202312",
+          "202412",
+          "202512"
+        ],
+        "n_years": 3
+      }
+    },
+    "summer_vs_rest": {
+      "summer": {
+        "avg_in": 917.7,
+        "avg_out": 875.4,
+        "days": 248
+      },
+      "rest": {
+        "avg_in": 1037.0,
+        "avg_out": 986.8,
+        "days": 1182
+      },
+      "summer_months_mm": [
+        "07",
+        "08"
+      ],
+      "rest_months_count": 39
+    },
+    "weekday_weekend": {
+      "weekday": {
+        "avg_in": 1012.8,
+        "avg_out": 964.3,
+        "days": 1022
+      },
+      "weekend": {
+        "avg_in": 1025.2,
+        "avg_out": 975.8,
+        "days": 409
+      }
+    },
+    "monthly_indexes": [
+      {
+        "month": "01",
+        "tra_index": 0.953
+      },
+      {
+        "month": "02",
+        "tra_index": 0.97
+      },
+      {
+        "month": "03",
+        "tra_index": 1.03
+      },
+      {
+        "month": "04",
+        "tra_index": 1.038
+      },
+      {
+        "month": "05",
+        "tra_index": 0.995
+      },
+      {
+        "month": "06",
+        "tra_index": 0.948
+      },
+      {
+        "month": "07",
+        "tra_index": 0.85
+      },
+      {
+        "month": "08",
+        "tra_index": 0.952
+      },
+      {
+        "month": "09",
+        "tra_index": 1.036
+      },
+      {
+        "month": "10",
+        "tra_index": 1.041
+      },
+      {
+        "month": "11",
+        "tra_index": 1.072
+      },
+      {
+        "month": "12",
+        "tra_index": 1.117
+      }
+    ]
+  },
+  "tourism": {
+    "available": true,
+    "poi_data_date": "2026-12-08",
+    "ring_m": 3000,
+    "ring_label": "3 公里",
+    "sites": [],
+    "site_count": 0,
+    "visits": {
+      "available": false,
+      "note": "景點人次：無公開資料"
+    }
+  },
+  "streets": {
+    "ring5_store_count": 3897,
+    "classified_store_count": 3632,
+    "unclassified_store_count": 265,
+    "unclassified_pct": 6.8,
+    "overall_density_per_km2": 1597.0,
+    "union_buffer_area_km2": 2.274,
+    "tier_order": [
+      "major",
+      "mid",
+      "minor"
+    ],
+    "tiers": {
+      "major": {
+        "label": "臨主要幹道",
+        "length_km": 4.99,
+        "edge_count": 37,
+        "buffer_area_km2": 0.28,
+        "store_count": 395,
+        "store_pct_of_ring5": 10.1,
+        "density_per_km2": 1410.0,
+        "location_factor": 0.88
+      },
+      "mid": {
+        "label": "臨次要道路",
+        "length_km": 9.94,
+        "edge_count": 94,
+        "buffer_area_km2": 0.517,
+        "store_count": 1010,
+        "store_pct_of_ring5": 25.9,
+        "density_per_km2": 1955.0,
+        "location_factor": 1.22
+      },
+      "minor": {
+        "label": "臨巷弄／小路",
+        "length_km": 48.37,
+        "edge_count": 457,
+        "buffer_area_km2": 1.935,
+        "store_count": 2227,
+        "store_pct_of_ring5": 57.1,
+        "density_per_km2": 1150.7,
+        "location_factor": 0.72
+      }
+    },
+    "buffer_m": 50.0,
+    "method": "1 公里圈內道路（drive.graphml OpenStreetMap 道路網）依 highway 標籤分三檔：主要幹道=['primary', 'primary_link', 'secondary', 'secondary_link', 'trunk', 'trunk_link']、次要道路=['tertiary', 'tertiary_link']、巷弄等=['living_street', 'residential', 'service', 'unclassified']（排除 motorway/motorway_link 快速道路，同篇①距離圈路網處理）；每檔道路（clip 到 1 公里圈後）在 TWD97(EPSG:3826) 投影下buffer 50 公尺聯集；店家（ring==1000）依「優先序 major>mid>minor」指派到第一個涵蓋它的緩衝範圍內（同時臨多檔道路者算最高檔，避免重複計算）；店家密度比＝該檔『店數/該檔緩衝區面積』÷『三檔緩衝區聯集內全部已分類店數/聯集面積』（全圈平均密度），即「這檔道路店家密度是全圈平均的幾倍」，作為總覽頁的資料依據（路口車流量調查沒有公開資料，改用此 OpenStreetMap 道路等級代替）"
+  },
+  "stat_tiles": {
+    "tra_daily": {
+      "value": 1076.3,
+      "unit": "人次/天",
+      "label": "臺鐵栗林站日均進站"
+    },
+    "major_road_location_factor": {
+      "value": 0.88,
+      "unit": "倍（相對全圈平均密度）",
+      "label": "臨主要幹道店家密度是全圈平均的幾倍",
+      "sub": "臨巷弄為 0.72 倍（路口車流量調查沒有公開資料，改用道路等級計算）"
+    }
+  },
+  "honest_notes": [
+    "路口車流量沒有公開資料，改用道路等級算店家密度比。",
+    "無公開資料的項目：行事曆（寒暑假）、醫院員工數。",
+    "只用一次性公開資料，沒有逐時段的人流曲線。"
+  ],
+  "method_notes": {
+    "not_available": {
+      "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
+      "calendar": "行事曆：無公開資料。",
+      "hospital_staff": "醫院員工數：無公開資料。",
+      "polling_footfall": "只用一次性公開資料，沒有逐時段的人流曲線。"
+    },
+    "streets_method": "1 公里圈內道路依開放地圖分三級，各取兩側 50 公尺。店家密度比＝該級密度 ÷ 全圈平均。",
+    "ring_use": {
+      "1000": "店家密度比",
+      "2000": "居民",
+      "3000": "景點"
+    },
+    "isochrone_method": "距離沿實際道路量，不含機車不能走的快速道路與高架橋。",
+    "reuse_note": "居民人數沿用篇⑤，台鐵量級沿用篇⑧，地圖底圖沿用篇①，都不重算。",
+    "osm_attribution": "底圖與街道分級用 OpenStreetMap 路網，© OpenStreetMap contributors (ODbL)",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    },
+    {
+      "id": "tra",
+      "agency": "國營臺灣鐵路股份有限公司",
+      "dataset": "臺鐵每日各站點進出站人數",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8792",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

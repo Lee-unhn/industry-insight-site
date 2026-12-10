@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "article_no": 9,
+    "title": "店面租金與不動產：實價登錄",
+    "data_date": "2026-12-08",
+    "sale_data_date": "2026-12-08",
+    "addr_points_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "season_note": "內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 81.8% 落在民國 115 年",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "map_ring": 3000,
+    "layer_short": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈（累計）",
+      "dist_east": "埔里鎮",
+      "city": "南投縣"
+    },
+    "layer_tag_label": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈",
+      "ring15": "3 公里圈",
+      "dist_east": "埔里鎮（圈外）",
+      "other": "其他行政區"
+    },
+    "sparse_ring_layers": [
+      "ring5",
+      "ring10"
+    ]
+  },
+  "layers": {
+    "ring5": "1 公里圈（單圈，店家分析核心圈）",
+    "ring10": "2 公里圈（累計 1 公里＋2 公里，與篇①一致）",
+    "dist_east": "埔里鎮（全區，鄉鎮市區欄直接篩選，不需地址落點）",
+    "city": "南投縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）"
+  },
+  "rent_shop": {
+    "ring5": {
+      "n": 2,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 2,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 2,
+      "stats_available": false
+    },
+    "city": {
+      "n": 5,
+      "stats_available": true,
+      "n_valid_price": 5,
+      "per_ping": {
+        "median": 651.2,
+        "q1": 605.0,
+        "q3": 1375.2
+      },
+      "total": {
+        "median": 19000.0
+      },
+      "area_ping": {
+        "median": 13.81
+      }
+    }
+  },
+  "sale_shop": {
+    "ring5": {
+      "n": 1,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 1,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 1,
+      "stats_available": false
+    },
+    "city": {
+      "n": 5,
+      "stats_available": true,
+      "n_valid_price": 5,
+      "per_ping": {
+        "median": 331851.2,
+        "q1": 331044.6,
+        "q3": 719381.8
+      },
+      "total": {
+        "median": 12800000.0
+      },
+      "area_ping": {
+        "median": 18.08
+      }
+    }
+  },
+  "rent_residential": {
+    "ring5": {
+      "n": 24,
+      "stats_available": true,
+      "per_ping_median": 519.0
+    },
+    "ring10": {
+      "n": 29,
+      "stats_available": true,
+      "per_ping_median": 495.9
+    },
+    "dist_east": {
+      "n": 37,
+      "stats_available": true,
+      "per_ping_median": 489.3
+    },
+    "city": {
+      "n": 307,
+      "stats_available": true,
+      "per_ping_median": 525.6
+    }
+  },
+  "join_stats": {
+    "rent_all": {
+      "total_count": 320,
+      "matched_count": 316,
+      "unmatched_count": 4,
+      "join_rate_pct": 98.8,
+      "unmatched_pct": 1.2
+    },
+    "sale_all": {
+      "total_count": 1233,
+      "matched_count": 619,
+      "unmatched_count": 614,
+      "join_rate_pct": 50.2,
+      "unmatched_pct": 49.8
+    },
+    "rent_shop": {
+      "total_count": 5,
+      "matched_count": 5,
+      "unmatched_count": 0,
+      "join_rate_pct": 100.0,
+      "unmatched_pct": 0.0
+    },
+    "sale_shop": {
+      "total_count": 5,
+      "matched_count": 5,
+      "unmatched_count": 0,
+      "join_rate_pct": 100.0,
+      "unmatched_pct": 0.0
+    }
+  },
+  "scatter_rent_shop": [
+    {
+      "per_ping": 1745.5,
+      "area_ping": 10.31,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 651.2,
+      "area_ping": 39.92,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 578.5,
+      "area_ping": 32.77,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1375.2,
+      "area_ping": 13.81,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 605.0,
+      "area_ping": 13.22,
+      "layer_tag": "ring5"
+    }
+  ],
+  "scatter_sale_shop": [
+    {
+      "per_ping": 719381.8,
+      "area_ping": 17.79,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1442578.5,
+      "area_ping": 6.59,
+      "layer_tag": "ring5"
+    },
+    {
+      "per_ping": 331044.6,
+      "area_ping": 113.07,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 325702.5,
+      "area_ping": 64.88,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 331851.2,
+      "area_ping": 18.08,
+      "layer_tag": "other"
+    }
+  ],
+  "map_points": [
+    {
+      "type": "rent",
+      "lon": 120.96512,
+      "lat": 23.96412,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "rent",
+      "lon": 120.9661,
+      "lat": 23.96231,
+      "ring": 1000,
+      "count": 1
+    },
+    {
+      "type": "sale",
+      "lon": 120.972,
+      "lat": 23.95961,
+      "ring": 1000,
+      "count": 1
+    }
+  ],
+  "honest_notes": [
+    "實價登錄門牌經模糊處理，租賃落點率約 98.8%，買賣約 50.2%",
+    "1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數",
+    "買賣店面以主要用途「商業用」近似，會漏掉住商用"
+  ],
+  "method_notes": {
+    "scope": "只含最新一季，單季揭露，不是累積資料",
+    "shop_criteria_rent": "建物型態為「店面(店鋪)」",
+    "shop_criteria_sale": "主要用途為「商業用」，買賣沒有乾淨的店面分類",
+    "residential_contrast_criteria": "大樓、華廈、公寓、透天厝，不含店面、工廠、辦公",
+    "ping_conversion": "1 坪＝3.305785 平方公尺",
+    "ping_m2_ratio": 3.305785,
+    "rent_includes_parking_or_mgmt_fee": "租金總額未拆分管理費，車位若有已含在總額內",
+    "join_method": "沿用篇①的門牌落點方法",
+    "unmatched_note": "未落點的案件仍計入埔里鎮與全縣，只有1 公里圈、2 公里圈會排除",
+    "min_n_for_stats": 5,
+    "map_grid_cell_m": 100.0,
+    "map_privacy_note": "地圖點位偏移到 100 公尺網格中心，不顯示門牌",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "realprice_rent_nantou",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（租賃，南投縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "realprice_sale_nantou",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（買賣，南投縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_nantou",
+      "agency": "南投縣政府",
+      "dataset": "南投縣門牌座標資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/179397",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

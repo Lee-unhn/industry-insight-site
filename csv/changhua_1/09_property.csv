@@ -1,0 +1,141 @@
+# table: meta
+field,value
+meta.article_no,9
+meta.title,店面租金與不動產：實價登錄
+meta.data_date,2026-12-08
+meta.sale_data_date,2026-12-08
+meta.addr_points_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.season_note,內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 73.4% 落在民國 115 年
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,1000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.map_ring,3000
+meta.layer_short.ring5,1 公里圈
+meta.layer_short.ring10,2 公里圈（累計）
+meta.layer_short.dist_east,員林市
+meta.layer_short.city,彰化縣
+meta.layer_tag_label.ring5,1 公里圈
+meta.layer_tag_label.ring10,2 公里圈
+meta.layer_tag_label.ring15,3 公里圈
+meta.layer_tag_label.dist_east,員林市（圈外）
+meta.layer_tag_label.other,其他行政區
+meta.sparse_ring_layers,ring5; ring10
+layers.ring5,1 公里圈（單圈，店家分析核心圈）
+layers.ring10,2 公里圈（累計 1 公里＋2 公里，與篇①一致）
+layers.dist_east,員林市（全區，鄉鎮市區欄直接篩選，不需地址落點）
+layers.city,彰化縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）
+rent_shop.ring5.n,3
+rent_shop.ring5.stats_available,false
+rent_shop.ring10.n,4
+rent_shop.ring10.stats_available,false
+rent_shop.dist_east.n,4
+rent_shop.dist_east.stats_available,false
+rent_shop.city.n,5
+rent_shop.city.stats_available,true
+rent_shop.city.n_valid_price,5
+rent_shop.city.per_ping.median,568.6
+rent_shop.city.per_ping.q1,482.6
+rent_shop.city.per_ping.q3,1061.2
+rent_shop.city.total.median,18000
+rent_shop.city.area_ping.median,30.15
+sale_shop.ring5.n,1
+sale_shop.ring5.stats_available,false
+sale_shop.ring10.n,1
+sale_shop.ring10.stats_available,false
+sale_shop.dist_east.n,1
+sale_shop.dist_east.stats_available,false
+sale_shop.city.n,13
+sale_shop.city.stats_available,true
+sale_shop.city.n_valid_price,13
+sale_shop.city.per_ping.median,209649.6
+sale_shop.city.per_ping.q1,179970.2
+sale_shop.city.per_ping.q3,241441.3
+sale_shop.city.total.median,6500000
+sale_shop.city.area_ping.median,34.3
+rent_residential.ring5.n,54
+rent_residential.ring5.stats_available,true
+rent_residential.ring5.per_ping_median,593.4
+rent_residential.ring10.n,127
+rent_residential.ring10.stats_available,true
+rent_residential.ring10.per_ping_median,535.5
+rent_residential.dist_east.n,151
+rent_residential.dist_east.stats_available,true
+rent_residential.dist_east.per_ping_median,548.8
+rent_residential.city.n,593
+rent_residential.city.stats_available,true
+rent_residential.city.per_ping_median,535.5
+join_stats.rent_all.total_count,615
+join_stats.rent_all.matched_count,566
+join_stats.rent_all.unmatched_count,49
+join_stats.rent_all.join_rate_pct,92
+join_stats.rent_all.unmatched_pct,8
+join_stats.sale_all.total_count,2979
+join_stats.sale_all.matched_count,1154
+join_stats.sale_all.unmatched_count,1825
+join_stats.sale_all.join_rate_pct,38.7
+join_stats.sale_all.unmatched_pct,61.3
+join_stats.rent_shop.total_count,5
+join_stats.rent_shop.matched_count,5
+join_stats.rent_shop.unmatched_count,0
+join_stats.rent_shop.join_rate_pct,100
+join_stats.rent_shop.unmatched_pct,0
+join_stats.sale_shop.total_count,13
+join_stats.sale_shop.matched_count,12
+join_stats.sale_shop.unmatched_count,1
+join_stats.sale_shop.join_rate_pct,92.3
+join_stats.sale_shop.unmatched_pct,7.7
+honest_notes,實價登錄門牌經模糊處理，租賃落點率約 92%，買賣約 38.7%; 1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數; 買賣店面以主要用途「商業用」近似，會漏掉住商用
+method_notes.scope,只含最新一季，單季揭露，不是累積資料
+method_notes.shop_criteria_rent,建物型態為「店面(店鋪)」
+method_notes.shop_criteria_sale,主要用途為「商業用」，買賣沒有乾淨的店面分類
+method_notes.residential_contrast_criteria,大樓、華廈、公寓、透天厝，不含店面、工廠、辦公
+method_notes.ping_conversion,1 坪＝3.305785 平方公尺
+method_notes.ping_m2_ratio,3.305785
+method_notes.rent_includes_parking_or_mgmt_fee,租金總額未拆分管理費，車位若有已含在總額內
+method_notes.join_method,沿用篇①的門牌落點方法
+method_notes.unmatched_note,未落點的案件仍計入員林市與全縣，只有1 公里圈、2 公里圈會排除
+method_notes.min_n_for_stats,5
+method_notes.map_grid_cell_m,100
+method_notes.map_privacy_note,地圖點位偏移到 100 公尺網格中心，不顯示門牌
+method_notes.data_version,2026-12-08
+
+# table: scatter_rent_shop
+per_ping,area_ping,layer_tag
+1444.6,15.91,ring5
+568.6,45.72,other
+1061.2,16.97,ring5
+330.6,30.15,ring10
+482.6,37.29,ring5
+
+# table: scatter_sale_shop
+per_ping,area_ping,layer_tag
+277563.6,72.06,other
+33550.4,165.59,other
+241441.3,44.77,other
+102317.4,5.38,ring5
+233474.4,37.69,other
+179970.2,93.79,other
+209649.6,3.29,other
+402588.4,37.26,other
+209649.6,3.29,other
+209649.6,3.29,other
+10254680.6,3.71,other
+189484.3,34.3,other
+116806.6,33.22,other
+
+# table: map_points
+type,lon,lat,ring,count
+rent,120.56622,23.95268,2000,1
+rent,120.57108,23.96804,1000,1
+rent,120.57112,23.9563,1000,1
+rent,120.5721,23.9563,1000,1
+sale,120.57506,23.9536,1000,1
+
+# table: provenance
+id,agency,dataset,year,url,licence
+realprice_rent_changhua,內政部,內政部實價登錄（租賃，彰化縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+realprice_sale_changhua,內政部,內政部實價登錄（買賣，彰化縣，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+addr_points_changhua,彰化縣政府,彰化縣門牌點位資料,擷取 2026-12-08,https://data.gov.tw/dataset/170727,政府資料開放授權條款-第1版

@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "東區民族路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "chiayi_city_1",
+    "district_name": "嘉義市東區民族路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "東區民族路商圈",
+        "lat": 23.4760007,
+        "lon": 120.4500208
+      }
+    ]
+  },
+  "join": {
+    "total_count": 20706,
+    "matched_count": 20285,
+    "unmatched_count": 421,
+    "join_rate_pct": 98.0,
+    "unmatched_pct": 2.0
+  },
+  "ring_area_km2": {
+    "1000": 2.364932,
+    "2000": 8.109236,
+    "3000": 18.407746
+  },
+  "store_counts": {
+    "single": {
+      "1000": 4460,
+      "2000": 4704,
+      "3000": 6856
+    },
+    "cumulative": {
+      "1000": 4460,
+      "2000": 9164,
+      "3000": 16020
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 4460,
+        "restaurant": 1030,
+        "retail": 1682,
+        "restaurant_pct": 23.1,
+        "retail_pct": 37.7
+      },
+      "2000": {
+        "total": 4704,
+        "restaurant": 873,
+        "retail": 1354,
+        "restaurant_pct": 18.6,
+        "retail_pct": 28.8
+      },
+      "3000": {
+        "total": 6856,
+        "restaurant": 826,
+        "retail": 1826,
+        "restaurant_pct": 12.0,
+        "retail_pct": 26.6
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 4460,
+        "restaurant": 1030,
+        "retail": 1682,
+        "restaurant_pct": 23.1,
+        "retail_pct": 37.7
+      },
+      "2000": {
+        "total": 9164,
+        "restaurant": 1903,
+        "retail": 3036,
+        "restaurant_pct": 20.8,
+        "retail_pct": 33.1
+      },
+      "3000": {
+        "total": 16020,
+        "restaurant": 2729,
+        "retail": 4862,
+        "restaurant_pct": 17.0,
+        "retail_pct": 30.3
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 700
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 299
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 225
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 224
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 172
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 139
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 113
+    },
+    {
+      "code": "5612",
+      "name": "餐食攤販",
+      "count": 102
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 96
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 93
+    },
+    {
+      "code": "5241",
+      "name": "停車場",
+      "count": 64
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 63
+    }
+  ],
+  "density": {
+    "ring5_store_count": 4460,
+    "ring5_area_km2": 2.364932,
+    "ring5_density_per_km2": 1885.9,
+    "city_store_count": 20706,
+    "city_area_km2": 59.72,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 346.72,
+    "density_ratio_vs_city": 5.4
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 4460,
+      "公司": {
+        "count": 370,
+        "pct": 8.3
+      },
+      "有限公司": {
+        "count": 494,
+        "pct": 11.1
+      },
+      "獨資": {
+        "count": 3241,
+        "pct": 72.7
+      },
+      "其他": {
+        "count": 355,
+        "pct": 8.0
+      }
+    },
+    "2000": {
+      "total": 4704,
+      "公司": {
+        "count": 354,
+        "pct": 7.5
+      },
+      "有限公司": {
+        "count": 941,
+        "pct": 20.0
+      },
+      "獨資": {
+        "count": 3064,
+        "pct": 65.1
+      },
+      "其他": {
+        "count": 345,
+        "pct": 7.3
+      }
+    },
+    "3000": {
+      "total": 6856,
+      "公司": {
+        "count": 526,
+        "pct": 7.7
+      },
+      "有限公司": {
+        "count": 1690,
+        "pct": 24.6
+      },
+      "獨資": {
+        "count": 4177,
+        "pct": 60.9
+      },
+      "其他": {
+        "count": 463,
+        "pct": 6.8
+      }
+    }
+  },
+  "honest_notes": [
+    "全市 20,706 家中有 421 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對嘉義市門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 98.0,
+    "unmatched_pct": 2.0,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_chiayi_city",
+      "agency": "嘉義市政府",
+      "dataset": "嘉義市門牌位置",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/179401",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

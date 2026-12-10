@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "豐原區中正路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "taichung_5",
+    "district_name": "臺中市豐原區中正路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "豐原區中正路商圈",
+        "lat": 24.24941,
+        "lon": 120.7203287
+      }
+    ]
+  },
+  "join": {
+    "total_count": 240934,
+    "matched_count": 235801,
+    "unmatched_count": 5133,
+    "join_rate_pct": 97.9,
+    "unmatched_pct": 2.1
+  },
+  "ring_area_km2": {
+    "1000": 2.449047,
+    "2000": 8.737856,
+    "3000": 16.422664
+  },
+  "store_counts": {
+    "single": {
+      "1000": 3897,
+      "2000": 5157,
+      "3000": 3663
+    },
+    "cumulative": {
+      "1000": 3897,
+      "2000": 9054,
+      "3000": 12717
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 3897,
+        "restaurant": 690,
+        "retail": 1252,
+        "restaurant_pct": 17.7,
+        "retail_pct": 32.1
+      },
+      "2000": {
+        "total": 5157,
+        "restaurant": 546,
+        "retail": 1173,
+        "restaurant_pct": 10.6,
+        "retail_pct": 22.7
+      },
+      "3000": {
+        "total": 3663,
+        "restaurant": 271,
+        "retail": 639,
+        "restaurant_pct": 7.4,
+        "retail_pct": 17.4
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 3897,
+        "restaurant": 690,
+        "retail": 1252,
+        "restaurant_pct": 17.7,
+        "retail_pct": 32.1
+      },
+      "2000": {
+        "total": 9054,
+        "restaurant": 1236,
+        "retail": 2425,
+        "restaurant_pct": 13.7,
+        "retail_pct": 26.8
+      },
+      "3000": {
+        "total": 12717,
+        "restaurant": 1507,
+        "retail": 3064,
+        "restaurant_pct": 11.9,
+        "retail_pct": 24.1
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 553
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 178
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 146
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 138
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 123
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 123
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 89
+    },
+    {
+      "code": "4340",
+      "name": "建物完工裝修工程業",
+      "count": 66
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 62
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 62
+    },
+    {
+      "code": "9324",
+      "name": "遊戲場",
+      "count": 61
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 52
+    }
+  ],
+  "density": {
+    "ring5_store_count": 3897,
+    "ring5_area_km2": 2.449047,
+    "ring5_density_per_km2": 1591.2,
+    "city_store_count": 240934,
+    "city_area_km2": 2239.68,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 107.58,
+    "density_ratio_vs_city": 14.8
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 3897,
+      "公司": {
+        "count": 328,
+        "pct": 8.4
+      },
+      "有限公司": {
+        "count": 796,
+        "pct": 20.4
+      },
+      "獨資": {
+        "count": 2496,
+        "pct": 64.0
+      },
+      "其他": {
+        "count": 277,
+        "pct": 7.1
+      }
+    },
+    "2000": {
+      "total": 5157,
+      "公司": {
+        "count": 468,
+        "pct": 9.1
+      },
+      "有限公司": {
+        "count": 1605,
+        "pct": 31.1
+      },
+      "獨資": {
+        "count": 2790,
+        "pct": 54.1
+      },
+      "其他": {
+        "count": 294,
+        "pct": 5.7
+      }
+    },
+    "3000": {
+      "total": 3663,
+      "公司": {
+        "count": 455,
+        "pct": 12.4
+      },
+      "有限公司": {
+        "count": 1241,
+        "pct": 33.9
+      },
+      "獨資": {
+        "count": 1796,
+        "pct": 49.0
+      },
+      "其他": {
+        "count": 171,
+        "pct": 4.7
+      }
+    }
+  },
+  "honest_notes": [
+    "全市 240,934 家中有 5,133 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對臺中市門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 97.9,
+    "unmatched_pct": 2.1,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_taichung",
+      "agency": "臺中市政府",
+      "dataset": "臺中市空間資訊建物及門牌號碼位置新版本資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/169806",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

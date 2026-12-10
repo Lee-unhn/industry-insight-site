@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "article_no": 11,
+    "title": "人流：誰在什麼時候來、從哪條路來",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "district_id": "taichung_4",
+    "district_name": "臺中市西屯區西屯路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "西屯區西屯路商圈",
+        "lat": 24.1742838,
+        "lon": 120.6419766
+      }
+    ],
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "pop": 2000,
+      "access": 3000
+    }
+  },
+  "composition": {
+    "items": [
+      {
+        "key": "residents",
+        "label": "住在附近的居民",
+        "kind": "stock",
+        "value": 87034,
+        "unit": "人（2 公里圈住戶人口，不是當天出現人次）"
+      },
+      {
+        "key": "tra",
+        "label": "臺鐵進站",
+        "kind": "flow",
+        "value": null,
+        "unit": "",
+        "note": "最近臺鐵站在路網 3 公里之外：無公開資料"
+      },
+      {
+        "key": "tourism",
+        "label": "周邊景點旅客（僅計入 3 公里圈內已定位景點）",
+        "kind": "flow",
+        "value": 19515.2,
+        "unit": "人次/天（日均）"
+      }
+    ],
+    "kind_note": "存量是住在或待在範圍內的人數。實測流量是當天平均出現人次。兩種不能相加，並列只為對照量級。",
+    "by_key": {
+      "residents": {
+        "population": 87034,
+        "households": 38353
+      },
+      "tourism": {
+        "in_ring_total_annual_visits": 7123057,
+        "in_ring_daily_avg": 19515.2
+      }
+    }
+  },
+  "time_dimension": {
+    "calendar": {
+      "available": false,
+      "note": "行事曆：無公開資料"
+    },
+    "tra": {
+      "available": false,
+      "note": "最近臺鐵站在路網 3 公里之外，不接進出站人數"
+    },
+    "monthly_indexes": []
+  },
+  "tourism": {
+    "available": true,
+    "poi_data_date": "2026-12-08",
+    "ring_m": 3000,
+    "ring_label": "3 公里",
+    "sites": [
+      {
+        "name": "逢甲夜市",
+        "ring": 1000
+      },
+      {
+        "name": "臺中國家歌劇院",
+        "ring": 2000
+      },
+      {
+        "name": "臺中國家歌劇院",
+        "ring": 2000
+      }
+    ],
+    "site_count": 3,
+    "visits": {
+      "available": true,
+      "data_date": "2026-12-08",
+      "year": "2024",
+      "matched_site_count": 2,
+      "annual_total": 7123057,
+      "daily_avg": 19515.2
+    }
+  },
+  "streets": {
+    "ring5_store_count": 4178,
+    "classified_store_count": 3840,
+    "unclassified_store_count": 338,
+    "unclassified_pct": 8.1,
+    "overall_density_per_km2": 2612.0,
+    "union_buffer_area_km2": 1.47,
+    "tier_order": [
+      "major",
+      "mid",
+      "minor"
+    ],
+    "tiers": {
+      "major": {
+        "label": "臨主要幹道",
+        "length_km": 6.29,
+        "edge_count": 65,
+        "buffer_area_km2": 0.327,
+        "store_count": 652,
+        "store_pct_of_ring5": 15.6,
+        "density_per_km2": 1993.7,
+        "location_factor": 0.76
+      },
+      "mid": {
+        "label": "臨次要道路",
+        "length_km": 8.53,
+        "edge_count": 87,
+        "buffer_area_km2": 0.479,
+        "store_count": 1840,
+        "store_pct_of_ring5": 44.0,
+        "density_per_km2": 3844.6,
+        "location_factor": 1.47
+      },
+      "minor": {
+        "label": "臨巷弄／小路",
+        "length_km": 30.04,
+        "edge_count": 406,
+        "buffer_area_km2": 1.15,
+        "store_count": 1348,
+        "store_pct_of_ring5": 32.3,
+        "density_per_km2": 1171.9,
+        "location_factor": 0.45
+      }
+    },
+    "buffer_m": 50.0,
+    "method": "1 公里圈內道路（drive.graphml OpenStreetMap 道路網）依 highway 標籤分三檔：主要幹道=['primary', 'primary_link', 'secondary', 'secondary_link', 'trunk', 'trunk_link']、次要道路=['tertiary', 'tertiary_link']、巷弄等=['living_street', 'residential', 'service', 'unclassified']（排除 motorway/motorway_link 快速道路，同篇①距離圈路網處理）；每檔道路（clip 到 1 公里圈後）在 TWD97(EPSG:3826) 投影下buffer 50 公尺聯集；店家（ring==1000）依「優先序 major>mid>minor」指派到第一個涵蓋它的緩衝範圍內（同時臨多檔道路者算最高檔，避免重複計算）；店家密度比＝該檔『店數/該檔緩衝區面積』÷『三檔緩衝區聯集內全部已分類店數/聯集面積』（全圈平均密度），即「這檔道路店家密度是全圈平均的幾倍」，作為總覽頁的資料依據（路口車流量調查沒有公開資料，改用此 OpenStreetMap 道路等級代替）"
+  },
+  "stat_tiles": {
+    "major_road_location_factor": {
+      "value": 0.76,
+      "unit": "倍（相對全圈平均密度）",
+      "label": "臨主要幹道店家密度是全圈平均的幾倍",
+      "sub": "臨巷弄為 0.45 倍（路口車流量調查沒有公開資料，改用道路等級計算）"
+    }
+  },
+  "honest_notes": [
+    "路口車流量沒有公開資料，改用道路等級算店家密度比。",
+    "無公開資料的項目：行事曆（寒暑假）、醫院員工數。",
+    "只用一次性公開資料，沒有逐時段的人流曲線。"
+  ],
+  "method_notes": {
+    "not_available": {
+      "intersection_traffic_survey": "路口車流量沒有公開資料，改用道路等級算店家密度比。",
+      "calendar": "行事曆：無公開資料。",
+      "hospital_staff": "醫院員工數：無公開資料。",
+      "polling_footfall": "只用一次性公開資料，沒有逐時段的人流曲線。"
+    },
+    "streets_method": "1 公里圈內道路依開放地圖分三級，各取兩側 50 公尺。店家密度比＝該級密度 ÷ 全圈平均。",
+    "ring_use": {
+      "1000": "店家密度比",
+      "2000": "居民",
+      "3000": "景點"
+    },
+    "isochrone_method": "距離沿實際道路量，不含機車不能走的快速道路與高架橋。",
+    "reuse_note": "居民人數沿用篇⑤，台鐵量級沿用篇⑧，地圖底圖沿用篇①，都不重算。",
+    "osm_attribution": "底圖與街道分級用 OpenStreetMap 路網，© OpenStreetMap contributors (ODbL)",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "segis_pop_taichung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺中市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    },
+    {
+      "id": "tourism_visits_cs",
+      "agency": "交通部觀光署",
+      "dataset": "歷年國內主要觀光遊憩據點遊客人數月別統計（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/8116",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

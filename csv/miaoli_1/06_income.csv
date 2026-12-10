@@ -1,0 +1,131 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,頭份市
+meta.city,苗栗縣
+district_stats.頭份市.n,33
+district_stats.頭份市.tax_units_sum,33710
+district_stats.頭份市.total_income_sum,30938126
+district_stats.頭份市.weighted_mean,917.8
+district_stats.頭份市.mean_of_median,546.9
+district_stats.頭份市.median_of_median,519
+district_stats.頭份市.q1_of_median,463
+district_stats.頭份市.q3_of_median,599
+district_stats.頭份市.mean_of_q1,276.5
+district_stats.頭份市.mean_of_q3,1038.5
+district_stats.頭份市.n_raw_including_aggregates,35
+district_stats.頭份市.n_aggregate_rows_excluded,2
+district_stats.ring10.n,33
+district_stats.ring10.tax_units_sum,33710
+district_stats.ring10.total_income_sum,30938126
+district_stats.ring10.weighted_mean,917.8
+district_stats.ring10.mean_of_median,546.9
+district_stats.ring10.median_of_median,519
+district_stats.ring10.q1_of_median,463
+district_stats.ring10.q3_of_median,599
+district_stats.ring10.mean_of_q1,276.5
+district_stats.ring10.mean_of_q3,1038.5
+district_stats.ring10.n_raw_including_aggregates,35
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,275
+district_stats.city.tax_units_sum,153490
+district_stats.city.total_income_sum,120339263
+district_stats.city.weighted_mean,784
+district_stats.city.mean_of_median,465.4
+district_stats.city.median_of_median,450
+district_stats.city.q1_of_median,408.5
+district_stats.city.q3_of_median,498.5
+district_stats.city.mean_of_q1,238.5
+district_stats.city.mean_of_q3,858.9
+district_stats.city.n_raw_including_aggregates,313
+district_stats.city.n_aggregate_rows_excluded,38
+district_stats.city_rest.n,242
+district_stats.city_rest.tax_units_sum,119780
+district_stats.city_rest.total_income_sum,89401137
+district_stats.city_rest.weighted_mean,746.4
+district_stats.city_rest.mean_of_median,454.3
+district_stats.city_rest.median_of_median,446
+district_stats.city_rest.q1_of_median,405
+district_stats.city_rest.q3_of_median,482.8
+district_stats.city_rest.mean_of_q1,233.3
+district_stats.city_rest.mean_of_q3,834.5
+district_stats.city_rest.n_raw_including_aggregates,278
+district_stats.city_rest.n_aggregate_rows_excluded,36
+ring_coverage.頭份市.n_minstat_areas,617
+ring_coverage.頭份市.total_pop,107405
+ring_coverage.頭份市.pop_in_ring10,61146
+ring_coverage.頭份市.coverage_pct,56.9
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.頭份市.total,49755
+census_occupation.districts.頭份市.農業.n,1470
+census_occupation.districts.頭份市.農業.pct,3
+census_occupation.districts.頭份市.工業.n,26070
+census_occupation.districts.頭份市.工業.pct,52.4
+census_occupation.districts.頭份市.服務業.n,22215
+census_occupation.districts.頭份市.服務業.pct,44.6
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 56.9%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+頭份市,苗栗縣頭份市,蟠桃里,1497,1827285,1221,798,338,1648
+頭份市,苗栗縣頭份市,後庄里,2240,2882947,1287,795,369,1610
+頭份市,苗栗縣頭份市,文化里,1637,1947374,1190,763,356,1490
+頭份市,苗栗縣頭份市,東庄里,2227,2449869,1100,740,349,1356
+頭份市,苗栗縣頭份市,中興里,1286,1529713,1190,716,342,1503
+頭份市,苗栗縣頭份市,土牛里,389,333497,857,648,342,1113
+頭份市,苗栗縣頭份市,山下里,1718,1775797,1034,639,309,1275
+頭份市,苗栗縣頭份市,合興里,1068,1110505,1040,634,295,1324
+頭份市,苗栗縣頭份市,建國里,1316,1194139,907,599,315,1126
+頭份市,苗栗縣頭份市,田寮里,1644,1562226,950,591,306,1158
+頭份市,苗栗縣頭份市,興隆里,1716,1759327,1025,572,291,1158
+頭份市,苗栗縣頭份市,民權里,957,777809,813,561,286,1054
+頭份市,苗栗縣頭份市,成功里,1422,1239503,872,561,293,1046
+頭份市,苗栗縣頭份市,忠孝里,1188,1132089,953,553,282,1116
+頭份市,苗栗縣頭份市,和平里,380,317485,835,536,244,1035
+頭份市,苗栗縣頭份市,頭份里,1241,976023,786,525,265,980
+頭份市,苗栗縣頭份市,自強里,696,592812,852,519,262,1033
+頭份市,苗栗縣頭份市,民族里,793,595337,751,507,260,970
+頭份市,苗栗縣頭份市,上埔里,914,685975,751,506,272,898
+頭份市,苗栗縣頭份市,廣興里,256,176830,691,495,246,821
+頭份市,苗栗縣頭份市,下興里,877,668959,763,479,243,936
+頭份市,苗栗縣頭份市,民生里,866,625792,723,475,261,829
+頭份市,苗栗縣頭份市,新華里,1304,898036,689,470,250,864
+頭份市,苗栗縣頭份市,尖山里,410,256750,626,467,260,799
+頭份市,苗栗縣頭份市,尖下里,789,523967,664,463,253,849
+頭份市,苗栗縣頭份市,信義里,271,215695,796,460,211,933
+頭份市,苗栗縣頭份市,斗煥里,968,635019,656,447,247,782
+頭份市,苗栗縣頭份市,濫坑里,772,450096,583,435,223,736
+頭份市,苗栗縣頭份市,仁愛里,464,319811,689,435,222,846
+頭份市,苗栗縣頭份市,上興里,851,509967,599,434,230,744
+頭份市,苗栗縣頭份市,蘆竹里,406,256767,632,417,238,738
+頭份市,苗栗縣頭份市,珊湖里,508,313238,617,409,232,756
+頭份市,苗栗縣頭份市,流東里,639,397487,622,398,234,743
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_miaoli,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（苗栗縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

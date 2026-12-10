@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>高雄市鳳山區中山路商圈開店數字總覽｜開店分析所</title>
+<script src="../_shared/vendor/echarts.min.js"></script>
+<script src="../_shared/motion.js"></script>
+<script src="../_shared/nodata.js"></script>
+<style>
+  /* ------------------------------------------------------------------
+     設計系統 token：與篇①-⑩同一套（淺色專業報告風：白底、深藍主色、灰網格）
+     取自 dataviz skill 的 reference palette.md，本篇裁定只用淺色（Q38）。
+     ------------------------------------------------------------------ */
+  :root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --page-plane:     #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+
+    --series-1: #2a78d6;   /* blue -- 餐飲 / 主色 */
+    --series-2: #eb6834;   /* orange -- 零售 */
+    --series-3: #1baf7a;   /* aqua */
+    --series-4: #eda100;   /* yellow */
+    --series-8: #e34948;   /* red */
+
+    /* 狀態色（只用於負值、標籤，不表示判斷） */
+    --status-green:  #1a9c63;
+    --status-green-bg: #e7f6ee;
+    --status-yellow: #b8860b;
+    --status-yellow-bg: #fdf3dd;
+    --status-red:    #c53030;
+    --status-red-bg: #fdeaea;
+    --status-grey:    #6b6a64;
+    --status-grey-bg: #e9e8e3;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--page-plane);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+    overflow-x: hidden;
+  }
+  body { min-width: 0; }
+  img, canvas, svg { max-width: 100%; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+
+  header.hero { padding: 8px 0 20px; border-bottom: 1px solid var(--gridline); margin-bottom: 20px; }
+  .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--series-1); text-transform: uppercase; }
+  h1 { font-size: clamp(20px, 3.6vw, 30px); line-height: 1.3; margin: 6px 0 10px; }
+  .lede { font-size: 15px; color: var(--text-secondary); max-width: 78ch; line-height: 1.65; margin: 0 0 10px; }
+  .meta-line { font-size: 12.5px; color: var(--text-muted); }
+  .meta-line b { color: var(--text-secondary); font-weight: 600; }
+
+  /* ---------------- stat tiles ---------------- */
+  .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+  @media (max-width: 700px) { .stat-row { grid-template-columns: repeat(2, 1fr); } }
+  .stat-tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .stat-label { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 6px; }
+  .stat-value { font-size: clamp(20px, 3vw, 27px); font-weight: 600; font-variant-numeric: proportional-nums; line-height: 1.1; }
+  .stat-value .unit { font-size: 0.5em; font-weight: 500; color: var(--text-secondary); margin-left: 4px; }
+  .stat-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+  /* ---------------- cards ---------------- */
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px 18px; margin-bottom: 18px; }
+  .card h2 { font-size: 16px; margin: 0 0 2px; }
+  .card .subtitle { font-size: 12.5px; color: var(--text-muted); margin: 0 0 12px; }
+
+  /* ---------------- 固定說明／標籤 ---------------- */
+  .data-only-note {
+    margin: 10px 0 0; padding: 8px 12px; border-left: 3px solid var(--series-1);
+    background: var(--page-plane); font-size: 12.5px; color: var(--text-secondary); border-radius: 0 6px 6px 0;
+  }
+  .scale-pill { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; margin-left: 6px; background: var(--status-grey-bg); color: var(--status-grey); }
+
+  /* ---------------- 七個面向的資料 ---------------- */
+  .dim-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .dim-card {
+    border: 1px solid var(--border); border-left: 4px solid var(--series-1); border-radius: 8px;
+    padding: 12px 14px; background: var(--page-plane); display: flex; flex-direction: column; gap: 6px;
+  }
+  .dim-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .dim-card-head h3 { margin: 0; font-size: 14px; }
+  .dim-question { margin: 0; font-size: 11.5px; color: var(--text-muted); }
+  .dim-facts { margin: 0; padding-left: 16px; font-size: 12.5px; color: var(--text-primary); line-height: 1.55; flex: 1; }
+  .dim-facts li { margin: 0 0 3px; }
+  .dim-link { margin-top: 2px; font-size: 12px; font-weight: 600; color: var(--series-1); text-decoration: none; }
+  .dim-link:hover { text-decoration: underline; }
+  .dim-link.dim-link-disabled { color: var(--text-muted); font-weight: 500; cursor: default; }
+
+  /* ---------------- verdict table ---------------- */
+  .table-scroll { overflow-x: auto; }
+  .verdict-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 640px; }
+  .verdict-table th, .verdict-table td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--gridline); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .verdict-table th:first-child, .verdict-table td:first-child { text-align: left; font-variant-numeric: normal; white-space: normal; }
+  .verdict-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
+  .verdict-table tbody tr:hover { background: var(--page-plane); }
+  .group-pill { font-size: 10.5px; padding: 1px 7px; border-radius: 999px; margin-left: 6px; }
+  .group-pill.餐飲 { background: #e3edfb; color: var(--series-1); }
+  .group-pill.零售 { background: #fdece2; color: var(--series-2); }
+  .method-pill { font-size: 10px; padding: 1px 6px; border-radius: 999px; margin-left: 4px; background: var(--page-plane); color: var(--text-muted); border: 1px solid var(--border); white-space: nowrap; }
+  .bu-tiers { font-size: 11.5px; color: var(--text-secondary); line-height: 1.5; }
+  .bu-tiers .tier { display: block; white-space: nowrap; }
+  .bu-tiers .tier b { color: var(--text-primary); font-variant-numeric: tabular-nums; }
+  .topdown-ref-cell { color: var(--text-muted); font-size: 12px; }
+  .borrow-flag { font-size: 10.5px; color: var(--series-2); }
+
+  .scale-toggle-row { display: flex; align-items: center; gap: 8px; margin: 4px 0 12px; font-size: 12.5px; color: var(--text-secondary); }
+  .scale-toggle-row input[type=checkbox] { width: 15px; height: 15px; accent-color: var(--series-1); }
+  .scale-toggle-row label { cursor: pointer; }
+  .verdict-table tbody tr.cat-large { display: none; }
+  .verdict-table.show-large tbody tr.cat-large { display: table-row; }
+  .verdict-table tbody tr.cat-large td { background: var(--page-plane); }
+  .scale-reason-cell { font-size: 11.5px; color: var(--text-muted); }
+  .calc-scale-warning {
+    margin-top: 8px; padding: 8px 10px; background: var(--status-grey-bg); border-left: 3px solid var(--status-grey);
+    font-size: 12px; color: var(--text-secondary); border-radius: 0 6px 6px 0; display: none;
+  }
+  .calc-scale-warning.show { display: block; }
+
+  /* ---------------- calculator ---------------- */
+  .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 820px) { .calc-grid { grid-template-columns: 1fr; } }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 12.5px; color: var(--text-secondary); margin-bottom: 4px; }
+  .field select, .field input[type=number] {
+    width: 100%; padding: 8px 10px; font-size: 14px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--page-plane); color: var(--text-primary); font-variant-numeric: tabular-nums;
+  }
+  .field-row { display: flex; gap: 12px; }
+  .field-row .field { flex: 1; min-width: 0; }
+  .cost-adjust { border: 1px dashed var(--border); border-radius: 8px; padding: 10px 12px; margin-top: 4px; }
+  .cost-adjust summary { cursor: pointer; font-size: 12.5px; color: var(--series-1); font-weight: 600; }
+  .cost-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12.5px; }
+  .cost-row label { flex: 1; color: var(--text-secondary); }
+  .cost-row input { width: 64px; padding: 4px 6px; font-size: 13px; border: 1px solid var(--border); border-radius: 5px; text-align: right; }
+
+  .step-label { font-size: 11.5px; font-weight: 700; color: var(--series-1); text-transform: uppercase; letter-spacing: 0.04em; margin: 14px 0 4px; }
+  .step-label:first-child { margin-top: 0; }
+
+  .loc-toggle { display: flex; gap: 6px; }
+  .loc-toggle button {
+    flex: 1; padding: 8px 4px; font-size: 12.5px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--page-plane); color: var(--text-secondary); cursor: pointer; text-align: center; min-width: 0;
+  }
+  .loc-toggle button.active { background: var(--series-1); color: #fff; border-color: var(--series-1); font-weight: 600; }
+  .loc-toggle button .factor { display: block; font-size: 10.5px; opacity: 0.85; }
+  .loc-hint { font-size: 11.5px; color: var(--text-muted); margin-top: 4px; }
+
+  .calc-output { background: var(--page-plane); border-radius: 8px; padding: 14px 16px; }
+  .calc-output .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 5px 0; border-bottom: 1px dashed var(--gridline); font-size: 13.5px; }
+  .calc-output .row:last-child { border-bottom: none; }
+  .calc-output .row .k { color: var(--text-secondary); }
+  .calc-output .row .v { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .calc-output .row.total .v { font-size: 18px; }
+  .calc-output .row.total .v.neg { color: var(--status-red); }
+  .calc-output .row.total .v.pos { color: var(--status-green); }
+  .cap-flag { font-size: 11px; padding: 1px 7px; border-radius: 999px; margin-left: 6px; background: var(--status-yellow-bg); color: var(--status-yellow); }
+  .compare-box {
+    margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--gridline);
+  }
+  .compare-box .compare-title { font-size: 11.5px; font-weight: 700; color: var(--text-secondary); margin-bottom: 6px; }
+  .compare-box .row .v { font-weight: 500; color: var(--text-secondary); }
+
+  /* ---------------- charts ---------------- */
+  .chart-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .chart-grid { grid-template-columns: 1fr; } }
+  .echart { width: 100%; height: 220px; }
+
+  /* ---------------- method (collapsible) ---------------- */
+  details.method { }
+  details.method summary { cursor: pointer; font-size: 15px; font-weight: 600; padding: 2px 0; list-style: none; }
+  details.method summary::-webkit-details-marker { display: none; }
+  details.method summary::before { content: "▸ "; color: var(--series-1); }
+  details.method[open] summary::before { content: "▾ "; }
+  .method dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; font-size: 13px; margin: 12px 0 0; }
+  .method dt { color: var(--text-secondary); white-space: nowrap; }
+  .method dd { margin: 0; color: var(--text-primary); }
+  @media (max-width: 560px) { .method dl { grid-template-columns: 1fr; } .method dt { margin-top: 6px; } }
+  .honest-note {
+    margin-top: 12px; padding: 10px 12px; background: var(--page-plane);
+    border-left: 3px solid var(--series-2); font-size: 12.5px; color: var(--text-secondary); border-radius: 0 6px 6px 0;
+  }
+  .disclaimer {
+    margin-top: 10px; padding: 10px 12px; background: #fdf3dd; border-left: 3px solid var(--status-yellow);
+    font-size: 12.5px; color: var(--text-secondary); border-radius: 0 6px 6px 0;
+  }
+
+  footer.site-footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--gridline); font-size: 12px; color: var(--text-muted); }
+
+  #console-error-badge { display: none; }
+
+  /* ---------------- v4：資訊層級＋動效 ---------------- */
+  .lede { font-size: 17px; font-weight: 600; color: var(--text-primary); text-wrap: balance; }
+  .lede-more { margin: 0 0 10px; font-size: 12.5px; color: var(--text-muted); max-width: 78ch; }
+  .lede-more > summary { cursor: pointer; font-weight: 600; color: var(--text-secondary); }
+  .lede-more > summary:hover { color: var(--series-1); }
+  .lede-more p { margin: 6px 0 0; line-height: 1.7; }
+  .data-only-note { font-size: 12px; color: var(--text-muted); margin: 0 0 6px; }
+  .stat-value { font-size: clamp(22px, 3.2vw, 30px); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .stat-label { color: var(--text-secondary); font-weight: 600; }
+  .dim-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; }
+  .dim-grid > .dim-card { grid-column: span 3; }
+  .dim-grid > .dim-card:nth-child(n + 5) { grid-column: span 4; }
+  @media (max-width: 1000px) {
+    .dim-grid > .dim-card, .dim-grid > .dim-card:nth-child(n + 5) { grid-column: span 6; }
+    .dim-grid > .dim-card:last-child:nth-child(odd) { grid-column: span 12; }
+  }
+  @media (max-width: 560px) {
+    .dim-grid > .dim-card, .dim-grid > .dim-card:nth-child(n + 5), .dim-grid > .dim-card:last-child:nth-child(odd) { grid-column: span 12; }
+  }
+  .dim-card { position: relative; border-left: 1px solid var(--border); border-radius: 10px; background: var(--surface-1); padding: 14px 16px; gap: 10px;
+    transition: transform var(--mo-dur-1, 180ms) var(--mo-ease-out, ease-out), border-color var(--mo-dur-1, 180ms) var(--mo-ease-out, ease-out); }
+  .dim-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: var(--shadow-lift, 0 10px 24px rgba(11,11,11,0.1));
+    opacity: 0; transition: opacity var(--mo-dur-1, 180ms) var(--mo-ease-out, ease-out); pointer-events: none; }
+  .dim-card:hover { transform: translateY(-3px); border-color: var(--seq-100, #cde2fb); }
+  .dim-card:hover::after { opacity: 1; }
+  .dim-card-head { display: block; padding-bottom: 8px; border-bottom: 1px solid var(--gridline); }
+  .dim-card-head h3 { font-size: 15px; }
+  .dim-card-head .dim-question { margin-top: 2px; }
+  .fact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; flex: 1; align-content: start; }
+  .fact { display: grid; gap: 1px; min-width: 0; }
+  .fact-num { font-size: 21px; font-weight: 700; line-height: 1.2; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+  .fact-unit { margin-left: 3px; font-size: 12px; font-weight: 500; color: var(--text-muted); }
+  .fact-label { min-height: 3em; font-size: 12px; line-height: 1.5; color: var(--text-secondary);
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .fact-sub { color: var(--text-muted); }
+  .dim-link { padding-top: 4px; font-size: 13px; }
+  .arrow { display: inline-block; transition: transform var(--mo-dur-1, 180ms) var(--mo-ease-out, ease-out); }
+  a:hover .arrow, a:focus-visible .arrow { transform: translateX(4px); }
+  @property --gap { syntax: "<number>"; inherits: true; initial-value: 0; }
+  .calc-output .row.gap-row .v {
+    color: color-mix(in oklab, var(--text-muted) calc(100% - var(--gap) * 100%), var(--text-primary));
+    transition: --gap 600ms var(--mo-ease-out, ease-out);
+  }
+  .calc-output .row.total .v.neg { color: var(--text-secondary); }
+  .calc-output .row.total .v.pos { color: var(--text-primary); }
+  @media (prefers-reduced-motion: no-preference) {
+    .verdict-table.mo-in tbody tr { animation: vt-row-in 480ms var(--mo-ease-out, ease-out) both; animation-delay: calc(min(var(--i, 0), 18) * 40ms); }
+  }
+  @keyframes vt-row-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .dim-card, .dim-card::after, .arrow, .calc-output .row.gap-row .v { transition: none; }
+  }
+  @media print {
+    .scale-toggle-row, .loc-toggle { display: none !important; }
+    .verdict-table tr.cat-large { display: table-row !important; }
+    .fact-label { -webkit-line-clamp: unset; display: block; min-height: 0; }
+    .dim-card, .stat-tile, .card { break-inside: avoid; }
+  }
+</style>
+<style>
+  .ref-hint { font-size: 11.5px; color: var(--text-muted); margin-top: 4px; line-height: 1.5; }
+  .ref-hint a { color: var(--series-1); }
+  .src-cell { font-size: 11px; color: var(--text-muted); white-space: normal; }
+  .loc-cell { font-size: 11.5px; color: var(--text-secondary); line-height: 1.5; }
+  .loc-cell b { color: var(--text-primary); font-variant-numeric: tabular-nums; }
+  .cost-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .cost-table th, .cost-table td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--gridline); font-variant-numeric: tabular-nums; }
+  .cost-table th:first-child, .cost-table td:first-child { text-align: left; }
+  .cost-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
+  .cost-table a { color: var(--series-1); }
+</style>
+<link rel="stylesheet" href="../_shared/reader.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">開店分析所 · 篇⓪ / 13</div>
+    <h1>高雄市鳳山區中山路商圈開店數字總覽</h1>
+    <p class="lede" id="lede">數字摘要載入中...</p>
+    <details class="lede-more" id="lede-more" hidden><summary>怎麼分組、怎麼算的</summary><p id="lede-full"></p></details>
+    <p class="data-only-note" id="data-only-note">只整理公開資料與算法，不對地點或業種下結論。</p>
+    <p class="meta-line" id="meta-line">資料日期讀取中...</p>
+  </header>
+
+  <section class="stat-row" id="stat-row" aria-label="核心數字"></section>
+
+  <section class="card" id="dimension-scorecard-card">
+    <h2>七個面向</h2>
+    <p class="subtitle">開店前常問的七個問題，各列三個數字</p>
+    <div class="dim-grid" id="dim-grid"></div>
+  </section>
+
+  <section class="card">
+    <h2>數字總覽</h2>
+    <p class="subtitle" id="verdict-subtitle">載入中...</p>
+    <div class="scale-toggle-row">
+      <input type="checkbox" id="toggle-large" />
+      <label for="toggle-large" id="toggle-large-label">顯示大型業態</label>
+    </div>
+    <div class="table-scroll">
+      <table class="verdict-table" id="verdict-table"></table>
+    </div>
+  </section>
+
+  <section class="card" id="calculator-card">
+    <h2>試算器</h2>
+    <p class="subtitle" id="calc-subtitle">月營收與成本率已預填，都可改</p>
+    <div class="calc-grid">
+      <div>
+        <div class="step-label">① 選業種</div>
+        <div class="field">
+          <label for="calc-category">業種小類</label>
+          <select id="calc-category"></select>
+          <div class="calc-scale-warning" id="calc-scale-warning"></div>
+        </div>
+
+        <div id="loc-step" style="display:none">
+          <div class="step-label">② 位置（只有餐飲小類有）</div>
+          <div class="field">
+            <div class="loc-toggle" id="loc-toggle"></div>
+            <div class="loc-hint" id="loc-hint"></div>
+          </div>
+        </div>
+
+        <div class="step-label">③ 月營收與成本率</div>
+        <div class="field-row">
+          <div class="field">
+            <label for="calc-revenue">月營收（元）</label>
+            <input type="number" id="calc-revenue" min="0" step="1000" />
+            <div class="ref-hint" id="revenue-hint"></div>
+          </div>
+          <div class="field">
+            <label for="calc-cost-rate">成本率（%）</label>
+            <input type="number" id="calc-cost-rate" min="0" max="100" step="0.1" />
+            <div class="ref-hint" id="cost-hint"></div>
+          </div>
+        </div>
+
+        <div class="step-label">④ 你自己填（選填）</div>
+        <div class="field-row">
+          <div class="field">
+            <label for="calc-area">店面坪數（坪）</label>
+            <input type="number" id="calc-area" min="0" step="1" placeholder="自行填寫" />
+            <div class="ref-hint" id="area-hint"></div>
+          </div>
+          <div class="field">
+            <label for="calc-investment">初期投資（元）</label>
+            <input type="number" id="calc-investment" min="0" step="10000" placeholder="自行填寫" />
+            <div class="ref-hint">沒有公開統計，本頁不預填</div>
+          </div>
+        </div>
+      </div>
+      <div class="calc-output" id="calc-output" data-testid="calc-output"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>成本率出處</h2>
+    <p class="subtitle" id="cost-table-subtitle"></p>
+    <div class="table-scroll"><table class="cost-table" id="cost-table"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>商圈整體數字</h2>
+    <p class="subtitle">商圈的客群、密度與開關店數</p>
+    <div class="chart-grid">
+      <div>
+        <div class="echart" id="chart-customer"></div>
+        <p class="stat-sub" id="chart-customer-note" style="text-align:center"></p>
+      </div>
+      <div>
+        <div class="echart" id="chart-competition"></div>
+        <p class="stat-sub" id="chart-competition-note" style="text-align:center"></p>
+      </div>
+      <div>
+        <div class="echart" id="chart-openclose"></div>
+        <p class="stat-sub" id="chart-openclose-note" style="text-align:center"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <details class="method">
+      <summary>怎麼算的（方法、分組規則、資料限制）</summary>
+      <div class="method">
+        <dl id="method-dl"></dl>
+        <div class="disclaimer" id="disclaimer-note"></div>
+      </div>
+    </details>
+  </section>
+
+  <footer class="site-footer">
+    本站只整理公開資料與計算方法，不對任何地點或業種下結論；每個數字怎麼算的、出處在哪，都寫在『怎麼算的』。<br />
+    開店分析所｜資料來源：財政部營業稅銷售額與稅籍登記、經濟部批發零售及餐飲業經營實況調查、內政部實價登錄與統計區人口、
+    商業／公司設立歇業清冊、教育部校務資訊公開平臺、臺鐵、交通部觀光署、主計總處家庭收支調查、衛福部國民健康署。
+  </footer>
+
+</div>
+
+<script>
+(async function () {
+  "use strict";
+
+  const fmt = (n) => Number(n).toLocaleString("zh-Hant-TW");
+  const fmt0 = (n) => Math.round(Number(n)).toLocaleString("zh-Hant-TW");
+  const fmt1 = (n) => Number(n).toLocaleString("zh-Hant-TW", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+
+  function scalePill(c) {
+    return c.scale === "large" ? `<span class="scale-pill" title="${esc(c.scale_reason)}">大型業態</span>` : "";
+  }
+
+  const data = await fetch("./data.json").then((r) => r.json());
+  const overview = data.overview_signals;
+  const ref = data.reference_values;
+  const RL = (data.meta && data.meta.ring_labels) || { store: "核心圈", pop: "居住人口圈", access: "可及性圈" };
+
+  // ---------------- 標頭 ----------------
+  document.getElementById("lede").textContent = data.summary || data.headline;
+  if (data.summary) {
+    document.getElementById("lede-full").textContent = data.headline;
+    document.getElementById("lede-more").hidden = false;
+  }
+  const usedSlugs = new Set([...(data.meta.source_articles || []), ...((data.dimensions || []).flatMap((d) => d.articles || []))]);
+  document.getElementById("meta-line").innerHTML =
+    `資料日期 <b>${data.meta.data_date}</b>　·　產出日期 <b>${data.meta.produced_date}</b>　·　彙整 ${usedSlugs.size} 篇分析`;
+
+  // ---------------- stat tiles ----------------
+  const cb = overview.customer_base, comp = overview.competition, sv = overview.survival, access = overview.access;
+  const fixedOk = cb.fixed_population_total != null;
+  const stats = [
+    fixedOk
+      ? { label: `${RL.pop}人口＋固定客群`, value: fmt(cb.resident_population_ring10 + cb.fixed_population_total), unit: "人", sub: `固定客群 ${fmt(cb.fixed_population_total)} 人` }
+      : { label: `${RL.pop}居住人口`, value: fmt(cb.resident_population_ring10), unit: "人", sub: `${RL.store} ${fmt(cb.resident_population_ring5)} 人` },
+    { label: `${RL.store}密度是全市`, value: fmt1(comp.density_ratio_vs_city), unit: "倍", sub: `${RL.store} ${fmt(comp.ring5_store_count)} 家店` },
+    { label: `${sv.cohort_year} 年開店 4 年後存活`, value: fmt1(sv.cohort_survival_ring5_pct), unit: "%", sub: `近一年關 ${fmt(sv.recent12_close)} 家` },
+    access.tra_daily_avg_in_2026 != null
+      ? { label: "最近臺鐵站日均進站", value: fmt0(access.tra_daily_avg_in_2026), unit: "人次", sub: "2026 年至今" }
+      : (access.parking_ring5_facility_count != null
+          ? { label: `${RL.store}停車位`, value: fmt0((access.parking_ring5_car_spaces || 0) + (access.parking_ring5_moto_spaces || 0)), unit: "個", sub: `${fmt(access.parking_ring5_facility_count)} 處停車場` }
+          // 沒有停車場清單不是「0 個」：寫無公開資料
+          : { label: `${RL.store}停車位`, value: "無公開資料", unit: "", sub: "該縣市沒有開放停車場清單" }),
+  ];
+  document.getElementById("stat-row").innerHTML = stats.map((s) => `
+    <div class="stat-tile">
+      <div class="stat-label">${s.label}</div>
+      <div class="stat-value"><span ${/^[\d,.\-]+$/.test(String(s.value)) ? "data-count" : ""}>${s.value}</span><span class="unit">${s.unit}</span></div>
+      ${s.sub ? `<div class="stat-sub">${s.sub}</div>` : ""}
+    </div>
+  `).join("");
+
+  // ---------------- 七個面向 ----------------
+  const dimensions = data.dimensions || [];
+  const splitFacts = window.Motion && window.Motion.splitFacts
+    ? window.Motion.splitFacts
+    : (facts) => (facts || []).map((f) => ({ num: "", unit: "", label: f, sub: "" }));
+  document.getElementById("dim-grid").innerHTML = dimensions.map((d) => {
+    const hasLink = Array.isArray(d.articles) && d.articles.length > 0;
+    const link = hasLink
+      ? `<a class="dim-link" href="../${d.articles[0]}/index.html">看細節 <span class="arrow" aria-hidden="true">→</span></a>`
+      : `<span class="dim-link dim-link-disabled">籌備中</span>`;
+    const facts = splitFacts(d.facts || [], d.evidence || []).map((p, i) => `
+      <li class="fact" title="${esc((d.facts || [])[i])}">
+        <span class="fact-num">${p.num ? `<span data-count>${esc(p.num)}</span>` : ""}${p.unit ? `<small class="fact-unit">${esc(p.unit)}</small>` : ""}</span>
+        <span class="fact-label">${esc(p.label)}</span>
+      </li>`).join("");
+    return `
+      <div class="dim-card" data-reveal>
+        <div class="dim-card-head">
+          <h3>${d.name}</h3>
+          <p class="dim-question">${d.question}</p>
+        </div>
+        <ul class="fact-list">${facts}</ul>
+        ${link}
+      </div>
+    `;
+  }).join("");
+
+  // ---------------- 數字總覽 ----------------
+  const cats = data.categories;
+  const scaleSummary = data.scale_summary;
+  const verdictTableEl = document.getElementById("verdict-table");
+
+  document.getElementById("verdict-subtitle").textContent =
+    `${scaleSummary.small_count} 個小店小類，大型業態預設隱藏`;
+  document.getElementById("toggle-large-label").textContent =
+    `顯示大型業態（${scaleSummary.large_count} 個）`;
+
+  function locCell(c) {
+    if (!c.revenue_by_location) return `<span class="topdown-ref-cell">—</span>`;
+    return `<div class="loc-cell">` + Object.values(c.revenue_by_location).map((t) => `${t.label}（×${t.density_ratio}）<b>${fmt0(t.value)}</b> 元`).join("<br/>") + `</div>`;
+  }
+
+  verdictTableEl.innerHTML = `
+    <thead><tr>
+      <th>業種小類</th>
+      <th title="P25／中位／P75">同業月營收</th>
+      <th title="同業月均 × 店家密度比">依位置參考營收</th>
+      <th>成本率</th>
+      <th>月淨利（中位）</th>
+    </tr></thead>
+    <tbody>
+      ${cats.map((c, i) => `
+        <tr class="${c.scale === "large" ? "cat-large" : ""}" style="--i:${i}">
+          <td>${c.code} ${c.name}<span class="group-pill ${c.group}">${c.group}</span>${scalePill(c)}</td>
+          <td>${fmt0(c.revenue.low)}／<b>${fmt0(c.revenue.mid)}</b>／${fmt0(c.revenue.high)} 元</td>
+          <td>${locCell(c)}</td>
+          <td>${fmt1(c.cost_rate.cost_rate_pct)}%<div class="src-cell">經濟部調查 ${esc(c.cost_rate.survey_code)} ${esc(c.cost_rate.survey_name)}</div></td>
+          <td>${fmt0(c.net_profit.mid)} 元</td>
+        </tr>
+      `).join("")}
+    </tbody>
+  `;
+  verdictTableEl.setAttribute("data-reveal", "");
+  document.getElementById("toggle-large").addEventListener("change", (ev) => {
+    verdictTableEl.classList.toggle("show-large", ev.target.checked);
+  });
+
+  // ---------------- 成本率出處表 ----------------
+  document.getElementById("cost-table-subtitle").textContent =
+    "全國數字，單位百萬元；租金已含在成本率";
+  document.getElementById("cost-table").innerHTML =
+    `<thead><tr><th>調查業別</th><th>營業收入</th><th>營業支出</th><th>成本率</th><th>租金占營收</th><th>年度</th><th>出處</th></tr></thead><tbody>` +
+    data.cost_rates.map((r) => `<tr><td>${esc(r.survey_code)} ${esc(r.survey_name)}</td><td>${fmt0(r.revenue_mn)}</td><td>${fmt0(r.opex_mn)}</td><td>${fmt1(r.cost_rate_pct)}%</td>` +
+      `<td>${r.rent_share_pct === null ? "—" : fmt1(r.rent_share_pct) + "%"}</td><td>民國 ${esc(r.year_roc)} 年</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.table)}</a></td></tr>`).join("") +
+    `</tbody>`;
+
+  // ---------------- 試算器 ----------------
+  const catSelect = document.getElementById("calc-category");
+  const calcScaleWarningEl = document.getElementById("calc-scale-warning");
+  function optionHtml(c, i) { return `<option value="${i}">${c.code} ${c.name}</option>`; }
+  const opts = (pred) => cats.map((c, i) => [c, i]).filter(([c]) => pred(c)).map(([c, i]) => optionHtml(c, i)).join("");
+  catSelect.innerHTML =
+    `<optgroup label="餐飲">${opts((c) => c.scale === "small" && c.group === "餐飲")}</optgroup>` +
+    `<optgroup label="零售">${opts((c) => c.scale === "small" && c.group === "零售")}</optgroup>` +
+    `<optgroup label="大型業態（${scaleSummary.large_count} 個）">${opts((c) => c.scale === "large")}</optgroup>`;
+
+  const locStepEl = document.getElementById("loc-step");
+  const locToggleEl = document.getElementById("loc-toggle");
+  const locHintEl = document.getElementById("loc-hint");
+  const revenueInput = document.getElementById("calc-revenue");
+  const costRateInput = document.getElementById("calc-cost-rate");
+  const areaInput = document.getElementById("calc-area");
+  const investmentInput = document.getElementById("calc-investment");
+  const outputEl = document.getElementById("calc-output");
+  let currentLoc = "avg";
+
+  function currentCategory() { return cats[Number(catSelect.value)]; }
+
+  function referenceRevenue(cat) {
+    if (currentLoc !== "avg" && cat.revenue_by_location) return cat.revenue_by_location[currentLoc].value;
+    return cat.revenue.mid;
+  }
+
+  function renderLocToggle(cat) {
+    const items = [{ key: "avg", label: "全市平均", ratio: null }].concat(
+      Object.entries(cat.revenue_by_location).map(([k, t]) => ({ key: k, label: t.label, ratio: t.density_ratio })));
+    locToggleEl.innerHTML = items.map((t) =>
+      `<button type="button" data-loc="${t.key}" class="${t.key === currentLoc ? "active" : ""}">${t.label}<span class="factor">${t.ratio === null ? "×1" : "×" + t.ratio}</span></button>`).join("");
+    locHintEl.textContent = "密度比是店家分布，非營收實測";
+    locHintEl.title = `店家密度比＝${RL.store}內該位置每平方公里店家數 ÷ 三檔合計（篇⑪）`;
+  }
+
+  function setReferenceRevenue(cat) {
+    const v = referenceRevenue(cat);
+    revenueInput.value = Math.round(v);
+    document.getElementById("revenue-hint").innerHTML = `參考 ${fmt0(v)} 元，出自<a href="../10_spending/index.html">篇⑩</a>`;
+  }
+
+  function onCategoryChange() {
+    const cat = currentCategory();
+    currentLoc = "avg";
+    const hasLoc = !!cat.revenue_by_location;
+    locStepEl.style.display = hasLoc ? "" : "none";
+    if (hasLoc) renderLocToggle(cat);
+    setReferenceRevenue(cat);
+    costRateInput.value = cat.cost_rate.cost_rate_pct;
+    const costHint = document.getElementById("cost-hint");
+    costHint.innerHTML =
+      `經濟部 ${esc(cat.cost_rate.year_roc)} 年調查，<a href="${esc(cat.cost_rate.url)}" target="_blank" rel="noopener" title="${esc(cat.cost_rate.table)}">出處</a>`;
+    costHint.title = `${cat.cost_rate.survey_code} ${cat.cost_rate.survey_name}${cat.cost_rate.note ? "；" + cat.cost_rate.note : ""}`;
+    document.getElementById("area-hint").innerHTML =
+      `<a href="../09_property/index.html">商圈店面面積中位數 ${fmt1(ref.area_ping_median)} 坪</a>`;
+    if (cat.scale === "large") {
+      calcScaleWarningEl.textContent = cat.scale_reason;
+      calcScaleWarningEl.classList.add("show");
+    } else {
+      calcScaleWarningEl.textContent = "";
+      calcScaleWarningEl.classList.remove("show");
+    }
+    recompute();
+  }
+
+  function recompute() {
+    const revenue = Number(revenueInput.value) || 0;
+    const rate = Number(costRateInput.value) || 0;
+    const areaRaw = areaInput.value.trim();
+    const invRaw = investmentInput.value.trim();
+    const net = revenue * (1 - rate / 100);
+    const rows = [
+      `<div class="row"><span class="k">月營收</span><span class="v">${fmt0(revenue)} 元</span></div>`,
+      `<div class="row"><span class="k">成本（已含租金）</span><span class="v">${fmt0(revenue * rate / 100)} 元</span></div>`,
+      `<div class="row total"><span class="k">月淨利</span><span class="v ${net >= 0 ? "pos" : "neg"}" data-testid="calc-net">${fmt0(net)} 元</span></div>`,
+    ];
+    if (areaRaw !== "" && Number(areaRaw) > 0) {
+      const area = Number(areaRaw);
+      const rent = area * ref.rent_per_ping_month;
+      const share = revenue > 0 ? rent / revenue * 100 : null;
+      rows.push(`<div class="row"><span class="k">月租金參考（${fmt1(area)} 坪）</span><span class="v">${fmt0(rent)} 元</span></div>`);
+      if (share !== null) rows.push(`<div class="row"><span class="k">租金占月營收（不另扣）</span><span class="v">${fmt1(share)}%</span></div>`);
+    }
+    if (invRaw !== "" && Number(invRaw) > 0) {
+      const inv = Number(invRaw);
+      if (net > 0) {
+        rows.push(`<div class="row" data-testid="calc-months"><span class="k">投資額 ÷ 月淨利</span><span class="v">＝${fmt1(inv / net)} 個月</span></div>`);
+      } else {
+        rows.push(`<div class="row" data-testid="calc-months"><span class="k">投資額 ÷ 月淨利</span><span class="v">月淨利不為正，不計算</span></div>`);
+      }
+    }
+    outputEl.innerHTML = rows.join("");
+  }
+
+  catSelect.addEventListener("change", onCategoryChange);
+  [revenueInput, costRateInput, areaInput, investmentInput].forEach((el) => el.addEventListener("input", recompute));
+  locToggleEl.addEventListener("click", (ev) => {
+    const btn = ev.target.closest("button[data-loc]");
+    if (!btn) return;
+    currentLoc = btn.dataset.loc;
+    const cat = currentCategory();
+    renderLocToggle(cat);
+    setReferenceRevenue(cat);
+    recompute();
+  });
+  onCategoryChange();
+
+  // ---------------- 商圈整體數字：三張小圖 ----------------
+  const CHART_TEXT = { color: "#52514e", fontFamily: "system-ui, -apple-system, 'Segoe UI', 'Microsoft JhengHei', sans-serif" };
+  const AXIS_LINE = { lineStyle: { color: "#c3c2b7" } };
+  const AXIS_LABEL = { color: "#898781", fontSize: 11 };
+  const SPLIT_LINE = { lineStyle: { color: "#e1e0d9", width: 1, type: "solid" } };
+
+  const chartCustomer = echarts.init(document.getElementById("chart-customer"));
+  // 由上到下：小圈 → 大圈（與其他圖一致，yAxis inverse）；顏色跟著項目走，不跟順序
+  const custNames = fixedOk ? ["固定客群", `${RL.pop}居住人口`] : [`${RL.store}居住人口`, `${RL.pop}居住人口`];
+  const custVals = fixedOk ? [cb.fixed_population_total, cb.resident_population_ring10] : [cb.resident_population_ring5, cb.resident_population_ring10];
+  const custColors = fixedOk ? ["#1baf7a", "#2a78d6"] : ["#1baf7a", "#2a78d6"];
+  chartCustomer.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 54, top: 10, bottom: 8, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
+    xAxis: { type: "value", splitNumber: 3, axisLabel: { ...AXIS_LABEL, hideOverlap: true, formatter: (v) => (v >= 10000 ? `${v / 10000} 萬` : String(v)) }, splitLine: SPLIT_LINE },
+    yAxis: { type: "category", inverse: true, data: custNames, axisLine: AXIS_LINE, axisTick: { show: false }, axisLabel: { color: "#52514e", fontSize: 11.5 } },
+    series: [{
+      type: "bar", barMaxWidth: 28,
+      data: custVals,
+      itemStyle: { color: (p) => custColors[p.dataIndex], borderRadius: [0, 4, 4, 0] },
+      label: { show: true, position: "right", color: "#52514e", fontSize: 11, formatter: (p) => p.value.toLocaleString("zh-Hant-TW") },
+    }],
+  });
+  document.getElementById("chart-customer-note").textContent = fixedOk
+    ? `固定客群是${RL.store}人口的 ${fmt1(cb.fixed_to_resident_ring5_ratio_pct)}%`
+    : "固定客群（學生、教職員、醫院人員）無公開資料";
+
+  const chartCompetition = echarts.init(document.getElementById("chart-competition"));
+  chartCompetition.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 54, top: 10, bottom: 30, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
+    xAxis: { type: "value", name: "家/km²", nameLocation: "middle", nameGap: 26, nameTextStyle: AXIS_LABEL, splitNumber: 3, axisLabel: { ...AXIS_LABEL, hideOverlap: true }, splitLine: SPLIT_LINE },
+    yAxis: { type: "category", inverse: true, data: ["全市平均", RL.store], axisLine: AXIS_LINE, axisTick: { show: false }, axisLabel: { color: "#52514e", fontSize: 11.5 } },
+    series: [{
+      type: "bar", barMaxWidth: 28,
+      data: [comp.city_density_per_km2, comp.ring5_density_per_km2],
+      itemStyle: { color: (p) => p.dataIndex === 0 ? "#c3c2b7" : "#eb6834", borderRadius: [0, 4, 4, 0] },
+      label: { show: true, position: "right", color: "#52514e", fontSize: 11, formatter: (p) => p.value.toLocaleString("zh-Hant-TW") },
+    }],
+  });
+  document.getElementById("chart-competition-note").textContent = `${RL.store}密度是全市的 ${fmt1(comp.density_ratio_vs_city)} 倍`;
+
+  const chartOpenClose = echarts.init(document.getElementById("chart-openclose"));
+  chartOpenClose.setOption({
+    textStyle: CHART_TEXT,
+    grid: { left: 8, right: 18, top: 10, bottom: 8, containLabel: true },
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
+    xAxis: { type: "category", data: ["開店", "關店"], axisLine: AXIS_LINE, axisLabel: { color: "#52514e", fontSize: 11.5 }, axisTick: { show: false } },
+    yAxis: { type: "value", name: "家", nameTextStyle: AXIS_LABEL, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+    series: [{
+      type: "bar", barMaxWidth: 40,
+      data: [sv.recent12_open, sv.recent12_close],
+      itemStyle: { color: (p) => p.dataIndex === 0 ? "#2a78d6" : "#7d7b74", borderRadius: [4, 4, 0, 0] },
+      label: { show: true, position: "top", color: "#52514e", fontSize: 11, formatter: (p) => p.value.toLocaleString("zh-Hant-TW") },
+    }],
+  });
+  document.getElementById("chart-openclose-note").textContent = `${RL.store}近 12 個月開關店數`;
+
+  window.addEventListener("resize", () => {
+    chartCustomer.resize(); chartCompetition.resize(); chartOpenClose.resize();
+  });
+
+  // ---------------- 怎麼算的 ----------------
+  const mn = data.method_notes;
+  document.getElementById("method-dl").innerHTML = `
+    <dt>同業月營收</dt><dd>${mn.revenue_source}</dd>
+    <dt>成本率</dt><dd>${mn.cost_rate_source}</dd>
+    <dt>月淨利</dt><dd>${mn.net_profit_formula}</dd>
+    <dt>坪數與租金參考</dt><dd>${mn.rent_reference}</dd>
+    <dt>初期投資</dt><dd>${mn.investment}</dd>
+    <dt>大型業態</dt><dd>${mn.scale_source}</dd>
+    ${Array.isArray(mn.overlap_districts) && mn.overlap_districts.length
+      ? `<dt>重疊的鄰近商圈</dt><dd>${mn.overlap_districts.map(esc).join("；")}${mn.overlap_note ? "。" + esc(mn.overlap_note) : ""}</dd>` : ""}
+    <dt>本頁列為大型業態</dt><dd>${cats.filter((c) => c.scale === "large").map((c) => esc(c.name)).join("、")}</dd>
+  `;
+  document.getElementById("disclaimer-note").textContent = mn.disclaimer;
+  document.dispatchEvent(new CustomEvent("motion:scan"));
+
+})().catch((err) => {
+  console.error("[00_verdict] 載入失敗", err);
+  document.querySelector(".wrap").insertAdjacentHTML(
+    "afterbegin",
+    `<div style="background:#fde8e8;border:1px solid #e34948;color:#7a1f1f;padding:10px 14px;border-radius:8px;margin-bottom:14px">頁面資料載入失敗：${err && err.message ? err.message : err}</div>`
+  );
+});
+</script>
+<script src="../_shared/reader.js"></script>
+</body>
+</html>

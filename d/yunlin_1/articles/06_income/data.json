@@ -1,0 +1,594 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "斗六市"
+    ],
+    "city": "雲林縣"
+  },
+  "villages": [
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "龍潭里",
+      "tax_units": 649,
+      "total_income": 810932,
+      "mean": 1250,
+      "median": 746,
+      "q1": 342,
+      "q3": 1656
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "保庄里",
+      "tax_units": 1992,
+      "total_income": 1668078,
+      "mean": 837,
+      "median": 589,
+      "q1": 277,
+      "q3": 1105
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "三平里",
+      "tax_units": 1836,
+      "total_income": 1650952,
+      "mean": 899,
+      "median": 585,
+      "q1": 276,
+      "q3": 1188
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "明德里",
+      "tax_units": 1357,
+      "total_income": 1170029,
+      "mean": 862,
+      "median": 582,
+      "q1": 285,
+      "q3": 1087
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "忠孝里",
+      "tax_units": 437,
+      "total_income": 384412,
+      "mean": 880,
+      "median": 580,
+      "q1": 273,
+      "q3": 1062
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "中和里",
+      "tax_units": 238,
+      "total_income": 194803,
+      "mean": 818,
+      "median": 579,
+      "q1": 239,
+      "q3": 1072
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "成功里",
+      "tax_units": 909,
+      "total_income": 792170,
+      "mean": 871,
+      "median": 574,
+      "q1": 270,
+      "q3": 1054
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "正心里",
+      "tax_units": 723,
+      "total_income": 735100,
+      "mean": 1017,
+      "median": 571,
+      "q1": 295,
+      "q3": 1122
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "太平里",
+      "tax_units": 261,
+      "total_income": 228228,
+      "mean": 874,
+      "median": 565,
+      "q1": 291,
+      "q3": 1076
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "鎮東里",
+      "tax_units": 863,
+      "total_income": 672414,
+      "mean": 779,
+      "median": 537,
+      "q1": 266,
+      "q3": 1018
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "崙峯里",
+      "tax_units": 853,
+      "total_income": 687962,
+      "mean": 807,
+      "median": 530,
+      "q1": 276,
+      "q3": 1046
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "嘉東里",
+      "tax_units": 543,
+      "total_income": 429521,
+      "mean": 791,
+      "median": 530,
+      "q1": 260,
+      "q3": 1068
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "文化里",
+      "tax_units": 827,
+      "total_income": 676957,
+      "mean": 819,
+      "median": 530,
+      "q1": 288,
+      "q3": 1050
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "溝埧里",
+      "tax_units": 244,
+      "total_income": 194302,
+      "mean": 796,
+      "median": 523,
+      "q1": 258,
+      "q3": 1074
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "鎮南里",
+      "tax_units": 1201,
+      "total_income": 924643,
+      "mean": 770,
+      "median": 514,
+      "q1": 268,
+      "q3": 946
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "長平里",
+      "tax_units": 629,
+      "total_income": 423227,
+      "mean": 673,
+      "median": 509,
+      "q1": 291,
+      "q3": 848
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "鎮西里",
+      "tax_units": 1217,
+      "total_income": 1026678,
+      "mean": 844,
+      "median": 507,
+      "q1": 255,
+      "q3": 1031
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "公正里",
+      "tax_units": 1060,
+      "total_income": 794007,
+      "mean": 749,
+      "median": 497,
+      "q1": 252,
+      "q3": 952
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "信義里",
+      "tax_units": 213,
+      "total_income": 194518,
+      "mean": 913,
+      "median": 494,
+      "q1": 248,
+      "q3": 997
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "公誠里",
+      "tax_units": 715,
+      "total_income": 556019,
+      "mean": 778,
+      "median": 487,
+      "q1": 263,
+      "q3": 972
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "久安里",
+      "tax_units": 767,
+      "total_income": 541600,
+      "mean": 706,
+      "median": 484,
+      "q1": 219,
+      "q3": 879
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "社口里",
+      "tax_units": 749,
+      "total_income": 553821,
+      "mean": 739,
+      "median": 476,
+      "q1": 240,
+      "q3": 933
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "鎮北里",
+      "tax_units": 930,
+      "total_income": 648116,
+      "mean": 697,
+      "median": 473,
+      "q1": 249,
+      "q3": 884
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "長安里",
+      "tax_units": 1105,
+      "total_income": 742441,
+      "mean": 672,
+      "median": 467,
+      "q1": 234,
+      "q3": 833
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "仁愛里",
+      "tax_units": 332,
+      "total_income": 275628,
+      "mean": 830,
+      "median": 466,
+      "q1": 226,
+      "q3": 852
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "林頭里",
+      "tax_units": 1327,
+      "total_income": 896721,
+      "mean": 676,
+      "median": 462,
+      "q1": 239,
+      "q3": 863
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "溪洲里",
+      "tax_units": 1013,
+      "total_income": 620199,
+      "mean": 612,
+      "median": 458,
+      "q1": 246,
+      "q3": 731
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "榴南里",
+      "tax_units": 753,
+      "total_income": 460608,
+      "mean": 612,
+      "median": 458,
+      "q1": 255,
+      "q3": 737
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "虎溪里",
+      "tax_units": 1068,
+      "total_income": 772763,
+      "mean": 724,
+      "median": 457,
+      "q1": 233,
+      "q3": 819
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "光興里",
+      "tax_units": 221,
+      "total_income": 159413,
+      "mean": 721,
+      "median": 439,
+      "q1": 235,
+      "q3": 777
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "四維里",
+      "tax_units": 185,
+      "total_income": 119584,
+      "mean": 646,
+      "median": 438,
+      "q1": 179,
+      "q3": 746
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "十三里",
+      "tax_units": 322,
+      "total_income": 211669,
+      "mean": 657,
+      "median": 438,
+      "q1": 235,
+      "q3": 783
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "八德里",
+      "tax_units": 1053,
+      "total_income": 680296,
+      "mean": 646,
+      "median": 436,
+      "q1": 236,
+      "q3": 801
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "梅林里",
+      "tax_units": 498,
+      "total_income": 343813,
+      "mean": 690,
+      "median": 435,
+      "q1": 233,
+      "q3": 772
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "榴中里",
+      "tax_units": 1465,
+      "total_income": 867719,
+      "mean": 592,
+      "median": 420,
+      "q1": 238,
+      "q3": 708
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "重光里",
+      "tax_units": 723,
+      "total_income": 438416,
+      "mean": 606,
+      "median": 407,
+      "q1": 207,
+      "q3": 681
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "江厝里",
+      "tax_units": 657,
+      "total_income": 368660,
+      "mean": 561,
+      "median": 397,
+      "q1": 191,
+      "q3": 683
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "榴北里",
+      "tax_units": 289,
+      "total_income": 141750,
+      "mean": 490,
+      "median": 386,
+      "q1": 212,
+      "q3": 638
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "湖山里",
+      "tax_units": 250,
+      "total_income": 140392,
+      "mean": 562,
+      "median": 383,
+      "q1": 200,
+      "q3": 714
+    },
+    {
+      "district": "斗六市",
+      "district_full": "雲林縣斗六市",
+      "name": "三光里",
+      "tax_units": 122,
+      "total_income": 73869,
+      "mean": 605,
+      "median": 381,
+      "q1": 186,
+      "q3": 808
+    }
+  ],
+  "district_stats": {
+    "斗六市": {
+      "n": 40,
+      "tax_units_sum": 30596,
+      "total_income_sum": 23272430,
+      "weighted_mean": 760.6,
+      "mean_of_median": 494.8,
+      "median_of_median": 485.5,
+      "q1_of_median": 438.8,
+      "q3_of_median": 531.8,
+      "mean_of_q1": 249.2,
+      "mean_of_q3": 926.6,
+      "n_raw_including_aggregates": 42,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 40,
+      "tax_units_sum": 30596,
+      "total_income_sum": 23272430,
+      "weighted_mean": 760.6,
+      "mean_of_median": 494.8,
+      "median_of_median": 485.5,
+      "q1_of_median": 438.8,
+      "q3_of_median": 531.8,
+      "mean_of_q1": 249.2,
+      "mean_of_q3": 926.6,
+      "n_raw_including_aggregates": 42,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 392,
+      "tax_units_sum": 148025,
+      "total_income_sum": 103076957,
+      "weighted_mean": 696.3,
+      "mean_of_median": 453.6,
+      "median_of_median": 445.5,
+      "q1_of_median": 409.8,
+      "q3_of_median": 490.2,
+      "mean_of_q1": 223.8,
+      "mean_of_q3": 833.3,
+      "n_raw_including_aggregates": 434,
+      "n_aggregate_rows_excluded": 42
+    },
+    "city_rest": {
+      "n": 352,
+      "tax_units_sum": 117429,
+      "total_income_sum": 79804527,
+      "weighted_mean": 679.6,
+      "mean_of_median": 449.0,
+      "median_of_median": 441.5,
+      "q1_of_median": 407.0,
+      "q3_of_median": 486.0,
+      "mean_of_q1": 220.9,
+      "mean_of_q3": 822.7,
+      "n_raw_including_aggregates": 392,
+      "n_aggregate_rows_excluded": 40
+    }
+  },
+  "ring_coverage": {
+    "斗六市": {
+      "n_minstat_areas": 869,
+      "total_pop": 108910,
+      "pop_in_ring10": 51067,
+      "coverage_pct": 46.9
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "斗六市": {
+        "total": 53580,
+        "農業": {
+          "n": 4445,
+          "pct": 8.3
+        },
+        "工業": {
+          "n": 22019,
+          "pct": 41.1
+        },
+        "服務業": {
+          "n": 27116,
+          "pct": 50.6
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 46.9%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_yunlin",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（雲林縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

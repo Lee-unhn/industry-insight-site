@@ -1,0 +1,140 @@
+# table: meta
+field,value
+meta.article_no,9
+meta.title,店面租金與不動產：實價登錄
+meta.data_date,2026-12-08
+meta.sale_data_date,2026-12-08
+meta.addr_points_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.season_note,內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 64.5% 落在民國 115 年
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,1000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.map_ring,3000
+meta.layer_short.ring5,1 公里圈
+meta.layer_short.ring10,2 公里圈（累計）
+meta.layer_short.dist_east,東區
+meta.layer_short.city,嘉義市全市
+meta.layer_tag_label.ring5,1 公里圈
+meta.layer_tag_label.ring10,2 公里圈
+meta.layer_tag_label.ring15,3 公里圈
+meta.layer_tag_label.dist_east,東區（圈外）
+meta.layer_tag_label.other,其他行政區
+meta.sparse_ring_layers,ring5; ring10
+layers.ring5,1 公里圈（單圈，店家分析核心圈）
+layers.ring10,2 公里圈（累計 1 公里＋2 公里，與篇①一致）
+layers.dist_east,東區（全區，鄉鎮市區欄直接篩選，不需地址落點）
+layers.city,嘉義市（全市，鄉鎮市區欄直接篩選，不需地址落點）
+rent_shop.ring5.n,0
+rent_shop.ring5.stats_available,false
+rent_shop.ring10.n,0
+rent_shop.ring10.stats_available,false
+rent_shop.dist_east.n,0
+rent_shop.dist_east.stats_available,false
+rent_shop.city.n,16
+rent_shop.city.stats_available,true
+rent_shop.city.n_valid_price,16
+rent_shop.city.per_ping.median,938.8
+rent_shop.city.per_ping.q1,662
+rent_shop.city.per_ping.q3,1633.1
+rent_shop.city.total.median,31000
+rent_shop.city.area_ping.median,40.77
+sale_shop.ring5.n,0
+sale_shop.ring5.stats_available,false
+sale_shop.ring10.n,0
+sale_shop.ring10.stats_available,false
+sale_shop.dist_east.n,0
+sale_shop.dist_east.stats_available,false
+sale_shop.city.n,11
+sale_shop.city.stats_available,true
+sale_shop.city.n_valid_price,11
+sale_shop.city.per_ping.median,305738.8
+sale_shop.city.per_ping.q1,253829.7
+sale_shop.city.per_ping.q3,376636.3
+sale_shop.city.total.median,23560000
+sale_shop.city.area_ping.median,37.61
+rent_residential.ring5.n,0
+rent_residential.ring5.stats_available,false
+rent_residential.ring10.n,0
+rent_residential.ring10.stats_available,false
+rent_residential.dist_east.n,0
+rent_residential.dist_east.stats_available,false
+rent_residential.city.n,502
+rent_residential.city.stats_available,true
+rent_residential.city.per_ping_median,565.3
+join_stats.rent_all.total_count,526
+join_stats.rent_all.matched_count,0
+join_stats.rent_all.unmatched_count,526
+join_stats.rent_all.join_rate_pct,0
+join_stats.rent_all.unmatched_pct,100
+join_stats.sale_all.total_count,850
+join_stats.sale_all.matched_count,0
+join_stats.sale_all.unmatched_count,850
+join_stats.sale_all.join_rate_pct,0
+join_stats.sale_all.unmatched_pct,100
+join_stats.rent_shop.total_count,16
+join_stats.rent_shop.matched_count,0
+join_stats.rent_shop.unmatched_count,16
+join_stats.rent_shop.join_rate_pct,0
+join_stats.rent_shop.unmatched_pct,100
+join_stats.sale_shop.total_count,11
+join_stats.sale_shop.matched_count,0
+join_stats.sale_shop.unmatched_count,11
+join_stats.sale_shop.join_rate_pct,0
+join_stats.sale_shop.unmatched_pct,100
+map_points,
+honest_notes,實價登錄門牌經模糊處理，租賃落點率約 0%，買賣約 0%; 1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數; 買賣店面以主要用途「商業用」近似，會漏掉住商用
+method_notes.scope,只含最新一季，單季揭露，不是累積資料
+method_notes.shop_criteria_rent,建物型態為「店面(店鋪)」
+method_notes.shop_criteria_sale,主要用途為「商業用」，買賣沒有乾淨的店面分類
+method_notes.residential_contrast_criteria,大樓、華廈、公寓、透天厝，不含店面、工廠、辦公
+method_notes.ping_conversion,1 坪＝3.305785 平方公尺
+method_notes.ping_m2_ratio,3.305785
+method_notes.rent_includes_parking_or_mgmt_fee,租金總額未拆分管理費，車位若有已含在總額內
+method_notes.join_method,沿用篇①的門牌落點方法
+method_notes.unmatched_note,未落點的案件仍計入東區與全市，只有1 公里圈、2 公里圈會排除
+method_notes.min_n_for_stats,5
+method_notes.map_grid_cell_m,100
+method_notes.map_privacy_note,地圖點位偏移到 100 公尺網格中心，不顯示門牌
+method_notes.data_version,2026-12-08
+
+# table: scatter_rent_shop
+per_ping,area_ping,layer_tag
+1626.4,19.66,other
+856.2,70.18,other
+446.3,29.14,other
+535.5,43.05,other
+2690.9,52.01,other
+2403.3,45.78,other
+704.1,56.74,other
+1874.4,13.34,other
+1447.9,27.62,other
+1652.9,69.58,other
+380.2,52.56,other
+340.5,88.46,other
+704.1,17.08,other
+757,29.09,other
+1299.2,38.48,other
+1021.5,16.17,other
+
+# table: scatter_sale_shop
+per_ping,area_ping,layer_tag
+296733.9,32.35,other
+218360.3,37.55,other
+262717.3,37.61,other
+244942.1,26.74,other
+359107.4,69.62,other
+364016.5,85.71,other
+1291038,27.5,other
+389256.2,89.92,other
+98195,239.93,other
+845081,21.06,other
+305738.8,313.99,other
+
+# table: provenance
+id,agency,dataset,year,url,licence
+realprice_rent_chiayi_city,內政部,內政部實價登錄（租賃，嘉義市，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+realprice_sale_chiayi_city,內政部,內政部實價登錄（買賣，嘉義市，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+addr_points_chiayi_city,嘉義市政府,嘉義市門牌位置,擷取 2026-12-08,https://data.gov.tw/dataset/179401,政府資料開放授權條款-第1版

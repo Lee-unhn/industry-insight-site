@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "article_no": 9,
+    "title": "店面租金與不動產：實價登錄",
+    "data_date": "2026-12-08",
+    "sale_data_date": "2026-12-08",
+    "addr_points_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "season_note": "內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 91.3% 落在民國 115 年",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 1000,
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "map_ring": 3000,
+    "layer_short": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈（累計）",
+      "dist_east": "朴子市",
+      "city": "嘉義縣"
+    },
+    "layer_tag_label": {
+      "ring5": "1 公里圈",
+      "ring10": "2 公里圈",
+      "ring15": "3 公里圈",
+      "dist_east": "朴子市（圈外）",
+      "other": "其他行政區"
+    },
+    "sparse_ring_layers": [
+      "ring5",
+      "ring10"
+    ]
+  },
+  "layers": {
+    "ring5": "1 公里圈（單圈，店家分析核心圈）",
+    "ring10": "2 公里圈（累計 1 公里＋2 公里，與篇①一致）",
+    "dist_east": "朴子市（全區，鄉鎮市區欄直接篩選，不需地址落點）",
+    "city": "嘉義縣（全縣，鄉鎮市區欄直接篩選，不需地址落點）"
+  },
+  "rent_shop": {
+    "ring5": {
+      "n": 0,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 0,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 0,
+      "stats_available": false
+    },
+    "city": {
+      "n": 5,
+      "stats_available": true,
+      "n_valid_price": 5,
+      "per_ping": {
+        "median": 849.6,
+        "q1": 806.6,
+        "q3": 1024.8
+      },
+      "total": {
+        "median": 17000.0
+      },
+      "area_ping": {
+        "median": 21.05
+      }
+    }
+  },
+  "sale_shop": {
+    "ring5": {
+      "n": 0,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 0,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 0,
+      "stats_available": false
+    },
+    "city": {
+      "n": 6,
+      "stats_available": true,
+      "n_valid_price": 6,
+      "per_ping": {
+        "median": 346742.1,
+        "q1": 204384.3,
+        "q3": 504090.1
+      },
+      "total": {
+        "median": 8300000.0
+      },
+      "area_ping": {
+        "median": 19.53
+      }
+    }
+  },
+  "rent_residential": {
+    "ring5": {
+      "n": 4,
+      "stats_available": false
+    },
+    "ring10": {
+      "n": 4,
+      "stats_available": false
+    },
+    "dist_east": {
+      "n": 42,
+      "stats_available": true,
+      "per_ping_median": 1185.1
+    },
+    "city": {
+      "n": 348,
+      "stats_available": true,
+      "per_ping_median": 697.5
+    }
+  },
+  "join_stats": {
+    "rent_all": {
+      "total_count": 362,
+      "matched_count": 307,
+      "unmatched_count": 55,
+      "join_rate_pct": 84.8,
+      "unmatched_pct": 15.2
+    },
+    "sale_all": {
+      "total_count": 1816,
+      "matched_count": 464,
+      "unmatched_count": 1352,
+      "join_rate_pct": 25.6,
+      "unmatched_pct": 74.4
+    },
+    "rent_shop": {
+      "total_count": 5,
+      "matched_count": 4,
+      "unmatched_count": 1,
+      "join_rate_pct": 80.0,
+      "unmatched_pct": 20.0
+    },
+    "sale_shop": {
+      "total_count": 6,
+      "matched_count": 6,
+      "unmatched_count": 0,
+      "join_rate_pct": 100.0,
+      "unmatched_pct": 0.0
+    }
+  },
+  "scatter_rent_shop": [
+    {
+      "per_ping": 806.6,
+      "area_ping": 21.05,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1034.7,
+      "area_ping": 15.92,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 849.6,
+      "area_ping": 53.84,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 1024.8,
+      "area_ping": 15.62,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 571.9,
+      "area_ping": 48.93,
+      "layer_tag": "other"
+    }
+  ],
+  "scatter_sale_shop": [
+    {
+      "per_ping": 326657.8,
+      "area_ping": 30.61,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 163626.4,
+      "area_ping": 18.33,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 4820932.1,
+      "area_ping": 8.11,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 141877.7,
+      "area_ping": 35.24,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 366826.4,
+      "area_ping": 20.72,
+      "layer_tag": "other"
+    },
+    {
+      "per_ping": 549844.6,
+      "area_ping": 16.37,
+      "layer_tag": "other"
+    }
+  ],
+  "map_points": [],
+  "honest_notes": [
+    "實價登錄門牌經模糊處理，租賃落點率約 84.8%，買賣約 25.6%",
+    "1 公里圈／2 公里圈層（租賃或買賣）樣本不足 5 筆，只列筆數",
+    "買賣店面以主要用途「商業用」近似，會漏掉住商用"
+  ],
+  "method_notes": {
+    "scope": "只含最新一季，單季揭露，不是累積資料",
+    "shop_criteria_rent": "建物型態為「店面(店鋪)」",
+    "shop_criteria_sale": "主要用途為「商業用」，買賣沒有乾淨的店面分類",
+    "residential_contrast_criteria": "大樓、華廈、公寓、透天厝，不含店面、工廠、辦公",
+    "ping_conversion": "1 坪＝3.305785 平方公尺",
+    "ping_m2_ratio": 3.305785,
+    "rent_includes_parking_or_mgmt_fee": "租金總額未拆分管理費，車位若有已含在總額內",
+    "join_method": "沿用篇①的門牌落點方法",
+    "unmatched_note": "未落點的案件仍計入朴子市與全縣，只有1 公里圈、2 公里圈會排除",
+    "min_n_for_stats": 5,
+    "map_grid_cell_m": 100.0,
+    "map_privacy_note": "地圖點位偏移到 100 公尺網格中心，不顯示門牌",
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "realprice_rent_chiayi_county",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（租賃，嘉義縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "realprice_sale_chiayi_county",
+      "agency": "內政部",
+      "dataset": "內政部實價登錄（買賣，嘉義縣，含店面判準）",
+      "year": "擷取 2026-12-08",
+      "url": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_chiayi_county",
+      "agency": "嘉義縣政府",
+      "dataset": "嘉義縣門牌位置",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/172873",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

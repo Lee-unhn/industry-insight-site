@@ -1,0 +1,1114 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "東區",
+      "西區"
+    ],
+    "city": "嘉義市"
+  },
+  "villages": [
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "長竹里",
+      "tax_units": 1100,
+      "total_income": 1262768,
+      "mean": 1148,
+      "median": 660,
+      "q1": 292,
+      "q3": 1271
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "文雅里",
+      "tax_units": 1454,
+      "total_income": 1641027,
+      "mean": 1129,
+      "median": 656,
+      "q1": 320,
+      "q3": 1353
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "東川里",
+      "tax_units": 643,
+      "total_income": 667321,
+      "mean": 1038,
+      "median": 624,
+      "q1": 253,
+      "q3": 1294
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "盧厝里",
+      "tax_units": 735,
+      "total_income": 760951,
+      "mean": 1035,
+      "median": 608,
+      "q1": 277,
+      "q3": 1264
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "短竹里",
+      "tax_units": 831,
+      "total_income": 841138,
+      "mean": 1012,
+      "median": 599,
+      "q1": 270,
+      "q3": 1187
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "王田里",
+      "tax_units": 863,
+      "total_income": 837712,
+      "mean": 971,
+      "median": 587,
+      "q1": 270,
+      "q3": 1095
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "中山里",
+      "tax_units": 669,
+      "total_income": 619952,
+      "mean": 927,
+      "median": 579,
+      "q1": 269,
+      "q3": 1096
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "興安里",
+      "tax_units": 1138,
+      "total_income": 906075,
+      "mean": 796,
+      "median": 568,
+      "q1": 262,
+      "q3": 1058
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "新店里",
+      "tax_units": 1521,
+      "total_income": 1418345,
+      "mean": 933,
+      "median": 566,
+      "q1": 274,
+      "q3": 1136
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "劉厝里",
+      "tax_units": 2399,
+      "total_income": 2099920,
+      "mean": 875,
+      "median": 566,
+      "q1": 271,
+      "q3": 1110
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "太平里",
+      "tax_units": 1553,
+      "total_income": 1389630,
+      "mean": 895,
+      "median": 564,
+      "q1": 270,
+      "q3": 1108
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "林森里",
+      "tax_units": 742,
+      "total_income": 685494,
+      "mean": 924,
+      "median": 562,
+      "q1": 282,
+      "q3": 1166
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "芳安里",
+      "tax_units": 689,
+      "total_income": 579964,
+      "mean": 842,
+      "median": 560,
+      "q1": 255,
+      "q3": 1049
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "番社里",
+      "tax_units": 446,
+      "total_income": 396763,
+      "mean": 890,
+      "median": 556,
+      "q1": 275,
+      "q3": 1028
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "育英里",
+      "tax_units": 538,
+      "total_income": 445296,
+      "mean": 828,
+      "median": 554,
+      "q1": 263,
+      "q3": 1023
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "自強里",
+      "tax_units": 504,
+      "total_income": 446512,
+      "mean": 886,
+      "median": 553,
+      "q1": 260,
+      "q3": 1118
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "國華里",
+      "tax_units": 459,
+      "total_income": 448223,
+      "mean": 977,
+      "median": 551,
+      "q1": 246,
+      "q3": 1119
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "荖藤里",
+      "tax_units": 1617,
+      "total_income": 1294563,
+      "mean": 801,
+      "median": 548,
+      "q1": 268,
+      "q3": 1037
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "光路里",
+      "tax_units": 1683,
+      "total_income": 1391816,
+      "mean": 827,
+      "median": 545,
+      "q1": 274,
+      "q3": 1012
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "北新里",
+      "tax_units": 362,
+      "total_income": 266836,
+      "mean": 737,
+      "median": 544,
+      "q1": 254,
+      "q3": 922
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "西平里",
+      "tax_units": 1108,
+      "total_income": 906574,
+      "mean": 818,
+      "median": 542,
+      "q1": 237,
+      "q3": 1031
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "頂庄里",
+      "tax_units": 748,
+      "total_income": 585970,
+      "mean": 783,
+      "median": 541,
+      "q1": 249,
+      "q3": 1043
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "東興里",
+      "tax_units": 612,
+      "total_income": 557406,
+      "mean": 911,
+      "median": 538,
+      "q1": 239,
+      "q3": 1107
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "福民里",
+      "tax_units": 1756,
+      "total_income": 1482795,
+      "mean": 844,
+      "median": 538,
+      "q1": 242,
+      "q3": 1085
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "鹿寮里",
+      "tax_units": 275,
+      "total_income": 209901,
+      "mean": 763,
+      "median": 535,
+      "q1": 243,
+      "q3": 877
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "致遠里",
+      "tax_units": 547,
+      "total_income": 439792,
+      "mean": 804,
+      "median": 534,
+      "q1": 244,
+      "q3": 1048
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "福安里",
+      "tax_units": 1470,
+      "total_income": 1178872,
+      "mean": 802,
+      "median": 532,
+      "q1": 266,
+      "q3": 1024
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "文化里",
+      "tax_units": 731,
+      "total_income": 599752,
+      "mean": 820,
+      "median": 528,
+      "q1": 218,
+      "q3": 1010
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "港坪里",
+      "tax_units": 1229,
+      "total_income": 988210,
+      "mean": 804,
+      "median": 528,
+      "q1": 253,
+      "q3": 1029
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "香湖里",
+      "tax_units": 224,
+      "total_income": 172205,
+      "mean": 769,
+      "median": 527,
+      "q1": 270,
+      "q3": 1005
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "仁義里",
+      "tax_units": 950,
+      "total_income": 742784,
+      "mean": 782,
+      "median": 525,
+      "q1": 262,
+      "q3": 960
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "圳頭里",
+      "tax_units": 1409,
+      "total_income": 1139320,
+      "mean": 809,
+      "median": 524,
+      "q1": 261,
+      "q3": 1027
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "後湖里",
+      "tax_units": 1155,
+      "total_income": 901593,
+      "mean": 781,
+      "median": 522,
+      "q1": 262,
+      "q3": 968
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "豐年里",
+      "tax_units": 361,
+      "total_income": 318274,
+      "mean": 882,
+      "median": 521,
+      "q1": 233,
+      "q3": 1104
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "保安里",
+      "tax_units": 1114,
+      "total_income": 796892,
+      "mean": 715,
+      "median": 515,
+      "q1": 231,
+      "q3": 924
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "保福里",
+      "tax_units": 1243,
+      "total_income": 937699,
+      "mean": 754,
+      "median": 511,
+      "q1": 236,
+      "q3": 961
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "中庄里",
+      "tax_units": 1032,
+      "total_income": 818505,
+      "mean": 793,
+      "median": 510,
+      "q1": 247,
+      "q3": 980
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "安業里",
+      "tax_units": 646,
+      "total_income": 456390,
+      "mean": 706,
+      "median": 506,
+      "q1": 231,
+      "q3": 898
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "書院里",
+      "tax_units": 602,
+      "total_income": 529208,
+      "mean": 879,
+      "median": 505,
+      "q1": 224,
+      "q3": 988
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "獅子里",
+      "tax_units": 860,
+      "total_income": 644372,
+      "mean": 749,
+      "median": 504,
+      "q1": 247,
+      "q3": 904
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "新開里",
+      "tax_units": 646,
+      "total_income": 508746,
+      "mean": 788,
+      "median": 502,
+      "q1": 219,
+      "q3": 1054
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "翠岱里",
+      "tax_units": 416,
+      "total_income": 317734,
+      "mean": 764,
+      "median": 500,
+      "q1": 239,
+      "q3": 994
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "下埤里",
+      "tax_units": 492,
+      "total_income": 327774,
+      "mean": 666,
+      "median": 499,
+      "q1": 250,
+      "q3": 848
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "新富里",
+      "tax_units": 478,
+      "total_income": 365678,
+      "mean": 765,
+      "median": 499,
+      "q1": 196,
+      "q3": 1015
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "保生里",
+      "tax_units": 1399,
+      "total_income": 1054795,
+      "mean": 754,
+      "median": 496,
+      "q1": 252,
+      "q3": 927
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "竹圍里",
+      "tax_units": 1447,
+      "total_income": 1092321,
+      "mean": 755,
+      "median": 495,
+      "q1": 228,
+      "q3": 944
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "頂寮里",
+      "tax_units": 773,
+      "total_income": 596506,
+      "mean": 772,
+      "median": 494,
+      "q1": 240,
+      "q3": 976
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "民族里",
+      "tax_units": 408,
+      "total_income": 301033,
+      "mean": 738,
+      "median": 492,
+      "q1": 208,
+      "q3": 936
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "過溝里",
+      "tax_units": 690,
+      "total_income": 592074,
+      "mean": 858,
+      "median": 490,
+      "q1": 245,
+      "q3": 1020
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "磚󼍕里",
+      "tax_units": 1163,
+      "total_income": 821355,
+      "mean": 706,
+      "median": 487,
+      "q1": 222,
+      "q3": 981
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "湖內里",
+      "tax_units": 1749,
+      "total_income": 1266540,
+      "mean": 724,
+      "median": 486,
+      "q1": 247,
+      "q3": 901
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "興村里",
+      "tax_units": 1303,
+      "total_income": 890053,
+      "mean": 683,
+      "median": 485,
+      "q1": 241,
+      "q3": 915
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "興南里",
+      "tax_units": 446,
+      "total_income": 349082,
+      "mean": 783,
+      "median": 485,
+      "q1": 235,
+      "q3": 956
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "導明里",
+      "tax_units": 430,
+      "total_income": 318364,
+      "mean": 740,
+      "median": 483,
+      "q1": 243,
+      "q3": 947
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "後庄里",
+      "tax_units": 1253,
+      "total_income": 893890,
+      "mean": 713,
+      "median": 482,
+      "q1": 218,
+      "q3": 935
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "車店里",
+      "tax_units": 1827,
+      "total_income": 1355810,
+      "mean": 742,
+      "median": 481,
+      "q1": 235,
+      "q3": 961
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "北榮里",
+      "tax_units": 701,
+      "total_income": 503222,
+      "mean": 718,
+      "median": 479,
+      "q1": 241,
+      "q3": 942
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "北湖里",
+      "tax_units": 937,
+      "total_income": 644853,
+      "mean": 688,
+      "median": 479,
+      "q1": 236,
+      "q3": 909
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "安寮里",
+      "tax_units": 876,
+      "total_income": 653131,
+      "mean": 746,
+      "median": 479,
+      "q1": 223,
+      "q3": 947
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "紅瓦里",
+      "tax_units": 468,
+      "total_income": 352454,
+      "mean": 753,
+      "median": 476,
+      "q1": 247,
+      "q3": 1003
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "大溪里",
+      "tax_units": 661,
+      "total_income": 454592,
+      "mean": 688,
+      "median": 474,
+      "q1": 242,
+      "q3": 910
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "美源里",
+      "tax_units": 1116,
+      "total_income": 894531,
+      "mean": 802,
+      "median": 472,
+      "q1": 236,
+      "q3": 974
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "培元里",
+      "tax_units": 489,
+      "total_income": 372981,
+      "mean": 763,
+      "median": 472,
+      "q1": 232,
+      "q3": 941
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "中央里",
+      "tax_units": 694,
+      "total_income": 570705,
+      "mean": 822,
+      "median": 470,
+      "q1": 215,
+      "q3": 926
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "頭港里",
+      "tax_units": 606,
+      "total_income": 429980,
+      "mean": 710,
+      "median": 469,
+      "q1": 220,
+      "q3": 885
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "芳草里",
+      "tax_units": 1068,
+      "total_income": 725913,
+      "mean": 680,
+      "median": 465,
+      "q1": 218,
+      "q3": 837
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "福全里",
+      "tax_units": 1393,
+      "total_income": 1013298,
+      "mean": 727,
+      "median": 465,
+      "q1": 230,
+      "q3": 910
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "北門里",
+      "tax_units": 634,
+      "total_income": 517737,
+      "mean": 817,
+      "median": 464,
+      "q1": 233,
+      "q3": 993
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "朝陽里",
+      "tax_units": 517,
+      "total_income": 363459,
+      "mean": 703,
+      "median": 464,
+      "q1": 212,
+      "q3": 892
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "新厝里",
+      "tax_units": 1267,
+      "total_income": 938402,
+      "mean": 741,
+      "median": 463,
+      "q1": 237,
+      "q3": 948
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "興仁里",
+      "tax_units": 1146,
+      "total_income": 790691,
+      "mean": 690,
+      "median": 463,
+      "q1": 219,
+      "q3": 884
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "西榮里",
+      "tax_units": 677,
+      "total_income": 498053,
+      "mean": 736,
+      "median": 462,
+      "q1": 220,
+      "q3": 948
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "義教里",
+      "tax_units": 858,
+      "total_income": 601057,
+      "mean": 701,
+      "median": 457,
+      "q1": 215,
+      "q3": 850
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "蘭潭里",
+      "tax_units": 793,
+      "total_income": 598228,
+      "mean": 754,
+      "median": 457,
+      "q1": 198,
+      "q3": 879
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "重興里",
+      "tax_units": 543,
+      "total_income": 381014,
+      "mean": 702,
+      "median": 456,
+      "q1": 223,
+      "q3": 847
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "竹村里",
+      "tax_units": 332,
+      "total_income": 201471,
+      "mean": 607,
+      "median": 451,
+      "q1": 239,
+      "q3": 781
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "新西里",
+      "tax_units": 533,
+      "total_income": 349036,
+      "mean": 655,
+      "median": 443,
+      "q1": 205,
+      "q3": 778
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "湖邊里",
+      "tax_units": 659,
+      "total_income": 461510,
+      "mean": 700,
+      "median": 436,
+      "q1": 227,
+      "q3": 876
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "後驛里",
+      "tax_units": 530,
+      "total_income": 337039,
+      "mean": 636,
+      "median": 436,
+      "q1": 223,
+      "q3": 820
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "慶安里",
+      "tax_units": 376,
+      "total_income": 237507,
+      "mean": 632,
+      "median": 436,
+      "q1": 226,
+      "q3": 797
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "垂楊里",
+      "tax_units": 531,
+      "total_income": 376695,
+      "mean": 709,
+      "median": 436,
+      "q1": 206,
+      "q3": 895
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "華南里",
+      "tax_units": 595,
+      "total_income": 411392,
+      "mean": 691,
+      "median": 433,
+      "q1": 231,
+      "q3": 821
+    },
+    {
+      "district": "西區",
+      "district_full": "嘉義市西區",
+      "name": "永和里",
+      "tax_units": 468,
+      "total_income": 299662,
+      "mean": 640,
+      "median": 429,
+      "q1": 182,
+      "q3": 861
+    },
+    {
+      "district": "東區",
+      "district_full": "嘉義市東區",
+      "name": "宣信里",
+      "tax_units": 327,
+      "total_income": 219912,
+      "mean": 673,
+      "median": 421,
+      "q1": 179,
+      "q3": 905
+    }
+  ],
+  "district_stats": {
+    "東區": {
+      "n": 39,
+      "tax_units_sum": 33770,
+      "total_income_sum": 28218692,
+      "weighted_mean": 835.6,
+      "mean_of_median": 523.2,
+      "median_of_median": 521.0,
+      "q1_of_median": 480.5,
+      "q3_of_median": 563.0,
+      "mean_of_q1": 244.6,
+      "mean_of_q3": 1020.6,
+      "n_raw_including_aggregates": 41,
+      "n_aggregate_rows_excluded": 2
+    },
+    "西區": {
+      "n": 45,
+      "tax_units_sum": 38963,
+      "total_income_sum": 29838408,
+      "weighted_mean": 765.8,
+      "mean_of_median": 495.4,
+      "median_of_median": 495.0,
+      "q1_of_median": 469.0,
+      "q3_of_median": 528.0,
+      "mean_of_q1": 237.7,
+      "mean_of_q3": 953.0,
+      "n_raw_including_aggregates": 47,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 84,
+      "tax_units_sum": 72733,
+      "total_income_sum": 58057100,
+      "weighted_mean": 798.2,
+      "mean_of_median": 508.3,
+      "median_of_median": 499.5,
+      "q1_of_median": 471.5,
+      "q3_of_median": 541.2,
+      "mean_of_q1": 240.9,
+      "mean_of_q3": 984.4,
+      "n_raw_including_aggregates": 88,
+      "n_aggregate_rows_excluded": 4
+    },
+    "city": {
+      "n": 84,
+      "tax_units_sum": 72733,
+      "total_income_sum": 58057100,
+      "weighted_mean": 798.2,
+      "mean_of_median": 508.3,
+      "median_of_median": 499.5,
+      "q1_of_median": 471.5,
+      "q3_of_median": 541.2,
+      "mean_of_q1": 240.9,
+      "mean_of_q3": 984.4,
+      "n_raw_including_aggregates": 90,
+      "n_aggregate_rows_excluded": 6
+    },
+    "city_rest": {
+      "n": 0,
+      "tax_units_sum": 0,
+      "total_income_sum": 0,
+      "weighted_mean": null,
+      "mean_of_median": null,
+      "median_of_median": null,
+      "q1_of_median": null,
+      "q3_of_median": null,
+      "mean_of_q1": null,
+      "mean_of_q3": null,
+      "n_raw_including_aggregates": 2,
+      "n_aggregate_rows_excluded": 2
+    }
+  },
+  "ring_coverage": {
+    "東區": {
+      "n_minstat_areas": 732,
+      "total_pop": 118916,
+      "pop_in_ring10": 38508,
+      "coverage_pct": 32.4
+    },
+    "西區": {
+      "n_minstat_areas": 773,
+      "total_pop": 143243,
+      "pop_in_ring10": 47691,
+      "coverage_pct": 33.3
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "東區": {
+        "total": 49874,
+        "農業": {
+          "n": 1863,
+          "pct": 3.7
+        },
+        "工業": {
+          "n": 10741,
+          "pct": 21.5
+        },
+        "服務業": {
+          "n": 37270,
+          "pct": 74.7
+        }
+      },
+      "西區": {
+        "total": 61768,
+        "農業": {
+          "n": 2216,
+          "pct": 3.6
+        },
+        "工業": {
+          "n": 16325,
+          "pct": 26.4
+        },
+        "服務業": {
+          "n": 43227,
+          "pct": 70.0
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "2 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占2 個區人口 32.9%，所得是2 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_chiayi_city",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（嘉義市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

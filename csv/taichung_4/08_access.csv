@@ -1,0 +1,177 @@
+# table: meta
+field,value
+meta.article_no,8
+meta.title,到達人流：臺鐵、捷運、停車場、單車站
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.rings_used,1000; 2000; 3000
+meta.primary_ring,3000
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.district_id,taichung_4
+meta.district_name,臺中市西屯區西屯路商圈
+store_counts.single.1000,4178
+store_counts.single.2000,7889
+store_counts.single.3000,10159
+store_counts.cumulative.1000,4178
+store_counts.cumulative.2000,12067
+store_counts.cumulative.3000,22226
+tra.available,false
+tra.note,沿路網 3 公里內沒有臺鐵車站，列最近車站距離
+tra.nearest_station.station_code,3280
+tra.nearest_station.station_name,太原
+tra.nearest_station.straight_distance_m,5974.3
+tra.nearest_station.network_distance_m,6459.4
+tra.nearest_station.station_source,臺鐵車站基本資料集（data.gov.tw dataset 33425，臺鐵公司；擷取 2026-12-08，站碼 3280／站名 太原／gps=24.16449 120.69988）
+parking.available,true
+parking.data_date,2026-12-08
+parking.note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。
+parking.by_ring.single.1000.facility_count,30
+parking.by_ring.single.1000.spaces,439
+parking.by_ring.single.1000.moto_spaces,0
+parking.by_ring.single.2000.facility_count,82
+parking.by_ring.single.2000.spaces,4163
+parking.by_ring.single.2000.moto_spaces,0
+parking.by_ring.single.3000.facility_count,93
+parking.by_ring.single.3000.spaces,3243
+parking.by_ring.single.3000.moto_spaces,0
+parking.by_ring.cumulative.1000.facility_count,30
+parking.by_ring.cumulative.1000.spaces,439
+parking.by_ring.cumulative.1000.moto_spaces,0
+parking.by_ring.cumulative.2000.facility_count,112
+parking.by_ring.cumulative.2000.spaces,4602
+parking.by_ring.cumulative.2000.moto_spaces,0
+parking.by_ring.cumulative.3000.facility_count,205
+parking.by_ring.cumulative.3000.spaces,7845
+parking.by_ring.cumulative.3000.moto_spaces,0
+parking.density_per_1000_stores.facility.1000,7.18
+parking.density_per_1000_stores.facility.2000,9.28
+parking.density_per_1000_stores.facility.3000,9.22
+bike.available,false
+bike.note,無公開資料
+metro.available,true
+metro.data_date,2026-12-08
+metro.year,
+metro.station_count,96
+metro.note,只有出站人次，沒有進站人次
+bus.available,false
+bus.note,公車站牌座標需申請交通部 TDX 金鑰，無公開資料
+method_notes.tra_note,沿路網 3 公里內沒有臺鐵車站，不接進出站人數。
+method_notes.tra_partial_months,無
+method_notes.parking_note,各縣市停車場格位數定義不同，不跨縣市比較；不含私有停車場。
+method_notes.bike_note,單車站：無公開資料。
+method_notes.metro_note,只有出站人次。
+method_notes.bus_note,公車站牌：無公開資料。
+method_notes.isochrone_method,OpenStreetMap 道路網上的沿路距離，剔除機車不能走的快速道路與高架橋。
+method_notes.osm_attribution,底圖與範圍邊界沿用篇①，© OpenStreetMap contributors (ODbL)
+method_notes.data_version,2026-12-08
+honest_notes,無公開資料的項目：公車站牌、單車站。; 停車場只含公開資料列出的場站，不含私人停車場；捷運只有出站人次。; 最近臺鐵站 太原 在 3 公里之外，不列進出站人次。
+
+# table: meta.centers
+id,name,lat,lon
+center,西屯區西屯路商圈,24.1742838,120.6419766
+
+# table: metro.items
+name,ring,exits
+市政府站,2000,167740
+市政府站,2000,178733
+市政府站,2000,191847
+市政府站,2000,
+市政府站,2000,155179
+市政府站,2000,
+市政府站,2000,166648
+市政府站,2000,169972
+市政府站,2000,
+市政府站,2000,158297
+市政府站,2000,171024
+市政府站,2000,
+市政府站,2000,
+市政府站,2000,189808
+市政府站,2000,216832
+市政府站,2000,
+市政府站,2000,166516
+市政府站,2000,196656
+市政府站,2000,185430
+市政府站,2000,193449
+市政府站,2000,177493
+市政府站,2000,191982
+市政府站,2000,197335
+市政府站,2000,189928
+文心櫻花站,2000,52738
+文心櫻花站,2000,56250
+文心櫻花站,2000,61016
+文心櫻花站,2000,
+文心櫻花站,2000,52396
+文心櫻花站,2000,
+文心櫻花站,2000,58783
+文心櫻花站,2000,58949
+文心櫻花站,2000,
+文心櫻花站,2000,51546
+文心櫻花站,2000,55645
+文心櫻花站,2000,
+文心櫻花站,2000,
+文心櫻花站,2000,59722
+文心櫻花站,2000,65286
+文心櫻花站,2000,
+文心櫻花站,2000,51390
+文心櫻花站,2000,63727
+文心櫻花站,2000,61170
+文心櫻花站,2000,63539
+文心櫻花站,2000,56942
+文心櫻花站,2000,53966
+文心櫻花站,2000,55854
+文心櫻花站,2000,59815
+文華高中站,3000,63836
+文華高中站,3000,68477
+文華高中站,3000,78405
+文華高中站,3000,
+文華高中站,3000,58086
+文華高中站,3000,
+文華高中站,3000,67154
+文華高中站,3000,68419
+文華高中站,3000,
+文華高中站,3000,55570
+文華高中站,3000,61274
+文華高中站,3000,
+文華高中站,3000,
+文華高中站,3000,72384
+文華高中站,3000,82825
+文華高中站,3000,
+文華高中站,3000,53732
+文華高中站,3000,77300
+文華高中站,3000,71927
+文華高中站,3000,74837
+文華高中站,3000,67606
+文華高中站,3000,59970
+文華高中站,3000,64009
+文華高中站,3000,74723
+水安宮站,3000,83019
+水安宮站,3000,88591
+水安宮站,3000,95710
+水安宮站,3000,
+水安宮站,3000,83219
+水安宮站,3000,
+水安宮站,3000,91237
+水安宮站,3000,92923
+水安宮站,3000,
+水安宮站,3000,85293
+水安宮站,3000,91391
+水安宮站,3000,
+水安宮站,3000,
+水安宮站,3000,96388
+水安宮站,3000,104843
+水安宮站,3000,
+水安宮站,3000,84310
+水安宮站,3000,101387
+水安宮站,3000,96830
+水安宮站,3000,100208
+水安宮站,3000,89885
+水安宮站,3000,85918
+水安宮站,3000,92717
+水安宮站,3000,95001
+
+# table: provenance
+id,agency,dataset,year,url,licence
+tra_stations_meta,,臺鐵車站基本資料（全國）,擷取 2026-12-08,https://data.gov.tw/dataset/33425,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL

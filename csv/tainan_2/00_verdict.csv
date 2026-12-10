@@ -1,0 +1,158 @@
+# table: meta
+field,value
+meta.article_no,0
+meta.title,東區崇德路商圈開店數字總覽
+meta.data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.district_id,tainan_2
+meta.district_name,臺南市東區崇德路商圈
+meta.source_articles,01_outline; 02_industry; 03_survival; 04_scale; 05_population; 06_income; 07_campus; 08_access; 09_property; 10_spending; 11_footfall; 12_pricing
+meta.cohort_year_for_4yr_survival,2022
+meta.rings_used,1000; 2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_labels.store,1 公里圈
+meta.ring_labels.pop,2 公里圈
+meta.ring_labels.access,3 公里圈
+meta.cost_rate_year_roc,113
+meta.vat_year_roc,111
+summary,月營收 6.9～75.9 萬元，月淨利 0.4～6.9 萬元
+headline,16 個小類，另列 4 個大型業態（量販／百貨、建材量販、加油站、汽機車經銷）。小店餐飲月營收 21.0～46.1 萬元，月淨利 3.0～6.9 萬元。小店零售月營收 6.9～75.9 萬元，月淨利 0.4～5.2 萬元。
+scale_summary.revenue_multiple_threshold,3
+scale_summary.median_revenue_all_categories_ntd,401084.5
+scale_summary.revenue_threshold_ntd,1203253.5
+scale_summary.small_count,12
+scale_summary.large_count,4
+scale_summary.large_codes,471; 481; 482; 484
+scale_summary.large_names,綜合商品零售業; 建材零售業; 燃料及相關產品零售業; 汽機車及其零配件、用品零售業
+scale_summary.large_short_labels,量販／百貨; 建材量販; 加油站; 汽機車經銷
+reference_values.rent_per_ping_month,1229.8
+reference_values.area_ping_median,33.72
+reference_values.n,7
+reference_values.layer,1 公里圈內店面租賃（實價登錄）
+reference_values.layer_key,ring5
+reference_values.period,內政部實價登錄僅發布最新一季（單季揭露，非累積）；租賃日期 115/05/11～115/08/10；買賣交易日期 73.1% 落在民國 115 年
+reference_values.source,articles/09_property/data.json#rent_shop.ring5
+reference_values.ring_n.store,7
+reference_values.ring_n.pop,20
+reader_inputs.monthly_revenue.label,月營收
+reader_inputs.monthly_revenue.unit,元/月
+reader_inputs.monthly_revenue.description,讀者自己的月營收。沒填時頁面顯示同業全市每店月均營收（篇⑩，財政部營業稅銷售額 ÷ 稅籍店數）當參考值。
+reader_inputs.monthly_revenue.provenance_required,參考值必須附資料年度與出處（篇⑩ data.json 的來源）；讀者自填的值不需出處。
+reader_inputs.cost_rate.label,成本率
+reader_inputs.cost_rate.unit,%
+reader_inputs.cost_rate.description,（營業成本＋營業費用）÷ 營業收入，已含進貨、薪資、租金、折舊與其他營業支出， 租金不另外扣。頁面預帶經濟部統計處批發、零售及餐飲業經營實況調查各業別的數字，讀者可改。
+reader_inputs.cost_rate.provenance_required,預帶值必須附調查名稱、年度、表號與來源欄位（營業收入、營業支出）。
+reader_inputs.area_ping.label,店面坪數
+reader_inputs.area_ping.unit,坪
+reader_inputs.area_ping.description,讀者自己的店面坪數，只用來換算月租金參考（坪數 × 1 公里圈內店面每坪月租中位數），不參與月淨利計算（租金已含在成本率裡）。
+reader_inputs.area_ping.provenance_required,頁面另列1 公里圈內店面租賃面積中位數當參考值，附樣本數與實價登錄出處。
+reader_inputs.investment.label,初期投資
+reader_inputs.investment.unit,元
+reader_inputs.investment.description,讀者自己的裝潢、設備等初期投資。沒有公開統計，不預填、不預算；讀者填了才顯示「投資額 ÷ 月淨利＝N 個月」。
+reader_inputs.investment.provenance_required,讀者自填，不需出處。
+overview_signals.customer_base.resident_population_ring10,155667
+overview_signals.customer_base.resident_households_ring10,66045
+overview_signals.customer_base.resident_population_ring5,49675
+overview_signals.customer_base.fixed_population_total,
+overview_signals.customer_base.fixed_population_students,
+overview_signals.customer_base.fixed_population_faculty,
+overview_signals.customer_base.fixed_population_hospital,
+overview_signals.customer_base.fixed_to_resident_ring5_ratio_pct,
+overview_signals.competition.ring5_store_count,4982
+overview_signals.competition.ring5_density_per_km2,1916.5
+overview_signals.competition.city_density_per_km2,60.13
+overview_signals.competition.density_ratio_vs_city,31.9
+overview_signals.competition.restaurant_lq_5611.code,5611
+overview_signals.competition.restaurant_lq_5611.name,餐館
+overview_signals.competition.restaurant_lq_5611.lq,1.05
+overview_signals.competition.restaurant_lq_5611.label,接近全市平均
+overview_signals.competition.retail_lq_top.code,4869
+overview_signals.competition.retail_lq_top.name,其他零售攤販
+overview_signals.competition.retail_lq_top.lq,5.87
+overview_signals.competition.retail_lq_top.label,相對集中
+overview_signals.survival.cohort_year,2022
+overview_signals.survival.cohort_survival_ring5_pct,62.7
+overview_signals.survival.recent12_open,369
+overview_signals.survival.recent12_close,226
+overview_signals.survival.close_org_type_solo_pct,63.7
+overview_signals.access.tra_daily_avg_in_2026,25607.7
+overview_signals.access.parking_ring5_facility_count,
+overview_signals.access.parking_ring5_car_spaces,
+overview_signals.access.parking_ring5_moto_spaces,
+overview_signals.access.youbike_ring5_station_count,
+overview_signals.access.youbike_ring5_dock_count,
+overview_signals.rent.ref_layer_per_ping_median,1229.8
+overview_signals.rent.ref_layer_area_ping_median,33.72
+overview_signals.rent.ref_layer_n,7
+method_notes.revenue_source,財政部營業稅銷售額（民國 111 年，全市）÷ 稅籍店數 ÷ 12。餐飲另乘店家密度比。
+method_notes.cost_rate_source,經濟部經營實況調查（民國 113 年，全國）營業支出 ÷ 營業收入。支出已含租金與薪資。
+method_notes.net_profit_formula,月淨利＝月營收 ×（1－成本率）。試算器可改月營收與成本率。
+method_notes.rent_reference,"讀者填的坪數 × 1 公里圈內店面每坪月租中位數（1,229.8 元）。租金已含在成本率，不再從月淨利扣。"
+method_notes.investment,沒有公開統計，本頁不預填。填了才顯示投資額 ÷ 月淨利。
+method_notes.scale_source,全市每店月均超過小類中位數 3 倍的業態另列。分組不改任何數字。
+method_notes.disclaimer,同業數字是全市平均，成本率是全國調查平均。本站不對地點或業種下結論。
+method_notes.overlap_note,有 2 個商圈的範圍重疊，重疊處兩邊都計入。
+method_notes.overlap_districts,成大商圈：中心相距 2.0 公里; 中西區西門路商圈：中心相距 2.8 公里
+
+# table: categories
+code,name,group,industry_label,city_store_count,revenue,cost_rate,net_profit,revenue_by_location,net_profit_by_location,scale,scale_reason,scale_signals
+561,餐食業,餐飲,561餐食業,13371,"{""low"":210587,""mid"":210328,""high"":335868,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""5611"",""survey_name"":""餐館"",""year_roc"":""113"",""revenue_mn"":838746,""opex_mn"":704217,""cost_rate_pct"":84,""rent_share_pct"":6,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表5 餐飲業歷年營運收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795"",""applied_to"":""561"",""note"":""561 餐食業含餐館與餐食攤販，調查只有 5611 餐館，取餐館的成本率""}","{""low"":33694,""mid"":33652,""high"":53739}","{""major"":{""label"":""臨主要幹道"",""density_ratio"":1.52,""value"":319699},""mid"":{""label"":""臨次要道路"",""density_ratio"":1.38,""value"":290253},""minor"":{""label"":""巷弄"",""density_ratio"":0.43,""value"":90441}}","{""major"":51152,""mid"":46440,""minor"":14471}",small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.52}"
+562,外燴及團膳承包業,餐飲,562外燴及團膳承包業,308,"{""low"":210587,""mid"":460889,""high"":335868,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""5620"",""survey_name"":""外燴及團膳承包業"",""year_roc"":""113"",""revenue_mn"":65893,""opex_mn"":56081,""cost_rate_pct"":85.1,""rent_share_pct"":1.3,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表5 餐飲業歷年營運收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795"",""applied_to"":""562"",""note"":""""}","{""low"":31377,""mid"":68672,""high"":50044}","{""major"":{""label"":""臨主要幹道"",""density_ratio"":1.52,""value"":700551},""mid"":{""label"":""臨次要道路"",""density_ratio"":1.38,""value"":636027},""minor"":{""label"":""巷弄"",""density_ratio"":0.43,""value"":198182}}","{""major"":104382,""mid"":94768,""minor"":29529}",small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":1.15}"
+563,飲料業,餐飲,563飲料業,3982,"{""low"":210587,""mid"":210846,""high"":335868,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""5631"",""survey_name"":""飲料店"",""year_roc"":""113"",""revenue_mn"":133130,""opex_mn"":113920,""cost_rate_pct"":85.6,""rent_share_pct"":6.1,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表5 餐飲業歷年營運收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795"",""applied_to"":""563"",""note"":""""}","{""low"":30325,""mid"":30362,""high"":48365}","{""major"":{""label"":""臨主要幹道"",""density_ratio"":1.52,""value"":320486},""mid"":{""label"":""臨次要道路"",""density_ratio"":1.38,""value"":290967},""minor"":{""label"":""巷弄"",""density_ratio"":0.43,""value"":90664}}","{""major"":46150,""mid"":41899,""minor"":13056}",small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.53}"
+471,綜合商品零售業,零售,471綜合商品零售業,2814,"{""low"":329213,""mid"":2742114,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""471"",""survey_name"":""綜合商品零售業"",""year_roc"":""113"",""revenue_mn"":1543370,""opex_mn"":1476008,""cost_rate_pct"":95.6,""rent_share_pct"":1.7,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""471"",""note"":""""}","{""low"":14485,""mid"":120653,""high"":33392}",,,large,"全市每店月均銷售額 2,742,114 元，是全部 16 個小類中位數（401,084 元）的 6.8 倍，大於 3 倍分組門檻；471 綜合商品零售業涵蓋百貨公司、量販店、超市等大型業態。","{""revenue_multiple_vs_median"":6.84}"
+472,食品、飲料及菸草製品零售業,零售,472食品、飲料及菸草製品零售業,7969,"{""low"":329213,""mid"":338807,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""472"",""survey_name"":""食品飲料及菸草製品零售業"",""year_roc"":""113"",""revenue_mn"":292923,""opex_mn"":253976,""cost_rate_pct"":86.7,""rent_share_pct"":4.3,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""472"",""note"":""""}","{""low"":43785,""mid"":45061,""high"":100934}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.84}"
+473,布疋及服飾品零售業,零售,473布疋及服飾品零售業,2549,"{""low"":329213,""mid"":341280,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""473"",""survey_name"":""布疋及服飾品零售業"",""year_roc"":""113"",""revenue_mn"":352909,""opex_mn"":316153,""cost_rate_pct"":89.6,""rent_share_pct"":7.6,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""473"",""note"":""""}","{""low"":34238,""mid"":35493,""high"":78925}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.85}"
+474,家用器具及用品零售業,零售,474家用器具及用品零售業,4183,"{""low"":329213,""mid"":522463,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""474"",""survey_name"":""家用器具及用品零售業"",""year_roc"":""113"",""revenue_mn"":234258,""opex_mn"":212584,""cost_rate_pct"":90.7,""rent_share_pct"":5.8,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""474"",""note"":""""}","{""low"":30617,""mid"":48589,""high"":70578}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":1.3}"
+475,藥品、醫療用品及化粧品零售業,零售,475藥品、醫療用品及化粧品零售業,2281,"{""low"":329213,""mid"":329213,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""475"",""survey_name"":""藥品醫療用品及化粧品零售業"",""year_roc"":""113"",""revenue_mn"":213181,""opex_mn"":194754,""cost_rate_pct"":91.4,""rent_share_pct"":4.3,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""475"",""note"":""""}","{""low"":28312,""mid"":28312,""high"":65265}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.82}"
+476,文教育樂用品零售業,零售,476文教育樂用品零售業,1284,"{""low"":329213,""mid"":606112,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""476"",""survey_name"":""文教、育樂用品零售業"",""year_roc"":""113"",""revenue_mn"":86362,""opex_mn"":78983,""cost_rate_pct"":91.5,""rent_share_pct"":5.9,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""476"",""note"":""""}","{""low"":27983,""mid"":51520,""high"":64506}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":1.51}"
+481,建材零售業,零售,481建材零售業,828,"{""low"":329213,""mid"":686192,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""481"",""survey_name"":""建材零售業"",""year_roc"":""113"",""revenue_mn"":26328,""opex_mn"":23471,""cost_rate_pct"":89.1,""rent_share_pct"":3.8,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""481"",""note"":""""}","{""low"":35884,""mid"":74795,""high"":82720}",,,large,481 建材零售業的全市每店月均銷售額由大型建材量販與工程材料商拉高；未達 3 倍門檻， 屬人工分組（Owner 對商圈的實地觀察：核心商圈內少見中小型建材行）。,"{""revenue_multiple_vs_median"":1.71}"
+482,燃料及相關產品零售業,零售,482燃料及相關產品零售業,573,"{""low"":329213,""mid"":8091691,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""482"",""survey_name"":""燃料零售業"",""year_roc"":""113"",""revenue_mn"":267354,""opex_mn"":257014,""cost_rate_pct"":96.1,""rent_share_pct"":2.2,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""482"",""note"":""""}","{""low"":12839,""mid"":315576,""high"":29597}",,,large,"全市每店月均銷售額 8,091,691 元，是全部 16 個小類中位數（401,084 元）的 20.2 倍，大於 3 倍分組門檻；482 燃料及相關產品零售業以加油站為主，全市每店月均銷售額由大型加油站拉高。","{""revenue_multiple_vs_median"":20.17}"
+483,資訊及通訊設備零售業,零售,483資訊及通訊設備零售業,1003,"{""low"":329213,""mid"":758899,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""483"",""survey_name"":""資通訊及家電設備零售業"",""year_roc"":""113"",""revenue_mn"":282257,""opex_mn"":266496,""cost_rate_pct"":94.4,""rent_share_pct"":2.1,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""483"",""note"":""""}","{""low"":18436,""mid"":42498,""high"":42498}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":1.89}"
+484,汽機車及其零配件、用品零售業,零售,484汽機車及其零配件、用品零售業,2202,"{""low"":329213,""mid"":1736254,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""484"",""survey_name"":""汽機車及其零配件用品零售業"",""year_roc"":""113"",""revenue_mn"":911349,""opex_mn"":876268,""cost_rate_pct"":96.2,""rent_share_pct"":1.5,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""484"",""note"":""""}","{""low"":12510,""mid"":65978,""high"":28838}",,,large,"全市每店月均銷售額 1,736,254 元，是全部 16 個小類中位數（401,084 元）的 4.3 倍，大於 3 倍分組門檻；484 汽機車及其零配件、用品零售業的全市每店月均銷售額由大型汽車經銷商拉高。","{""revenue_multiple_vs_median"":4.33}"
+485,其他專賣零售業,零售,485其他專賣零售業,2731,"{""low"":329213,""mid"":220064,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""485"",""survey_name"":""其他專賣零售業"",""year_roc"":""113"",""revenue_mn"":76076,""opex_mn"":66733,""cost_rate_pct"":87.7,""rent_share_pct"":4.1,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""485"",""note"":""""}","{""low"":40493,""mid"":27068,""high"":93345}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.55}"
+486,零售攤販,零售,486零售攤販,313,"{""low"":329213,""mid"":68973,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""47-48"",""survey_name"":""零售業"",""year_roc"":""113"",""revenue_mn"":4854323,""opex_mn"":4561701,""cost_rate_pct"":94,""rent_share_pct"":2.8,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""486"",""note"":""調查表 9 沒有 486 零售攤販，取零售業合計的成本率""}","{""low"":19753,""mid"":4138,""high"":45534}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.17}"
+487,其他非店面零售業,零售,487其他非店面零售業,5670,"{""low"":329213,""mid"":180507,""high"":758899,""unit"":""元/月，全市同小類每店月均（P25／P75＝同大類各小類每店月均的分位）""}","{""survey_code"":""487"",""survey_name"":""其他非店面零售業"",""year_roc"":""113"",""revenue_mn"":567956,""opex_mn"":539262,""cost_rate_pct"":94.9,""rent_share_pct"":1.9,""fields"":""營業支出（含營業成本及費用）÷ 營業收入"",""table"":""表9 零售及餐飲業全年營業收支－按小類分"",""url"":""https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800"",""applied_to"":""487"",""note"":""""}","{""low"":16790,""mid"":9206,""high"":38704}",,,small,全市每店月均銷售額未達全部小類中位數的 3 倍,"{""revenue_multiple_vs_median"":0.45}"
+
+# table: cost_rates
+survey_code,survey_name,year_roc,revenue_mn,opex_mn,cost_rate_pct,rent_share_pct,fields,table,url
+5611,餐館,113,838746,704217,84,6,營業支出（含營業成本及費用）÷ 營業收入,表5 餐飲業歷年營運收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795
+5620,外燴及團膳承包業,113,65893,56081,85.1,1.3,營業支出（含營業成本及費用）÷ 營業收入,表5 餐飲業歷年營運收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795
+5631,飲料店,113,133130,113920,85.6,6.1,營業支出（含營業成本及費用）÷ 營業收入,表5 餐飲業歷年營運收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37795
+471,綜合商品零售業,113,1543370,1476008,95.6,1.7,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+472,食品飲料及菸草製品零售業,113,292923,253976,86.7,4.3,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+473,布疋及服飾品零售業,113,352909,316153,89.6,7.6,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+474,家用器具及用品零售業,113,234258,212584,90.7,5.8,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+475,藥品醫療用品及化粧品零售業,113,213181,194754,91.4,4.3,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+476,文教、育樂用品零售業,113,86362,78983,91.5,5.9,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+481,建材零售業,113,26328,23471,89.1,3.8,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+482,燃料零售業,113,267354,257014,96.1,2.2,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+483,資通訊及家電設備零售業,113,282257,266496,94.4,2.1,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+484,汽機車及其零配件用品零售業,113,911349,876268,96.2,1.5,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+485,其他專賣零售業,113,76076,66733,87.7,4.1,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+47-48,零售業,113,4854323,4561701,94,2.8,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+487,其他非店面零售業,113,567956,539262,94.9,1.9,營業支出（含營業成本及費用）÷ 營業收入,表9 零售及餐飲業全年營業收支－按小類分,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800
+
+# table: dimensions
+key,name,question,facts,articles,evidence
+footfall,人流,這裡人多不多？,"[""臺鐵臺南站日均進站 25,608 人次"",""3 公里圈景點日均遊客 17,118 人次"",""臨主要幹道店家密度比 1.52 倍""]","[""11_footfall"",""08_access""]","[{""label"":""臺鐵臺南站日均進站"",""value"":25607.7,""unit"":""人次/天"",""source"":""articles/11_footfall/data.json#composition.by_key.tra.avg_in""},{""label"":""觀光景點日均遊客"",""value"":17117.6,""unit"":""人次/天"",""source"":""articles/11_footfall/data.json#composition.by_key.tourism.in_ring_daily_avg""},{""label"":""臨主要幹道店家密度比"",""value"":1.52,""unit"":""倍"",""source"":""articles/11_footfall/data.json#streets.tiers.major.location_factor""}]"
+capture,位置差異,不同位置營收差多少？,"[""餐食業全市每店月均 210,328 元"",""臨主要幹道參考營收 319,699 元"",""1 公里圈每店可分到月預算 313,939 元""]","[""12_pricing""]","[{""label"":""餐食業全市每店月均"",""value"":210328,""unit"":""元/月"",""source"":""articles/12_pricing/data.json#location_revenue.peers（561）.per_store_monthly_ntd""},{""label"":""餐食業臨主要幹道參考營收"",""value"":319699,""unit"":""元/月"",""source"":""articles/12_pricing/data.json#location_revenue.peers（561）.by_location.major""},{""label"":""餐食業巷弄參考營收"",""value"":90441,""unit"":""元/月"",""source"":""articles/12_pricing/data.json#location_revenue.peers（561）.by_location.minor""},{""label"":""1 公里圈每店可分到月預算"",""value"":313939,""unit"":""元/月"",""source"":""articles/12_pricing/data.json#budget_pool.per_store_budget_monthly_ntd""}]"
+customer_segment,消費族群,附近是什麼人？,"[""2 公里圈居住人口 155,667 人"",""學生與員工：無公開資料""]","[""05_population""]","[{""label"":""2 公里圈居住人口"",""value"":155667,""unit"":""人"",""source"":""articles/05_population/data.json#rings.2000.area_weighted.population""}]"
+spending_power,消費能力,外食一個月花多少？,"[""2 公里圈村里平均所得 1042.9 千元/年"",""臺南市每人每月外食預算 4,070 元"",""每次外食預算 67～134 元""]","[""06_income"",""12_pricing""]","[{""label"":""2 公里圈村里平均所得"",""value"":1042.9,""unit"":""千元/年"",""source"":""articles/06_income/data.json#district_stats.ring10.weighted_mean""},{""label"":""全市村里平均所得"",""value"":833.1,""unit"":""千元/年"",""source"":""articles/06_income/data.json#district_stats.city.weighted_mean""},{""label"":""2 公里圈與全市的差距"",""value"":25.2,""unit"":""%"",""source"":""(ring10.weighted_mean ÷ city.weighted_mean − 1) × 100""},{""label"":""臺南市每人每月外食預算"",""value"":4070,""unit"":""元"",""source"":""articles/12_pricing/data.json#segments.tainan.per_person_monthly_dining_ntd""}]"
+access,交通,客人到得了嗎？,"[""臺鐵臺南站日均進站 25,608 人次"",""停車場：無公開資料"",""單車站：無公開資料""]","[""08_access""]","[{""label"":""臺鐵臺南站日均進站"",""value"":25607.7,""unit"":""人次/天"",""source"":""articles/08_access/data.json#tra.ytd.avg_in""}]"
+competition,產業競爭,同業多密、開多久？,"[""1 公里圈店家密度是全市的 31.9 倍"",""2022 年開店 4 年後存活 62.7%"",""餐館區位商數 1.05""]","[""02_industry"",""03_survival"",""04_scale""]","[{""label"":""1 公里圈密度是全市倍數"",""value"":31.9,""unit"":""倍"",""source"":""articles/01_outline/data.json#density.density_ratio_vs_city""},{""label"":""2022 年開店 4 年存活率"",""value"":62.7,""unit"":""%"",""source"":""articles/03_survival/data.json#cohort_survival.ring5（年份=2022）.rate_pct""},{""label"":""餐館區位商數"",""value"":1.05,""unit"":"""",""source"":""articles/02_industry/data.json#lq.restaurant（code=5611）.lq""}]"
+competitors,競品,附近同業是誰？,"[""餐館 1 公里圈 479 家"",""餐館最近同業 13 公尺"",""小吃／飲料店 1 公里圈 130 家""]","[""13_competitors""]",[]
+
+# table: provenance
+id,agency,dataset,year,url,licence
+vat_sales_cs,財政部,財政部營業稅銷售額（行業×10 縣市＋總計）,擷取 2026-12-08,https://www.fia.gov.tw/,政府資料開放授權條款-第1版
+moea_catering_survey,經濟部統計處,批發、零售及餐飲業經營實況調查（餐飲業部分）,民國 113 年,https://www.moea.gov.tw/Mns/dos/content/ContentLink.aspx?menu_id=9431,待查
+realprice_rent_tainan,內政部,內政部實價登錄（租賃，臺南市，含店面判準）,擷取 2026-12-08,https://plvr.land.moi.gov.tw/DownloadOpenData,政府資料開放授權條款-第1版
+segis_pop_tainan,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（臺南市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版
+osm_network,OpenStreetMap 貢獻者,OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）,,https://www.openstreetmap.org/copyright,ODbL
+hh_survey_region,行政院主計總處,主計總處家庭收支調查（平均每戶消費支出，按縣市）,擷取 2026-12-08,https://www.stat.gov.tw/,政府資料開放授權條款-第1版
+hh_survey_structure,行政院主計總處,主計總處家庭收支調查（消費支出結構占比，全國）,擷取 2026-12-08,https://www.stat.gov.tw/,政府資料開放授權條款-第1版
+dining_out_frequency,衛生福利部國民健康署,國民營養健康狀況變遷調查（106-109 年）成果報告 表3.9.1 國人每週外食次數,民國 106-109 年,https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629145208_2497642.pdf,政府機關公開發布之調查報告，僅引用統計數字並標明出處，不重製報告全文
+tra_stations_meta,,臺鐵車站基本資料（全國）,擷取 2026-12-08,https://data.gov.tw/dataset/33425,政府資料開放授權條款-第1版
+tra,國營臺灣鐵路股份有限公司,臺鐵每日各站點進出站人數,擷取 2026-12-08,https://data.gov.tw/dataset/8792,政府資料開放授權條款-第1版
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+moea_cost_structure,經濟部統計處,批發、零售及餐飲業經營實況調查 表9 零售及餐飲業全年營業收支－按小類分,民國 113 年,https://www.moea.gov.tw/Mns/DOS/content/wHandMenuFile.ashx?file_id=37800,引用統計數字並標明出處

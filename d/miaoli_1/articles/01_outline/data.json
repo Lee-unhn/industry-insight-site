@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "頭份市建國路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "miaoli_1",
+    "district_name": "苗栗縣頭份市建國路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "頭份市建國路商圈",
+        "lat": 24.6911492,
+        "lon": 120.9059006
+      }
+    ]
+  },
+  "join": {
+    "total_count": 31586,
+    "matched_count": 29550,
+    "unmatched_count": 2036,
+    "join_rate_pct": 93.6,
+    "unmatched_pct": 6.4
+  },
+  "ring_area_km2": {
+    "1000": 1.492502,
+    "2000": 6.462193,
+    "3000": 12.162579
+  },
+  "store_counts": {
+    "single": {
+      "1000": 1708,
+      "2000": 2855,
+      "3000": 1444
+    },
+    "cumulative": {
+      "1000": 1708,
+      "2000": 4563,
+      "3000": 6007
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 1708,
+        "restaurant": 345,
+        "retail": 472,
+        "restaurant_pct": 20.2,
+        "retail_pct": 27.6
+      },
+      "2000": {
+        "total": 2855,
+        "restaurant": 382,
+        "retail": 736,
+        "restaurant_pct": 13.4,
+        "retail_pct": 25.8
+      },
+      "3000": {
+        "total": 1444,
+        "restaurant": 127,
+        "retail": 321,
+        "restaurant_pct": 8.8,
+        "retail_pct": 22.2
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 1708,
+        "restaurant": 345,
+        "retail": 472,
+        "restaurant_pct": 20.2,
+        "retail_pct": 27.6
+      },
+      "2000": {
+        "total": 4563,
+        "restaurant": 727,
+        "retail": 1208,
+        "restaurant_pct": 15.9,
+        "retail_pct": 26.5
+      },
+      "3000": {
+        "total": 6007,
+        "restaurant": 854,
+        "retail": 1529,
+        "restaurant_pct": 14.2,
+        "retail_pct": 25.5
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 286
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 56
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 55
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 53
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 52
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 48
+    },
+    {
+      "code": "4332",
+      "name": "冷凍、空調及管道工程業",
+      "count": 45
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 37
+    },
+    {
+      "code": "9324",
+      "name": "遊戲場",
+      "count": 36
+    },
+    {
+      "code": "4331",
+      "name": "機電、電信及電路設備安裝業",
+      "count": 34
+    },
+    {
+      "code": "4340",
+      "name": "建物完工裝修工程業",
+      "count": 33
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 29
+    }
+  ],
+  "density": {
+    "ring5_store_count": 1708,
+    "ring5_area_km2": 1.492502,
+    "ring5_density_per_km2": 1144.4,
+    "city_store_count": 31586,
+    "city_area_km2": 1826.75,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 17.29,
+    "density_ratio_vs_city": 66.2
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 1708,
+      "公司": {
+        "count": 166,
+        "pct": 9.7
+      },
+      "有限公司": {
+        "count": 354,
+        "pct": 20.7
+      },
+      "獨資": {
+        "count": 1058,
+        "pct": 61.9
+      },
+      "其他": {
+        "count": 130,
+        "pct": 7.6
+      }
+    },
+    "2000": {
+      "total": 2855,
+      "公司": {
+        "count": 212,
+        "pct": 7.4
+      },
+      "有限公司": {
+        "count": 713,
+        "pct": 25.0
+      },
+      "獨資": {
+        "count": 1766,
+        "pct": 61.9
+      },
+      "其他": {
+        "count": 164,
+        "pct": 5.7
+      }
+    },
+    "3000": {
+      "total": 1444,
+      "公司": {
+        "count": 154,
+        "pct": 10.7
+      },
+      "有限公司": {
+        "count": 412,
+        "pct": 28.5
+      },
+      "獨資": {
+        "count": 801,
+        "pct": 55.5
+      },
+      "其他": {
+        "count": 77,
+        "pct": 5.3
+      }
+    }
+  },
+  "honest_notes": [
+    "全縣 31,586 家中有 2,036 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對苗栗縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 93.6,
+    "unmatched_pct": 6.4,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_miaoli",
+      "agency": "苗栗縣政府",
+      "dataset": "苗栗縣迄114年6月30日門牌點位維護系統門牌座標資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/174162",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

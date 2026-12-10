@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "article_no": 10,
+    "title": "消費金流：同業營收與居民消費",
+    "vat_sales_data_date": "2026-12-08",
+    "vat_sales_year_roc": "111",
+    "vat_sales_year_ce": 2022,
+    "hh_survey_region_data_date": "2026-12-08",
+    "hh_survey_structure_data_date": "2026-12-08",
+    "hh_survey_year": "2025",
+    "stores_geo_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "primary_ring": 2000,
+    "secondary_ring": 1000,
+    "rings_used": [
+      2000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "chiayi_city_1",
+    "district_name": "嘉義市東區民族路商圈",
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    }
+  },
+  "population_ref": {
+    "source_path": "articles/05_population/data.json",
+    "method": "面積加權法（每個最小統計區依與 2 公里圈交集面積 / 統計區總面積分配後加總）",
+    "households": 36476,
+    "population": 85637,
+    "data_date": "2026-12-08"
+  },
+  "method1_supply": {
+    "majors": {
+      "56": {
+        "label": "餐飲業",
+        "industry_label": "56餐飲業",
+        "city_sales_thousand": 9192159.0,
+        "city_sales_ntd": 9192159000.0,
+        "city_store_count": 3039,
+        "per_store_annual_ntd": 3024731.0,
+        "per_store_monthly_ntd": 252061.0
+      },
+      "47-48": {
+        "label": "零售業",
+        "industry_label": "47-48零售業",
+        "city_sales_thousand": 55089747.0,
+        "city_sales_ntd": 55089747000.0,
+        "city_store_count": 6045,
+        "per_store_annual_ntd": 9113275.0,
+        "per_store_monthly_ntd": 759440.0
+      }
+    },
+    "small_categories": {
+      "561": {
+        "code": "561",
+        "name": "餐食業",
+        "group": "餐飲",
+        "major2": "56",
+        "industry_label": "561餐食業",
+        "city_sales_thousand": 7368068.0,
+        "city_sales_ntd": 7368068000.0,
+        "city_store_count": 2372,
+        "per_store_annual_ntd": 3106268.0,
+        "per_store_monthly_ntd": 258856.0
+      },
+      "562": {
+        "code": "562",
+        "name": "外燴及團膳承包業",
+        "group": "餐飲",
+        "major2": "56",
+        "industry_label": "562外燴及團膳承包業",
+        "city_sales_thousand": 113245.0,
+        "city_sales_ntd": 113245000.0,
+        "city_store_count": 23,
+        "per_store_annual_ntd": 4923696.0,
+        "per_store_monthly_ntd": 410308.0
+      },
+      "563": {
+        "code": "563",
+        "name": "飲料業",
+        "group": "餐飲",
+        "major2": "56",
+        "industry_label": "563飲料業",
+        "city_sales_thousand": 1710845.0,
+        "city_sales_ntd": 1710845000.0,
+        "city_store_count": 644,
+        "per_store_annual_ntd": 2656592.0,
+        "per_store_monthly_ntd": 221383.0
+      },
+      "471": {
+        "code": "471",
+        "name": "綜合商品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "471綜合商品零售業",
+        "city_sales_thousand": 18900913.0,
+        "city_sales_ntd": 18900913000.0,
+        "city_store_count": 363,
+        "per_store_annual_ntd": 52068631.0,
+        "per_store_monthly_ntd": 4339053.0
+      },
+      "472": {
+        "code": "472",
+        "name": "食品、飲料及菸草製品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "472食品、飲料及菸草製品零售業",
+        "city_sales_thousand": 5414488.0,
+        "city_sales_ntd": 5414488000.0,
+        "city_store_count": 1500,
+        "per_store_annual_ntd": 3609659.0,
+        "per_store_monthly_ntd": 300805.0
+      },
+      "473": {
+        "code": "473",
+        "name": "布疋及服飾品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "473布疋及服飾品零售業",
+        "city_sales_thousand": 2248500.0,
+        "city_sales_ntd": 2248500000.0,
+        "city_store_count": 571,
+        "per_store_annual_ntd": 3937828.0,
+        "per_store_monthly_ntd": 328152.0
+      },
+      "474": {
+        "code": "474",
+        "name": "家用器具及用品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "474家用器具及用品零售業",
+        "city_sales_thousand": 4522150.0,
+        "city_sales_ntd": 4522150000.0,
+        "city_store_count": 672,
+        "per_store_annual_ntd": 6729390.0,
+        "per_store_monthly_ntd": 560782.0
+      },
+      "475": {
+        "code": "475",
+        "name": "藥品、醫療用品及化粧品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "475藥品、醫療用品及化粧品零售業",
+        "city_sales_thousand": 2096638.0,
+        "city_sales_ntd": 2096638000.0,
+        "city_store_count": 429,
+        "per_store_annual_ntd": 4887268.0,
+        "per_store_monthly_ntd": 407272.0
+      },
+      "476": {
+        "code": "476",
+        "name": "文教育樂用品零售業",
+        "group": "零售",
+        "major2": "47",
+        "industry_label": "476文教育樂用品零售業",
+        "city_sales_thousand": 926576.0,
+        "city_sales_ntd": 926576000.0,
+        "city_store_count": 259,
+        "per_store_annual_ntd": 3577514.0,
+        "per_store_monthly_ntd": 298126.0
+      },
+      "481": {
+        "code": "481",
+        "name": "建材零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "481建材零售業",
+        "city_sales_thousand": 2473652.0,
+        "city_sales_ntd": 2473652000.0,
+        "city_store_count": 157,
+        "per_store_annual_ntd": 15755745.0,
+        "per_store_monthly_ntd": 1312979.0
+      },
+      "482": {
+        "code": "482",
+        "name": "燃料及相關產品零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "482燃料及相關產品零售業",
+        "city_sales_thousand": 4438977.0,
+        "city_sales_ntd": 4438977000.0,
+        "city_store_count": 89,
+        "per_store_annual_ntd": 49876146.0,
+        "per_store_monthly_ntd": 4156346.0
+      },
+      "483": {
+        "code": "483",
+        "name": "資訊及通訊設備零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "483資訊及通訊設備零售業",
+        "city_sales_thousand": 2807016.0,
+        "city_sales_ntd": 2807016000.0,
+        "city_store_count": 184,
+        "per_store_annual_ntd": 15255522.0,
+        "per_store_monthly_ntd": 1271293.0
+      },
+      "484": {
+        "code": "484",
+        "name": "汽機車及其零配件、用品零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "484汽機車及其零配件、用品零售業",
+        "city_sales_thousand": 6829417.0,
+        "city_sales_ntd": 6829417000.0,
+        "city_store_count": 371,
+        "per_store_annual_ntd": 18408132.0,
+        "per_store_monthly_ntd": 1534011.0
+      },
+      "485": {
+        "code": "485",
+        "name": "其他專賣零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "485其他專賣零售業",
+        "city_sales_thousand": 1521556.0,
+        "city_sales_ntd": 1521556000.0,
+        "city_store_count": 455,
+        "per_store_annual_ntd": 3344079.0,
+        "per_store_monthly_ntd": 278673.0
+      },
+      "486": {
+        "code": "486",
+        "name": "零售攤販",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "486零售攤販",
+        "city_sales_thousand": 26616.0,
+        "city_sales_ntd": 26616000.0,
+        "city_store_count": 28,
+        "per_store_annual_ntd": 950571.0,
+        "per_store_monthly_ntd": 79214.0
+      },
+      "487": {
+        "code": "487",
+        "name": "其他非店面零售業",
+        "group": "零售",
+        "major2": "48",
+        "industry_label": "487其他非店面零售業",
+        "city_sales_thousand": 2883247.0,
+        "city_sales_ntd": 2883247000.0,
+        "city_store_count": 967,
+        "per_store_annual_ntd": 2981641.0,
+        "per_store_monthly_ntd": 248470.0
+      }
+    }
+  },
+  "method2_demand": {
+    "region_year": "2025",
+    "struct_year": "2025",
+    "hh_annual_total_ntd": 897095.0,
+    "restaurant_pct": 14.19,
+    "retail_categories": {
+      "食品飲料及菸草": {
+        "key": "食品飲料及菸草",
+        "column": "食品飲料及菸草-百分比",
+        "pct": 15.36
+      },
+      "衣著鞋襪類": {
+        "key": "衣著鞋襪類",
+        "column": "衣著鞋襪類-百分比",
+        "pct": 2.57
+      },
+      "家具設備及家務維護": {
+        "key": "家具設備及家務維護",
+        "column": "家具設備及家務維護-百分比",
+        "pct": 2.81
+      },
+      "休閒、運動、文化及教育": {
+        "key": "休閒、運動、文化及教育",
+        "column": "休閒、運動、文化及教育-百分比",
+        "pct": 6.63
+      }
+    },
+    "retail_pct_sum": 27.37,
+    "per_household_annual_restaurant_ntd": 127298.0,
+    "per_household_annual_retail_ntd": 245535.0,
+    "ring10_households": 36476,
+    "ring10_demand_pool_restaurant_annual_ntd": 4643313842.0,
+    "ring10_demand_pool_retail_annual_ntd": 8956131067.0,
+    "ring10_demand_pool_restaurant_monthly_ntd": 386942820.0,
+    "ring10_demand_pool_retail_monthly_ntd": 746344256.0
+  },
+  "revenue_bands": {
+    "餐飲": {
+      "items": [
+        {
+          "code": "561",
+          "name": "餐食業",
+          "industry_label": "561餐食業",
+          "city_store_count": 2372,
+          "per_store_monthly_ntd": 258856.0
+        },
+        {
+          "code": "562",
+          "name": "外燴及團膳承包業",
+          "industry_label": "562外燴及團膳承包業",
+          "city_store_count": 23,
+          "per_store_monthly_ntd": 410308.0
+        },
+        {
+          "code": "563",
+          "name": "飲料業",
+          "industry_label": "563飲料業",
+          "city_store_count": 644,
+          "per_store_monthly_ntd": 221383.0
+        }
+      ],
+      "n_small_categories": 3,
+      "p25_monthly_ntd": 240119.0,
+      "p75_monthly_ntd": 334582.0
+    },
+    "零售": {
+      "items": [
+        {
+          "code": "471",
+          "name": "綜合商品零售業",
+          "industry_label": "471綜合商品零售業",
+          "city_store_count": 363,
+          "per_store_monthly_ntd": 4339053.0
+        },
+        {
+          "code": "472",
+          "name": "食品、飲料及菸草製品零售業",
+          "industry_label": "472食品、飲料及菸草製品零售業",
+          "city_store_count": 1500,
+          "per_store_monthly_ntd": 300805.0
+        },
+        {
+          "code": "473",
+          "name": "布疋及服飾品零售業",
+          "industry_label": "473布疋及服飾品零售業",
+          "city_store_count": 571,
+          "per_store_monthly_ntd": 328152.0
+        },
+        {
+          "code": "474",
+          "name": "家用器具及用品零售業",
+          "industry_label": "474家用器具及用品零售業",
+          "city_store_count": 672,
+          "per_store_monthly_ntd": 560782.0
+        },
+        {
+          "code": "475",
+          "name": "藥品、醫療用品及化粧品零售業",
+          "industry_label": "475藥品、醫療用品及化粧品零售業",
+          "city_store_count": 429,
+          "per_store_monthly_ntd": 407272.0
+        },
+        {
+          "code": "476",
+          "name": "文教育樂用品零售業",
+          "industry_label": "476文教育樂用品零售業",
+          "city_store_count": 259,
+          "per_store_monthly_ntd": 298126.0
+        },
+        {
+          "code": "481",
+          "name": "建材零售業",
+          "industry_label": "481建材零售業",
+          "city_store_count": 157,
+          "per_store_monthly_ntd": 1312979.0
+        },
+        {
+          "code": "482",
+          "name": "燃料及相關產品零售業",
+          "industry_label": "482燃料及相關產品零售業",
+          "city_store_count": 89,
+          "per_store_monthly_ntd": 4156346.0
+        },
+        {
+          "code": "483",
+          "name": "資訊及通訊設備零售業",
+          "industry_label": "483資訊及通訊設備零售業",
+          "city_store_count": 184,
+          "per_store_monthly_ntd": 1271293.0
+        },
+        {
+          "code": "484",
+          "name": "汽機車及其零配件、用品零售業",
+          "industry_label": "484汽機車及其零配件、用品零售業",
+          "city_store_count": 371,
+          "per_store_monthly_ntd": 1534011.0
+        },
+        {
+          "code": "485",
+          "name": "其他專賣零售業",
+          "industry_label": "485其他專賣零售業",
+          "city_store_count": 455,
+          "per_store_monthly_ntd": 278673.0
+        },
+        {
+          "code": "486",
+          "name": "零售攤販",
+          "industry_label": "486零售攤販",
+          "city_store_count": 28,
+          "per_store_monthly_ntd": 79214.0
+        },
+        {
+          "code": "487",
+          "name": "其他非店面零售業",
+          "industry_label": "487其他非店面零售業",
+          "city_store_count": 967,
+          "per_store_monthly_ntd": 248470.0
+        }
+      ],
+      "n_small_categories": 13,
+      "p25_monthly_ntd": 298126.0,
+      "p75_monthly_ntd": 1312979.0
+    }
+  },
+  "honest_notes": [
+    "銷售額原檔未標單位，以千元判讀並與經濟部餐飲營收核對",
+    "財政部只公布到縣市，每店月均是全市平均，不是圈內實測",
+    "三份資料年份不同；「餐廳及住宿」含住宿，只能近似外食"
+  ],
+  "method_notes": {
+    "unit_basis": "原檔未標金額單位，以千元判讀，並對照經濟部全國餐飲營收",
+    "tax_basis": "銷售額一般視為未稅，本篇不做稅額調整",
+    "year_mismatch": "三份資料年份不同，銷售額、消費支出與店數不是同一年",
+    "granularity": "財政部只公布到縣市，沒有行政區或距離圈的數字",
+    "structure_caveat": "「餐廳及住宿」含住宿支出，官方未拆分，只能近似外食",
+    "mid_level_note": "銷售額只公布到行業小類，稅籍店家併回小類對齊",
+    "revenue_band_note": "月營收區間是同業平均，不是任何一家店的預測",
+    "retail_categories_note": "食品飲料及菸草、衣著鞋襪、家具設備及家務維護、休閒運動文化及教育",
+    "retail_categories_included": [
+      "食品飲料及菸草-百分比",
+      "衣著鞋襪類-百分比",
+      "家具設備及家務維護-百分比",
+      "休閒、運動、文化及教育-百分比"
+    ],
+    "retail_categories_excluded": [
+      "住宅服務水電瓦斯及其他燃料-百分比",
+      "醫療保健-百分比",
+      "交通及資通訊-百分比",
+      "保險及金融服務-百分比",
+      "其他-百分比"
+    ],
+    "ring_definition": "2 公里圈沿實際道路量，範圍含1 公里圈，不是環狀",
+    "primary_ring": 2000,
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "vat_sales_cs",
+      "agency": "財政部",
+      "dataset": "財政部營業稅銷售額（行業×10 縣市＋總計）",
+      "year": "擷取 2026-12-08",
+      "url": "https://www.fia.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "moea_catering_survey",
+      "agency": "經濟部統計處",
+      "dataset": "批發、零售及餐飲業經營實況調查（餐飲業部分）",
+      "year": "擷取 2026-12-08",
+      "url": "https://www.moea.gov.tw/Mns/dos/content/ContentLink.aspx?menu_id=9431",
+      "licence": "待查"
+    },
+    {
+      "id": "hh_survey_region",
+      "agency": "行政院主計總處",
+      "dataset": "主計總處家庭收支調查（平均每戶消費支出，按縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://www.stat.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "hh_survey_structure",
+      "agency": "行政院主計總處",
+      "dataset": "主計總處家庭收支調查（消費支出結構占比，全國）",
+      "year": "擷取 2026-12-08",
+      "url": "https://www.stat.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_chiayi_city",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（嘉義市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

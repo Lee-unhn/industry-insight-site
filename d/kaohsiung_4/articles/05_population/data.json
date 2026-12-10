@@ -1,0 +1,528 @@
+{
+  "meta": {
+    "article_no": 5,
+    "title": "居住人口結構：年齡、性別、戶數",
+    "data_date": "2026-12-08",
+    "census_period": "113Y12M",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "primary_ring": 2000,
+    "ring_roles": {
+      "store": 1000,
+      "pop": 2000,
+      "access": 3000
+    },
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "district_id": "kaohsiung_4",
+    "district_name": "高雄市鳳山區中山路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "鳳山區中山路商圈",
+        "lat": 22.6269078,
+        "lon": 120.3566962
+      }
+    ]
+  },
+  "ring_area_km2": {
+    "1000": 2.34,
+    "2000": 8.37,
+    "3000": 17.29
+  },
+  "rings": {
+    "1000": {
+      "area_weighted": {
+        "population": 38978,
+        "households": 17845,
+        "male": 19400,
+        "female": 19578,
+        "sex_ratio": 99.1,
+        "avg_household_size": 2.18,
+        "minstat_count": 279,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 4339,
+            "male": 2240,
+            "female": 2099,
+            "pct": 11.1
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 25574,
+            "male": 13008,
+            "female": 12566,
+            "pct": 65.6
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 9065,
+            "male": 4152,
+            "female": 4913,
+            "pct": 23.3
+          }
+        }
+      },
+      "centroid": {
+        "population": 38673,
+        "households": 17713,
+        "male": 19254,
+        "female": 19419,
+        "sex_ratio": 99.2,
+        "avg_household_size": 2.18,
+        "minstat_count": 239,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 4232,
+            "male": 2190,
+            "female": 2042,
+            "pct": 10.9
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 25347,
+            "male": 12906,
+            "female": 12441,
+            "pct": 65.5
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 9094,
+            "male": 4158,
+            "female": 4936,
+            "pct": 23.5
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 305,
+        "population_diff_pct": 0.8,
+        "households_diff": 132,
+        "households_diff_pct": 0.7
+      }
+    },
+    "2000": {
+      "area_weighted": {
+        "population": 140974,
+        "households": 61656,
+        "male": 68435,
+        "female": 72539,
+        "sex_ratio": 94.3,
+        "avg_household_size": 2.29,
+        "minstat_count": 810,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 15904,
+            "male": 8223,
+            "female": 7681,
+            "pct": 11.3
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 95119,
+            "male": 47138,
+            "female": 47981,
+            "pct": 67.5
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 29951,
+            "male": 13074,
+            "female": 16878,
+            "pct": 21.2
+          }
+        }
+      },
+      "centroid": {
+        "population": 137712,
+        "households": 60267,
+        "male": 66881,
+        "female": 70831,
+        "sex_ratio": 94.4,
+        "avg_household_size": 2.29,
+        "minstat_count": 723,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 15551,
+            "male": 8036,
+            "female": 7515,
+            "pct": 11.3
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 92898,
+            "male": 46010,
+            "female": 46888,
+            "pct": 67.5
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 29263,
+            "male": 12835,
+            "female": 16428,
+            "pct": 21.2
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 3262,
+        "population_diff_pct": 2.4,
+        "households_diff": 1389,
+        "households_diff_pct": 2.3
+      }
+    },
+    "3000": {
+      "area_weighted": {
+        "population": 284362,
+        "households": 122685,
+        "male": 137076,
+        "female": 147286,
+        "sex_ratio": 93.1,
+        "avg_household_size": 2.32,
+        "minstat_count": 1506,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 32474,
+            "male": 16789,
+            "female": 15686,
+            "pct": 11.4
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 193588,
+            "male": 94919,
+            "female": 98669,
+            "pct": 68.1
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 58300,
+            "male": 25369,
+            "female": 32931,
+            "pct": 20.5
+          }
+        }
+      },
+      "centroid": {
+        "population": 280558,
+        "households": 121004,
+        "male": 135326,
+        "female": 145232,
+        "sex_ratio": 93.2,
+        "avg_household_size": 2.32,
+        "minstat_count": 1371,
+        "age_bands": {
+          "age_0_14": {
+            "label": "0-14 歲",
+            "count": 32059,
+            "male": 16568,
+            "female": 15491,
+            "pct": 11.4
+          },
+          "age_15_64": {
+            "label": "15-64 歲",
+            "count": 191087,
+            "male": 93688,
+            "female": 97399,
+            "pct": 68.1
+          },
+          "age_65_up": {
+            "label": "65 歲以上",
+            "count": 57412,
+            "male": 25070,
+            "female": 32342,
+            "pct": 20.5
+          }
+        }
+      },
+      "diff": {
+        "population_diff": 3804,
+        "population_diff_pct": 1.4,
+        "households_diff": 1681,
+        "households_diff_pct": 1.4
+      }
+    }
+  },
+  "districts": {
+    "city": {
+      "name": "高雄市全市",
+      "population": 2731122,
+      "households": 1174670,
+      "male": 1337056,
+      "female": 1394066,
+      "sex_ratio": 95.9,
+      "avg_household_size": 2.33,
+      "minstat_count": 17387,
+      "age_bands": {
+        "age_0_14": {
+          "label": "0-14 歲",
+          "count": 300277,
+          "male": 155402,
+          "female": 144875,
+          "pct": 11.0
+        },
+        "age_15_64": {
+          "label": "15-64 歲",
+          "count": 1886728,
+          "male": 939235,
+          "female": 947493,
+          "pct": 69.1
+        },
+        "age_65_up": {
+          "label": "65 歲以上",
+          "count": 544117,
+          "male": 242419,
+          "female": 301698,
+          "pct": 19.9
+        }
+      }
+    },
+    "town_64000120": {
+      "name": "鳳山區",
+      "population": 354880,
+      "households": 150744,
+      "male": 172057,
+      "female": 182823,
+      "sex_ratio": 94.1,
+      "avg_household_size": 2.35,
+      "minstat_count": 1809,
+      "age_bands": {
+        "age_0_14": {
+          "label": "0-14 歲",
+          "count": 42487,
+          "male": 21999,
+          "female": 20488,
+          "pct": 12.0
+        },
+        "age_15_64": {
+          "label": "15-64 歲",
+          "count": 246406,
+          "male": 121390,
+          "female": 125016,
+          "pct": 69.4
+        },
+        "age_65_up": {
+          "label": "65 歲以上",
+          "count": 65987,
+          "male": 28668,
+          "female": 37319,
+          "pct": 18.6
+        }
+      }
+    }
+  },
+  "age_pyramid": {
+    "granularity": "一級發布區（CODE1）",
+    "district_label": "鳳山區（涵蓋鳳山區的一級發布區聚合，非 2 公里圈）",
+    "note": "五歲年齡組資料只發布到一級發布區，無法對到距離圈幾何，退回涵蓋鳳山區的一級發布區聚合並標明（規格 #3 圖 E）",
+    "n_code1_areas": 998,
+    "bands": [
+      {
+        "label": "0-4",
+        "total": 11252,
+        "male": 5828,
+        "female": 5424
+      },
+      {
+        "label": "5-9",
+        "total": 15283,
+        "male": 7878,
+        "female": 7405
+      },
+      {
+        "label": "10-14",
+        "total": 15952,
+        "male": 8293,
+        "female": 7659
+      },
+      {
+        "label": "15-19",
+        "total": 15626,
+        "male": 8085,
+        "female": 7541
+      },
+      {
+        "label": "20-24",
+        "total": 18360,
+        "male": 9522,
+        "female": 8838
+      },
+      {
+        "label": "25-29",
+        "total": 22368,
+        "male": 11518,
+        "female": 10850
+      },
+      {
+        "label": "30-34",
+        "total": 23925,
+        "male": 12296,
+        "female": 11629
+      },
+      {
+        "label": "35-39",
+        "total": 24278,
+        "male": 12200,
+        "female": 12078
+      },
+      {
+        "label": "40-44",
+        "total": 30993,
+        "male": 15080,
+        "female": 15913
+      },
+      {
+        "label": "45-49",
+        "total": 31914,
+        "male": 15515,
+        "female": 16399
+      },
+      {
+        "label": "50-54",
+        "total": 27378,
+        "male": 13102,
+        "female": 14276
+      },
+      {
+        "label": "55-59",
+        "total": 26059,
+        "male": 12357,
+        "female": 13702
+      },
+      {
+        "label": "60-64",
+        "total": 25505,
+        "male": 11715,
+        "female": 13790
+      },
+      {
+        "label": "65-69",
+        "total": 24074,
+        "male": 10738,
+        "female": 13336
+      },
+      {
+        "label": "70-74",
+        "total": 20621,
+        "male": 9115,
+        "female": 11506
+      },
+      {
+        "label": "75-79",
+        "total": 10748,
+        "male": 4586,
+        "female": 6162
+      },
+      {
+        "label": "80-84",
+        "total": 6165,
+        "male": 2485,
+        "female": 3680
+      },
+      {
+        "label": "85-89",
+        "total": 2919,
+        "male": 1020,
+        "female": 1899
+      },
+      {
+        "label": "90-94",
+        "total": 1091,
+        "male": 506,
+        "female": 585
+      },
+      {
+        "label": "95-99",
+        "total": 318,
+        "male": 192,
+        "female": 126
+      },
+      {
+        "label": "100+",
+        "total": 51,
+        "male": 26,
+        "female": 25
+      }
+    ],
+    "total_population": 354880
+  },
+  "method_notes": {
+    "primary_ring": 2000,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "area_weighted_method": "依每個統計區落在圈內的面積比例，分配人口、戶數、性別與年齡",
+    "centroid_method": "統計區的代表點落在圈內，就整區算進該圈，不拆分",
+    "method_diff_note": "兩法人口差距：1 公里圈 +0.8%、2 公里圈 +2.4%、3 公里圈 +1.4%",
+    "household_data_caveat": "戶數取自同一份人口統計，另以人工抽樣交叉核對",
+    "age_pyramid_granularity": "一級發布區",
+    "age_pyramid_note": "五歲年齡組只發布到一級發布區，改用涵蓋鳳山區的一級發布區合計",
+    "district_prefix_map": {
+      "三民區": "A6405",
+      "仁武區": "A6417",
+      "前金區": "A6407",
+      "前鎮區": "A6409",
+      "大寮區": "A6414",
+      "小港區": "A6411",
+      "左營區": "A6403",
+      "新興區": "A6406",
+      "苓雅區": "A6408",
+      "鳥松區": "A6418",
+      "鳳山區": "A6412",
+      "鹽埕區": "A6401",
+      "鼓山區": "A6402"
+    },
+    "data_period": "113Y12M",
+    "data_version": "2026-12-08"
+  },
+  "honest_notes": [
+    "人口與戶數是統計估計，不是逐戶普查的計數。",
+    "面積加權法按交集面積拆分，質心落圈法整區算入或算出。",
+    "年齡金字塔只到一級發布區，改用涵蓋鳳山區的合計代表。"
+  ],
+  "provenance": [
+    {
+      "id": "segis_pop_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_age3_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區三段年齡組性別人口統計（最小統計區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18370",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_age5_kaohsiung",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區五歲年齡組性別人口統計（一級發布區）（高雄市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18369",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

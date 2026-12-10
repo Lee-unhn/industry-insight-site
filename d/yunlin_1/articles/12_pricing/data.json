@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "article_no": 12,
+    "title": "同業營收與位置差異",
+    "subtitle": "同業月營收、位置差異與居民外食預算",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "store_ring_label": "1 公里",
+    "pop_ring_label": "2 公里",
+    "density_ratio_label": "店家密度比",
+    "district_id": "yunlin_1",
+    "district_name": "雲林縣斗六市中山路商圈"
+  },
+  "segments": {
+    "pop_ring": 2000,
+    "residents_population": 50875,
+    "residents_households": 20294,
+    "household_size": 2.507,
+    "restaurant_pct": 14.19,
+    "structure_year": "2025",
+    "quintile_year": "2025",
+    "quintiles": [
+      {
+        "group": "最低所得組",
+        "household_annual_spending_ntd": 414894.0,
+        "household_monthly_dining_ntd": 4906.0,
+        "per_person_monthly_dining_ntd": 1957.0
+      },
+      {
+        "group": "次低所得組",
+        "household_annual_spending_ntd": 668118.0,
+        "household_monthly_dining_ntd": 7900.0,
+        "per_person_monthly_dining_ntd": 3151.0
+      },
+      {
+        "group": "中間所得組",
+        "household_annual_spending_ntd": 883399.0,
+        "household_monthly_dining_ntd": 10446.0,
+        "per_person_monthly_dining_ntd": 4167.0
+      },
+      {
+        "group": "次高所得組",
+        "household_annual_spending_ntd": 1111196.0,
+        "household_monthly_dining_ntd": 13140.0,
+        "per_person_monthly_dining_ntd": 5242.0
+      },
+      {
+        "group": "最高所得組",
+        "household_annual_spending_ntd": 1524378.0,
+        "household_monthly_dining_ntd": 18026.0,
+        "per_person_monthly_dining_ntd": 7191.0
+      }
+    ],
+    "tainan": {
+      "region_year": "2025",
+      "household_annual_spending_ntd": 652768.0,
+      "household_annual_dining_ntd": 92628.0,
+      "household_monthly_dining_ntd": 7719.0,
+      "per_person_monthly_dining_ntd": 3079.0
+    }
+  },
+  "dining_frequency": {
+    "row_used": {
+      "sex": "全體",
+      "age_group": "19歲以上",
+      "n": 6593
+    },
+    "buckets": [
+      {
+        "key": "none_pct",
+        "label": "皆無外食",
+        "pct": 11.4,
+        "weekly_lo": 0,
+        "weekly_hi": 0
+      },
+      {
+        "key": "lt7_pct",
+        "label": "每週未滿 7 次",
+        "pct": 20.6,
+        "weekly_lo": 0,
+        "weekly_hi": 7
+      },
+      {
+        "key": "w7_14_pct",
+        "label": "每週 7～未滿 14 次",
+        "pct": 34.8,
+        "weekly_lo": 7,
+        "weekly_hi": 14
+      },
+      {
+        "key": "w14_21_pct",
+        "label": "每週 14～未滿 21 次",
+        "pct": 27.2,
+        "weekly_lo": 14,
+        "weekly_hi": 21
+      },
+      {
+        "key": "ge21_pct",
+        "label": "每週 21 次以上",
+        "pct": 6.0,
+        "weekly_lo": 21,
+        "weekly_hi": null
+      }
+    ],
+    "by_age_all": [
+      {
+        "age_group": "7-12歲",
+        "n": 1744,
+        "none_pct": 0.7,
+        "lt7_pct": 10.8,
+        "w7_14_pct": 45.4,
+        "w14_21_pct": 36.7,
+        "ge21_pct": 6.4
+      },
+      {
+        "age_group": "13-15歲",
+        "n": 856,
+        "none_pct": 1.3,
+        "lt7_pct": 10.3,
+        "w7_14_pct": 42.0,
+        "w14_21_pct": 40.2,
+        "ge21_pct": 6.2
+      },
+      {
+        "age_group": "16-18歲",
+        "n": 761,
+        "none_pct": 1.4,
+        "lt7_pct": 10.2,
+        "w7_14_pct": 46.5,
+        "w14_21_pct": 38.0,
+        "ge21_pct": 3.9
+      },
+      {
+        "age_group": "19-44歲",
+        "n": 1760,
+        "none_pct": 2.7,
+        "lt7_pct": 13.6,
+        "w7_14_pct": 38.2,
+        "w14_21_pct": 37.6,
+        "ge21_pct": 7.9
+      },
+      {
+        "age_group": "45-64歲",
+        "n": 1842,
+        "none_pct": 9.7,
+        "lt7_pct": 26.3,
+        "w7_14_pct": 35.6,
+        "w14_21_pct": 23.2,
+        "ge21_pct": 5.2
+      },
+      {
+        "age_group": "65-74歲",
+        "n": 1934,
+        "none_pct": 31.3,
+        "lt7_pct": 29.7,
+        "w7_14_pct": 27.2,
+        "w14_21_pct": 9.1,
+        "ge21_pct": 2.7
+      },
+      {
+        "age_group": "75歲以上",
+        "n": 1057,
+        "none_pct": 45.0,
+        "lt7_pct": 22.8,
+        "w7_14_pct": 20.4,
+        "w14_21_pct": 8.0,
+        "ge21_pct": 3.8
+      },
+      {
+        "age_group": "7-18歲",
+        "n": 3361,
+        "none_pct": 1.0,
+        "lt7_pct": 10.5,
+        "w7_14_pct": 44.9,
+        "w14_21_pct": 38.0,
+        "ge21_pct": 5.6
+      },
+      {
+        "age_group": "19歲以上",
+        "n": 6593,
+        "none_pct": 11.4,
+        "lt7_pct": 20.6,
+        "w7_14_pct": 34.8,
+        "w14_21_pct": 27.2,
+        "ge21_pct": 6.0
+      }
+    ],
+    "modal_bucket": {
+      "key": "w7_14_pct",
+      "label": "每週 7～未滿 14 次",
+      "pct": 34.8,
+      "weekly_lo": 7,
+      "weekly_hi": 14,
+      "monthly_lo": 30.3,
+      "monthly_hi": 60.7
+    },
+    "per_occasion_budget": {
+      "tainan_avg": {
+        "low": 51.0,
+        "high": 102.0
+      },
+      "quintiles": {
+        "最低所得組": {
+          "low": 32.0,
+          "high": 65.0
+        },
+        "次低所得組": {
+          "low": 52.0,
+          "high": 104.0
+        },
+        "中間所得組": {
+          "low": 69.0,
+          "high": 138.0
+        },
+        "次高所得組": {
+          "low": 86.0,
+          "high": 173.0
+        },
+        "最高所得組": {
+          "low": 118.0,
+          "high": 237.0
+        }
+      }
+    },
+    "survey_years": "106-109",
+    "source": {
+      "agency": "衛生福利部國民健康署",
+      "dataset": "國民營養健康狀況變遷調查（106-109 年）成果報告 表3.9.1 國人每週外食次數",
+      "table": "表3.9.1 民國106-109年國人每週外食次數（n=9954，SUDAAN 加權）",
+      "url": "https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629145208_2497642.pdf",
+      "pdf_page": "172"
+    }
+  },
+  "anchors": [
+    {
+      "anchor_id": "doufu_jiangmantang_2025",
+      "category": "餐館",
+      "brand_or_sample": "豆府餐飲集團－姜滿堂（韓國正宗直火燒肉）",
+      "price_ntd": 600.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國（多集中北中部商場）",
+      "source_name": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "source_url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "source_page": "p.5 品牌定位布局（價格分佈金字塔圖）"
+    },
+    {
+      "anchor_id": "doufu_midtier_2025",
+      "category": "餐館",
+      "brand_or_sample": "豆府集團－精緻韓式料理／米其林泰式餐廳(帕泰家)價格帶",
+      "price_ntd": 550.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國",
+      "source_name": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "source_url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "source_page": "p.5 品牌定位布局（價格分佈金字塔圖）"
+    },
+    {
+      "anchor_id": "doufu_hotpot_2025",
+      "category": "火鍋",
+      "brand_or_sample": "豆府集團－北村豆腐家（韓式豆腐煲專門店）",
+      "price_ntd": 450.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國",
+      "source_name": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "source_url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "source_page": "p.5 品牌定位布局（價格分佈金字塔圖）"
+    },
+    {
+      "anchor_id": "doufu_setmeal_2025",
+      "category": "簡餐",
+      "brand_or_sample": "豆府集團－精緻韓式定食／日式拉麵專門店(樂麵屋)價格帶",
+      "price_ntd": 350.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國",
+      "source_name": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "source_url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "source_page": "p.5 品牌定位布局（價格分佈金字塔圖）"
+    },
+    {
+      "anchor_id": "doufu_entry_2025",
+      "category": "小吃",
+      "brand_or_sample": "豆府集團－韓式鍋物／五星麻辣味／百年越式河粉價格帶",
+      "price_ntd": 250.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國",
+      "source_name": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "source_url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "source_page": "p.5 品牌定位布局（價格分佈金字塔圖）"
+    },
+    {
+      "anchor_id": "hilai_haigang_2025",
+      "category": "其他",
+      "brand_or_sample": "漢來美食－漢來海港（吃到飽自助餐）",
+      "price_ntd": 960.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "高雄（漢來美食總部及主力門市所在地，屬南部）",
+      "source_name": "漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》",
+      "source_url": "https://news.cnyes.com/news/id/6007773",
+      "source_page": "全文（網頁新聞，無頁碼）"
+    },
+    {
+      "anchor_id": "hilai_daoyu_2025",
+      "category": "其他",
+      "brand_or_sample": "漢來美食－島語（升級版自助餐）",
+      "price_ntd": 1470.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "高雄",
+      "source_name": "漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》",
+      "source_url": "https://news.cnyes.com/news/id/6007773",
+      "source_page": "全文（網頁新聞，無頁碼）"
+    },
+    {
+      "anchor_id": "mwd_breakfast_2020",
+      "category": "速食",
+      "brand_or_sample": "麥味登（早餐店，品牌升級後）",
+      "price_ntd": 165.0,
+      "price_type": "客單價",
+      "year": 2020,
+      "region": "全國",
+      "source_name": "今周刊《賣早餐賣到拚上櫃！38歲的他如何靠「數位腦」讓麥味登客單價一舉翻倍》",
+      "source_url": "https://www.businesstoday.com.tw/article/category/183016/post/202010280005/",
+      "source_page": "全文（網頁報導，無頁碼）"
+    },
+    {
+      "anchor_id": "louisa_coffee_2021",
+      "category": "咖啡",
+      "brand_or_sample": "路易莎咖啡",
+      "price_ntd": 100.0,
+      "price_type": "客單價",
+      "year": 2021,
+      "region": "全國",
+      "source_name": "數位時代《一張圖看懂路易莎公開說明書，500分店數擊敗星巴克登冠，背後秘密是什麼？》",
+      "source_url": "https://www.bnext.com.tw/article/61113/louisa-cafe",
+      "source_page": "全文（網頁報導，無頁碼）"
+    },
+    {
+      "anchor_id": "ichef_case_shouzi_2025",
+      "category": "咖啡",
+      "brand_or_sample": "瘦子咖啡 Skinny Cafe（彰化，iCHEF客戶案例）",
+      "price_ntd": 247.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "彰化（中部，作跨區交叉參考）",
+      "source_name": "iCHEF 官方部落格《漲客單案例｜每月600元投資，客單價成長23%》",
+      "source_url": "https://blog.ichefpos.com/ichef-%E6%BC%B2%E5%AE%A2%E5%96%AE%E6%A1%88%E4%BE%8B%EF%BD%9C%E3%80%8C%E5%A6%82%E6%9E%9C%E8%83%BD%E8%B3%BA%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%88%91%E4%B9%9F%E6%83%B3%E5%B9%AB%E5%A4%A5%E4%BC%B4%E5%8A%A0/",
+      "source_page": "全文（網頁報導，無頁碼）"
+    },
+    {
+      "anchor_id": "tourism_diningout_2024",
+      "category": "其他",
+      "brand_or_sample": "來臺旅客（全體）旅館外餐飲支出",
+      "price_ntd": 1199.0,
+      "price_type": "每人平均消費",
+      "year": 2024,
+      "region": "全國（來臺旅客整體，非分區）",
+      "source_name": "交通部觀光署《中華民國113年來臺旅客消費及動向調查》摘要",
+      "source_url": "https://admin.taiwan.net.tw/fapi/AttFile?type=AttFile&id=38415",
+      "source_page": "第15頁"
+    },
+    {
+      "anchor_id": "wowprime_steak_2025",
+      "category": "餐館",
+      "brand_or_sample": "王品集團－西堤牛排／陶板屋 單人套餐",
+      "price_ntd": 698.0,
+      "price_type": "客單價",
+      "year": 2025,
+      "region": "全國",
+      "source_name": "中央社《王品因應成本提升 西堤、陶板屋套餐漲30元調幅4.5%》",
+      "source_url": "https://www.cna.com.tw/news/ahel/202502050205.aspx",
+      "source_page": "全文（網頁報導，無頁碼）"
+    }
+  ],
+  "location_revenue": {
+    "store_ring": 1000,
+    "overall_density_per_km2": 1134.8,
+    "tiers": [
+      {
+        "key": "major",
+        "label": "臨主要幹道",
+        "density_ratio": 0.93,
+        "store_count": 175,
+        "density_per_km2": 1058.4
+      },
+      {
+        "key": "mid",
+        "label": "臨次要道路",
+        "density_ratio": 1.8,
+        "store_count": 642,
+        "density_per_km2": 2041.0
+      },
+      {
+        "key": "minor",
+        "label": "巷弄",
+        "density_ratio": 0.71,
+        "store_count": 1860,
+        "density_per_km2": 806.8
+      }
+    ],
+    "peers": [
+      {
+        "code": "561",
+        "name": "餐食業",
+        "city_store_count": 2874,
+        "per_store_monthly_ntd": 171524.0,
+        "by_location": {
+          "major": 159517.0,
+          "mid": 308743.0,
+          "minor": 121782.0
+        }
+      },
+      {
+        "code": "562",
+        "name": "外燴及團膳承包業",
+        "city_store_count": 54,
+        "per_store_monthly_ntd": 434770.0,
+        "by_location": {
+          "major": 404336.0,
+          "mid": 782586.0,
+          "minor": 308687.0
+        }
+      },
+      {
+        "code": "563",
+        "name": "飲料業",
+        "city_store_count": 672,
+        "per_store_monthly_ntd": 194905.0,
+        "by_location": {
+          "major": 181262.0,
+          "mid": 350829.0,
+          "minor": 138383.0
+        }
+      }
+    ],
+    "vat_year_roc": "111",
+    "vat_year_ce": 2022
+  },
+  "budget_pool": {
+    "ring": 1000,
+    "households": 8549,
+    "population": 20540,
+    "household_annual_dining_ntd": 92628.0,
+    "pool_monthly_ntd": 65989731.0,
+    "restaurant_store_count": 537,
+    "per_store_budget_monthly_ntd": 122886.0,
+    "peer_per_store_monthly_ntd": 179837.0,
+    "budget_to_peer_pct": 68.3
+  },
+  "industry_profitability": {
+    "year_roc": "113",
+    "by_code": {
+      "56": {
+        "name": "餐飲業",
+        "revenue_mn": 1037770.0,
+        "opex_mn": 874218.0,
+        "cost_rate_pct": 84.2,
+        "operating_margin_pct": 15.8
+      },
+      "5611": {
+        "name": "餐館",
+        "revenue_mn": 838746.0,
+        "opex_mn": 704217.0,
+        "cost_rate_pct": 84.0,
+        "operating_margin_pct": 16.0
+      },
+      "5620": {
+        "name": "外燴及團膳承包業",
+        "revenue_mn": 65893.0,
+        "opex_mn": 56081.0,
+        "cost_rate_pct": 85.1,
+        "operating_margin_pct": 14.9
+      },
+      "5631": {
+        "name": "飲料店",
+        "revenue_mn": 133130.0,
+        "opex_mn": 113920.0,
+        "cost_rate_pct": 85.6,
+        "operating_margin_pct": 14.4
+      }
+    }
+  },
+  "stat_tiles": {
+    "peer_561": {
+      "value": 171524.0,
+      "unit": "元/月",
+      "label": "全縣餐食業每店月均營收",
+      "sub": "民國 111 年營業稅銷售額 ÷ 稅籍店數"
+    },
+    "location_spread": {
+      "value": 0.93,
+      "unit": "倍",
+      "label": "臨主要幹道店家密度比",
+      "sub": "巷弄 0.71 倍；1 公里三檔合計密度＝1"
+    },
+    "budget_per_store": {
+      "value": 122886.0,
+      "unit": "元/月",
+      "label": "1 公里居民餐飲預算÷圈內餐飲店數",
+      "sub": "同業每店月均 179,837 元，為其 68.3%"
+    },
+    "per_occasion": {
+      "value": 51.0,
+      "value_high": 102.0,
+      "unit": "元/次",
+      "label": "每次外食預算範圍（雲林縣平均）",
+      "sub": "每人每月 3,079 元 ÷ 每月 30.3～60.7 次"
+    }
+  },
+  "honest_notes": [
+    "店家密度比只描述店家分布，不是營收實測。",
+    "預算池只算圈內居民，不含學生、教職員、醫院員工與旅客。",
+    "客單價錨點是全國或其他縣市價格，不是本商圈價格。"
+  ],
+  "method_notes": {
+    "peer_revenue": "同業每店月均＝營業稅銷售額（民國 111 年，全縣）÷ 稅籍店數 ÷ 12。餐食業含餐館與攤販。",
+    "location_revenue": "各位置參考營收＝同業月均 × 店家密度比。密度比＝1 公里內該級道路兩側 50 公尺的店家密度 ÷ 三級合計密度。",
+    "budget_pool": "每店月預算＝1 公里居民戶數 × 雲林縣每戶年餐飲支出 ÷ 12 ÷ 圈內餐飲店數。",
+    "dining_frequency": "外食次數取自國民營養健康調查，取人數最多的區間（每週 7～未滿 14 次，34.8%），每月次數＝每週 × 52 ÷ 12。",
+    "per_person_budget": "每人每月外食預算＝每戶月餐飲支出 ÷ 2 公里平均每戶人數（2.507 人）。",
+    "anchors": "客單價錨點原樣列出品牌、價格、年度、地區與出處，不換算成本商圈客單價。",
+    "industry_profitability": "經濟部餐飲業經營實況調查（民國 113 年，全國），成本率＝營業支出 ÷ 營業收入。",
+    "ring_use": {
+      "2000": "客群人數（居民、戶數、平均每戶人數）",
+      "1000": "店家密度比、居民餐飲預算池、圈內餐飲店數"
+    },
+    "data_version": "2026-12-08"
+  },
+  "provenance": [
+    {
+      "id": "hh_survey_quintile",
+      "agency": "行政院主計總處",
+      "dataset": "主計總處家庭收支調查（戶數五等分位組之平均每戶消費支出）",
+      "year": "2025 年",
+      "url": "https://data.gov.tw/dataset/6565",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "hh_survey_structure",
+      "agency": "行政院主計總處",
+      "dataset": "主計總處家庭收支調查（消費支出結構占比，全國）",
+      "year": "2025 年",
+      "url": "https://www.stat.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "hh_survey_region",
+      "agency": "行政院主計總處",
+      "dataset": "主計總處家庭收支調查（平均每戶消費支出，按縣市）",
+      "year": "2025 年",
+      "url": "https://www.stat.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "dining_out_frequency",
+      "agency": "衛生福利部國民健康署",
+      "dataset": "國民營養健康狀況變遷調查（106-109 年）成果報告 表3.9.1 國人每週外食次數",
+      "year": "民國 106-109 年",
+      "url": "https://crc.sfaa.gov.tw/Uploadfile/StatiscsKnowledge/34_20220629145208_2497642.pdf",
+      "licence": "政府機關公開發布之調查報告，僅引用統計數字並標明出處，不重製報告全文"
+    },
+    {
+      "id": "moea_catering_survey",
+      "agency": "經濟部統計處",
+      "dataset": "批發、零售及餐飲業經營實況調查（餐飲業部分）",
+      "year": "民國 113 年",
+      "url": "https://www.moea.gov.tw/Mns/dos/content/ContentLink.aspx?menu_id=9431",
+      "licence": "待查"
+    },
+    {
+      "id": "vat_sales_cs",
+      "agency": "財政部",
+      "dataset": "財政部營業稅銷售額（行業×10 縣市＋總計）",
+      "year": "擷取 2026-12-08",
+      "url": "https://www.fia.gov.tw/",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    },
+    {
+      "id": "segis_pop_yunlin",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（雲林縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "豆府股份有限公司(2752) 法人說明會簡報 2025-11-26",
+      "dataset": "客單價錨點：豆府餐飲集團－姜滿堂（韓國正宗直火燒肉）",
+      "year": "2025",
+      "url": "https://mopsov.twse.com.tw/nas/STR/275220251126M001.pdf",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "漢來美食官方統計，轉引自鉅亨網報導《拚自助餐市占！漢來美食確定要開4家島語 客單價較海港高逾5成》",
+      "dataset": "客單價錨點：漢來美食－漢來海港（吃到飽自助餐）",
+      "year": "2025",
+      "url": "https://news.cnyes.com/news/id/6007773",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "今周刊《賣早餐賣到拚上櫃！38歲的他如何靠「數位腦」讓麥味登客單價一舉翻倍》",
+      "dataset": "客單價錨點：麥味登（早餐店，品牌升級後）",
+      "year": "2020",
+      "url": "https://www.businesstoday.com.tw/article/category/183016/post/202010280005/",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "數位時代《一張圖看懂路易莎公開說明書，500分店數擊敗星巴克登冠，背後秘密是什麼？》",
+      "dataset": "客單價錨點：路易莎咖啡",
+      "year": "2021",
+      "url": "https://www.bnext.com.tw/article/61113/louisa-cafe",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "iCHEF 官方部落格《漲客單案例｜每月600元投資，客單價成長23%》",
+      "dataset": "客單價錨點：瘦子咖啡 Skinny Cafe（彰化，iCHEF客戶案例）",
+      "year": "2025",
+      "url": "https://blog.ichefpos.com/ichef-%E6%BC%B2%E5%AE%A2%E5%96%AE%E6%A1%88%E4%BE%8B%EF%BD%9C%E3%80%8C%E5%A6%82%E6%9E%9C%E8%83%BD%E8%B3%BA%E6%9B%B4%E5%A4%9A%EF%BC%8C%E6%88%91%E4%B9%9F%E6%83%B3%E5%B9%AB%E5%A4%A5%E4%BC%B4%E5%8A%A0/",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "交通部觀光署《中華民國113年來臺旅客消費及動向調查》摘要",
+      "dataset": "客單價錨點：來臺旅客（全體）旅館外餐飲支出",
+      "year": "2024",
+      "url": "https://admin.taiwan.net.tw/fapi/AttFile?type=AttFile&id=38415",
+      "licence": "摘引數字並標明出處"
+    },
+    {
+      "id": "unit_price_anchors",
+      "agency": "中央社《王品因應成本提升 西堤、陶板屋套餐漲30元調幅4.5%》",
+      "dataset": "客單價錨點：王品集團－西堤牛排／陶板屋 單人套餐",
+      "year": "2025",
+      "url": "https://www.cna.com.tw/news/ahel/202502050205.aspx",
+      "licence": "摘引數字並標明出處"
+    }
+  ]
+}

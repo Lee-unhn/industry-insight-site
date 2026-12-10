@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "員林市中山路商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-09",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "changhua_1",
+    "district_name": "彰化縣員林市中山路商圈",
+    "centers": [
+      {
+        "id": "center",
+        "name": "員林市中山路商圈",
+        "lat": 23.9619344,
+        "lon": 120.5737884
+      }
+    ]
+  },
+  "join": {
+    "total_count": 81586,
+    "matched_count": 78729,
+    "unmatched_count": 2857,
+    "join_rate_pct": 96.5,
+    "unmatched_pct": 3.5
+  },
+  "ring_area_km2": {
+    "1000": 2.317857,
+    "2000": 7.884865,
+    "3000": 13.97982
+  },
+  "store_counts": {
+    "single": {
+      "1000": 3611,
+      "2000": 3417,
+      "3000": 1332
+    },
+    "cumulative": {
+      "1000": 3611,
+      "2000": 7028,
+      "3000": 8360
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 3611,
+        "restaurant": 768,
+        "retail": 1145,
+        "restaurant_pct": 21.3,
+        "retail_pct": 31.7
+      },
+      "2000": {
+        "total": 3417,
+        "restaurant": 283,
+        "retail": 850,
+        "restaurant_pct": 8.3,
+        "retail_pct": 24.9
+      },
+      "3000": {
+        "total": 1332,
+        "restaurant": 57,
+        "retail": 256,
+        "restaurant_pct": 4.3,
+        "retail_pct": 19.2
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 3611,
+        "restaurant": 768,
+        "retail": 1145,
+        "restaurant_pct": 21.3,
+        "retail_pct": 31.7
+      },
+      "2000": {
+        "total": 7028,
+        "restaurant": 1051,
+        "retail": 1995,
+        "restaurant_pct": 15.0,
+        "retail_pct": 28.4
+      },
+      "3000": {
+        "total": 8360,
+        "restaurant": 1108,
+        "retail": 2251,
+        "restaurant_pct": 13.3,
+        "retail_pct": 26.9
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 600
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 188
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 155
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 121
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 109
+    },
+    {
+      "code": "4751",
+      "name": "藥品及醫療用品零售業",
+      "count": 95
+    },
+    {
+      "code": "6499",
+      "name": "未分類其他金融服務業",
+      "count": 78
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 73
+    },
+    {
+      "code": "9324",
+      "name": "遊戲場",
+      "count": 73
+    },
+    {
+      "code": "9622",
+      "name": "美容美體業",
+      "count": 70
+    },
+    {
+      "code": "5241",
+      "name": "停車場",
+      "count": 56
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 53
+    }
+  ],
+  "density": {
+    "ring5_store_count": 3611,
+    "ring5_area_km2": 2.317857,
+    "ring5_density_per_km2": 1557.9,
+    "city_store_count": 81586,
+    "city_area_km2": 1244.55,
+    "city_area_source": "內政部國土測繪中心鄉鎮市區界線（TGOS，114 年 3 月版），依 TWD97 平面坐標計算各區面積加總",
+    "city_density_per_km2": 65.55,
+    "density_ratio_vs_city": 23.8
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 3611,
+      "公司": {
+        "count": 320,
+        "pct": 8.9
+      },
+      "有限公司": {
+        "count": 619,
+        "pct": 17.1
+      },
+      "獨資": {
+        "count": 2367,
+        "pct": 65.5
+      },
+      "其他": {
+        "count": 305,
+        "pct": 8.4
+      }
+    },
+    "2000": {
+      "total": 3417,
+      "公司": {
+        "count": 312,
+        "pct": 9.1
+      },
+      "有限公司": {
+        "count": 1040,
+        "pct": 30.4
+      },
+      "獨資": {
+        "count": 1822,
+        "pct": 53.3
+      },
+      "其他": {
+        "count": 243,
+        "pct": 7.1
+      }
+    },
+    "3000": {
+      "total": 1332,
+      "公司": {
+        "count": 165,
+        "pct": 12.4
+      },
+      "有限公司": {
+        "count": 416,
+        "pct": 31.2
+      },
+      "獨資": {
+        "count": 648,
+        "pct": 48.6
+      },
+      "其他": {
+        "count": 103,
+        "pct": 7.7
+      }
+    }
+  },
+  "honest_notes": [
+    "全縣 81,586 家中有 2,857 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 1,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對彰化縣門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 96.5,
+    "unmatched_pct": 3.5,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points_changhua",
+      "agency": "彰化縣政府",
+      "dataset": "彰化縣門牌點位資料",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/170727",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

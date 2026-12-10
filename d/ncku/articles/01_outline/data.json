@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "article_no": 1,
+    "title": "成大商圈輪廓：路網距離圈、店家總量與分布",
+    "data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "rings_used": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "ring_roles": {
+      "store": 1000,
+      "population": 2000,
+      "access": 3000
+    },
+    "district_id": "ncku",
+    "district_name": "成大商圈",
+    "centers": [
+      {
+        "id": "tra_rear",
+        "name": "台南火車站後站出口",
+        "lat": 22.9971,
+        "lon": 120.2135
+      },
+      {
+        "id": "ncku_gate",
+        "name": "成大光復校區正門",
+        "lat": 22.9976,
+        "lon": 120.2138
+      },
+      {
+        "id": "nckuh",
+        "name": "成大醫院正門",
+        "lat": 23.0019,
+        "lon": 120.2183
+      }
+    ]
+  },
+  "join": {
+    "total_count": 135816,
+    "matched_count": 126340,
+    "unmatched_count": 9476,
+    "join_rate_pct": 93.0,
+    "unmatched_pct": 7.0
+  },
+  "ring_area_km2": {
+    "1000": 2.696414,
+    "2000": 9.991832,
+    "3000": 21.040537
+  },
+  "store_counts": {
+    "single": {
+      "1000": 3332,
+      "2000": 11542,
+      "3000": 15488
+    },
+    "cumulative": {
+      "1000": 3332,
+      "2000": 14874,
+      "3000": 30362
+    }
+  },
+  "restaurant_retail": {
+    "industry_labels": {
+      "56": "餐飲業",
+      "47-48": "零售業"
+    },
+    "single": {
+      "1000": {
+        "total": 3332,
+        "restaurant": 653,
+        "retail": 971,
+        "restaurant_pct": 19.6,
+        "retail_pct": 29.1
+      },
+      "2000": {
+        "total": 11542,
+        "restaurant": 2165,
+        "retail": 3039,
+        "restaurant_pct": 18.8,
+        "retail_pct": 26.3
+      },
+      "3000": {
+        "total": 15488,
+        "restaurant": 2533,
+        "retail": 3941,
+        "restaurant_pct": 16.4,
+        "retail_pct": 25.4
+      }
+    },
+    "cumulative": {
+      "1000": {
+        "total": 3332,
+        "restaurant": 653,
+        "retail": 971,
+        "restaurant_pct": 19.6,
+        "retail_pct": 29.1
+      },
+      "2000": {
+        "total": 14874,
+        "restaurant": 2818,
+        "retail": 4010,
+        "restaurant_pct": 18.9,
+        "retail_pct": 27.0
+      },
+      "3000": {
+        "total": 30362,
+        "restaurant": 5351,
+        "retail": 7951,
+        "restaurant_pct": 17.6,
+        "retail_pct": 26.2
+      }
+    }
+  },
+  "top12_industry_mid_ring5": [
+    {
+      "code": "5611",
+      "name": "餐館",
+      "count": 450
+    },
+    {
+      "code": "5631",
+      "name": "飲料店",
+      "count": 171
+    },
+    {
+      "code": "4732",
+      "name": "服裝及其配件零售業",
+      "count": 160
+    },
+    {
+      "code": "4871",
+      "name": "電子購物及郵購業",
+      "count": 141
+    },
+    {
+      "code": "4729",
+      "name": "其他食品、飲料及菸草製品零售業",
+      "count": 110
+    },
+    {
+      "code": "9621",
+      "name": "美髮業",
+      "count": 105
+    },
+    {
+      "code": "6499",
+      "name": "未分類其他金融服務業",
+      "count": 99
+    },
+    {
+      "code": "4340",
+      "name": "建物完工裝修工程業",
+      "count": 66
+    },
+    {
+      "code": "6811",
+      "name": "不動產租售業",
+      "count": 64
+    },
+    {
+      "code": "4852",
+      "name": "其他全新商品零售業",
+      "count": 51
+    },
+    {
+      "code": "4331",
+      "name": "機電、電信及電路設備安裝業",
+      "count": 49
+    },
+    {
+      "code": "9690",
+      "name": "其他個人服務業",
+      "count": 48
+    }
+  ],
+  "density": {
+    "ring5_store_count": 3332,
+    "ring5_area_km2": 2.696414,
+    "ring5_density_per_km2": 1235.7,
+    "city_store_count": 135816,
+    "city_area_km2": 2192.0,
+    "city_area_source": "內政部地政司公告臺南市土地總面積（臺南市政府全球資訊網「市政概況」沿用）",
+    "city_density_per_km2": 61.96,
+    "density_ratio_vs_city": 19.9
+  },
+  "org_type_by_ring": {
+    "1000": {
+      "total": 3332,
+      "公司": {
+        "count": 328,
+        "pct": 9.8
+      },
+      "有限公司": {
+        "count": 758,
+        "pct": 22.7
+      },
+      "獨資": {
+        "count": 1983,
+        "pct": 59.5
+      },
+      "其他": {
+        "count": 263,
+        "pct": 7.9
+      }
+    },
+    "2000": {
+      "total": 11542,
+      "公司": {
+        "count": 1126,
+        "pct": 9.8
+      },
+      "有限公司": {
+        "count": 2733,
+        "pct": 23.7
+      },
+      "獨資": {
+        "count": 6947,
+        "pct": 60.2
+      },
+      "其他": {
+        "count": 736,
+        "pct": 6.4
+      }
+    },
+    "3000": {
+      "total": 15488,
+      "公司": {
+        "count": 1561,
+        "pct": 10.1
+      },
+      "有限公司": {
+        "count": 3853,
+        "pct": 24.9
+      },
+      "獨資": {
+        "count": 9182,
+        "pct": 59.3
+      },
+      "其他": {
+        "count": 892,
+        "pct": 5.8
+      }
+    }
+  },
+  "honest_notes": [
+    "全市 135,816 家中有 9,476 家地址比對不到，未計入地圖與依圈統計",
+    "密度網格只涵蓋 3 公里圈",
+    "公開頁不顯示逐店店名或點位"
+  ],
+  "method_notes": {
+    "isochrone_method": "在 OpenStreetMap 道路網上沿實際道路量距離，避開機車不能走的快速道路與高架橋",
+    "centers_count": 3,
+    "ring_use": {
+      "1000": "店家分析",
+      "2000": "居住人口",
+      "3000": "可及性參考"
+    },
+    "join_method": "稅籍營業地址對臺南市門牌坐標，依完整地址、去掉樓層、同一街道三級比對",
+    "join_rate_pct": 93.0,
+    "unmatched_pct": 7.0,
+    "unmatched_note": "未落點的店不進地圖，也不進依圈統計",
+    "data_version": "2026-12-08",
+    "osm_attribution": "© OpenStreetMap contributors (ODbL)"
+  },
+  "provenance": [
+    {
+      "id": "tax_reg",
+      "agency": "財政部財政資訊中心",
+      "dataset": "全國營業(稅籍)登記資料集",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/9400",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "addr_points",
+      "agency": "臺南市政府",
+      "dataset": "臺南市門牌坐標資料-僅供參考",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/120044",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "industry_codes",
+      "agency": "財政部",
+      "dataset": "稅務行業標準分類",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/28483",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "osm_network",
+      "agency": "OpenStreetMap 貢獻者",
+      "dataset": "OpenStreetMap 台南路網（OSMnx 抓取，距離圈計算用）",
+      "year": "",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    }
+  ]
+}

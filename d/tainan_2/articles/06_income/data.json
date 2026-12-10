@@ -1,0 +1,649 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "東區"
+    ],
+    "city": "臺南市"
+  },
+  "villages": [
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "裕聖里",
+      "tax_units": 2037,
+      "total_income": 3050365,
+      "mean": 1497,
+      "median": 862,
+      "q1": 384,
+      "q3": 1878
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "文聖里",
+      "tax_units": 1824,
+      "total_income": 2532372,
+      "mean": 1388,
+      "median": 807,
+      "q1": 359,
+      "q3": 1727
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "南聖里",
+      "tax_units": 990,
+      "total_income": 1350420,
+      "mean": 1364,
+      "median": 789,
+      "q1": 340,
+      "q3": 1581
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "龍山里",
+      "tax_units": 1969,
+      "total_income": 2950457,
+      "mean": 1498,
+      "median": 789,
+      "q1": 336,
+      "q3": 1734
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "關聖里",
+      "tax_units": 1809,
+      "total_income": 2639443,
+      "mean": 1459,
+      "median": 765,
+      "q1": 345,
+      "q3": 1745
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "大學里",
+      "tax_units": 422,
+      "total_income": 561942,
+      "mean": 1332,
+      "median": 761,
+      "q1": 316,
+      "q3": 1687
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "和平里",
+      "tax_units": 2014,
+      "total_income": 2337577,
+      "mean": 1161,
+      "median": 700,
+      "q1": 301,
+      "q3": 1397
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東光里",
+      "tax_units": 1814,
+      "total_income": 2452225,
+      "mean": 1352,
+      "median": 685,
+      "q1": 318,
+      "q3": 1497
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇明里",
+      "tax_units": 1529,
+      "total_income": 1766946,
+      "mean": 1156,
+      "median": 664,
+      "q1": 281,
+      "q3": 1376
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇成里",
+      "tax_units": 1034,
+      "total_income": 1063064,
+      "mean": 1028,
+      "median": 622,
+      "q1": 300,
+      "q3": 1219
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "自強里",
+      "tax_units": 2008,
+      "total_income": 2087325,
+      "mean": 1040,
+      "median": 606,
+      "q1": 292,
+      "q3": 1219
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇善里",
+      "tax_units": 1878,
+      "total_income": 1884761,
+      "mean": 1004,
+      "median": 593,
+      "q1": 274,
+      "q3": 1204
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "德光里",
+      "tax_units": 1509,
+      "total_income": 1545035,
+      "mean": 1024,
+      "median": 593,
+      "q1": 259,
+      "q3": 1203
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "中西里",
+      "tax_units": 1090,
+      "total_income": 1213373,
+      "mean": 1113,
+      "median": 588,
+      "q1": 264,
+      "q3": 1309
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "圍下里",
+      "tax_units": 657,
+      "total_income": 747035,
+      "mean": 1137,
+      "median": 588,
+      "q1": 234,
+      "q3": 1165
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "虎尾里",
+      "tax_units": 1889,
+      "total_income": 1961968,
+      "mean": 1039,
+      "median": 588,
+      "q1": 278,
+      "q3": 1282
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東明里",
+      "tax_units": 1062,
+      "total_income": 1072829,
+      "mean": 1010,
+      "median": 588,
+      "q1": 275,
+      "q3": 1141
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "小東里",
+      "tax_units": 1489,
+      "total_income": 1418884,
+      "mean": 953,
+      "median": 587,
+      "q1": 267,
+      "q3": 1131
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇德里",
+      "tax_units": 1675,
+      "total_income": 1581680,
+      "mean": 944,
+      "median": 580,
+      "q1": 282,
+      "q3": 1161
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "莊敬里",
+      "tax_units": 1347,
+      "total_income": 1401695,
+      "mean": 1041,
+      "median": 579,
+      "q1": 271,
+      "q3": 1220
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "富強里",
+      "tax_units": 1574,
+      "total_income": 1600092,
+      "mean": 1017,
+      "median": 579,
+      "q1": 280,
+      "q3": 1165
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "成大里",
+      "tax_units": 611,
+      "total_income": 557862,
+      "mean": 913,
+      "median": 562,
+      "q1": 258,
+      "q3": 1098
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "路東里",
+      "tax_units": 581,
+      "total_income": 535836,
+      "mean": 922,
+      "median": 560,
+      "q1": 255,
+      "q3": 1090
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇文里",
+      "tax_units": 2165,
+      "total_income": 1981659,
+      "mean": 915,
+      "median": 558,
+      "q1": 269,
+      "q3": 1154
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "新東里",
+      "tax_units": 878,
+      "total_income": 841387,
+      "mean": 958,
+      "median": 553,
+      "q1": 282,
+      "q3": 1160
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇學里",
+      "tax_units": 1025,
+      "total_income": 1035151,
+      "mean": 1010,
+      "median": 547,
+      "q1": 251,
+      "q3": 1165
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東智里",
+      "tax_units": 1101,
+      "total_income": 1066675,
+      "mean": 969,
+      "median": 547,
+      "q1": 276,
+      "q3": 1168
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "德高里",
+      "tax_units": 1161,
+      "total_income": 1060640,
+      "mean": 914,
+      "median": 544,
+      "q1": 275,
+      "q3": 1105
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "泉南里",
+      "tax_units": 1727,
+      "total_income": 1908713,
+      "mean": 1105,
+      "median": 539,
+      "q1": 251,
+      "q3": 1170
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "大智里",
+      "tax_units": 2333,
+      "total_income": 1930353,
+      "mean": 827,
+      "median": 535,
+      "q1": 267,
+      "q3": 1001
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "忠孝里",
+      "tax_units": 1451,
+      "total_income": 1295711,
+      "mean": 893,
+      "median": 517,
+      "q1": 246,
+      "q3": 1070
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東聖里",
+      "tax_units": 737,
+      "total_income": 554536,
+      "mean": 752,
+      "median": 513,
+      "q1": 253,
+      "q3": 934
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇信里",
+      "tax_units": 1303,
+      "total_income": 1102608,
+      "mean": 846,
+      "median": 511,
+      "q1": 236,
+      "q3": 1042
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東門里",
+      "tax_units": 617,
+      "total_income": 627427,
+      "mean": 1017,
+      "median": 502,
+      "q1": 228,
+      "q3": 1075
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "裕農里",
+      "tax_units": 1011,
+      "total_income": 857695,
+      "mean": 848,
+      "median": 491,
+      "q1": 218,
+      "q3": 988
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "復興里",
+      "tax_units": 1137,
+      "total_income": 957101,
+      "mean": 842,
+      "median": 490,
+      "q1": 229,
+      "q3": 1023
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "富裕里",
+      "tax_units": 742,
+      "total_income": 583292,
+      "mean": 786,
+      "median": 489,
+      "q1": 238,
+      "q3": 955
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "後甲里",
+      "tax_units": 905,
+      "total_income": 692715,
+      "mean": 765,
+      "median": 482,
+      "q1": 218,
+      "q3": 951
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "崇誨里",
+      "tax_units": 773,
+      "total_income": 590303,
+      "mean": 764,
+      "median": 465,
+      "q1": 196,
+      "q3": 958
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "東安里",
+      "tax_units": 394,
+      "total_income": 332530,
+      "mean": 844,
+      "median": 464,
+      "q1": 231,
+      "q3": 933
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "衛國里",
+      "tax_units": 478,
+      "total_income": 372492,
+      "mean": 779,
+      "median": 461,
+      "q1": 218,
+      "q3": 941
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "大福里",
+      "tax_units": 491,
+      "total_income": 339297,
+      "mean": 691,
+      "median": 450,
+      "q1": 232,
+      "q3": 834
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "仁和里",
+      "tax_units": 1549,
+      "total_income": 1052073,
+      "mean": 679,
+      "median": 447,
+      "q1": 222,
+      "q3": 849
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "大同里",
+      "tax_units": 904,
+      "total_income": 741214,
+      "mean": 820,
+      "median": 446,
+      "q1": 214,
+      "q3": 887
+    },
+    {
+      "district": "東區",
+      "district_full": "臺南市東區",
+      "name": "大德里",
+      "tax_units": 423,
+      "total_income": 285444,
+      "mean": 675,
+      "median": 419,
+      "q1": 207,
+      "q3": 773
+    }
+  ],
+  "district_stats": {
+    "東區": {
+      "n": 45,
+      "tax_units_sum": 56117,
+      "total_income_sum": 58522202,
+      "weighted_mean": 1042.9,
+      "mean_of_median": 577.9,
+      "median_of_median": 560.0,
+      "q1_of_median": 502.0,
+      "q3_of_median": 593.0,
+      "mean_of_q1": 267.2,
+      "mean_of_q3": 1185.9,
+      "n_raw_including_aggregates": 47,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 45,
+      "tax_units_sum": 56117,
+      "total_income_sum": 58522202,
+      "weighted_mean": 1042.9,
+      "mean_of_median": 577.9,
+      "median_of_median": 560.0,
+      "q1_of_median": 502.0,
+      "q3_of_median": 593.0,
+      "mean_of_q1": 267.2,
+      "mean_of_q3": 1185.9,
+      "n_raw_including_aggregates": 47,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 649,
+      "tax_units_sum": 514250,
+      "total_income_sum": 428423435,
+      "weighted_mean": 833.1,
+      "mean_of_median": 480.5,
+      "median_of_median": 464.0,
+      "q1_of_median": 423.0,
+      "q3_of_median": 511.0,
+      "mean_of_q1": 242.5,
+      "mean_of_q3": 899.5,
+      "n_raw_including_aggregates": 725,
+      "n_aggregate_rows_excluded": 76
+    },
+    "city_rest": {
+      "n": 604,
+      "tax_units_sum": 458133,
+      "total_income_sum": 369901233,
+      "weighted_mean": 807.4,
+      "mean_of_median": 473.2,
+      "median_of_median": 460.5,
+      "q1_of_median": 420.0,
+      "q3_of_median": 502.0,
+      "mean_of_q1": 240.7,
+      "mean_of_q3": 878.1,
+      "n_raw_including_aggregates": 678,
+      "n_aggregate_rows_excluded": 74
+    }
+  },
+  "ring_coverage": {
+    "東區": {
+      "n_minstat_areas": 1074,
+      "total_pop": 181851,
+      "pop_in_ring10": 145128,
+      "coverage_pct": 79.8
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "東區": {
+        "total": 79770,
+        "農業": {
+          "n": 957,
+          "pct": 1.2
+        },
+        "工業": {
+          "n": 26220,
+          "pct": 32.9
+        },
+        "服務業": {
+          "n": 52593,
+          "pct": 65.9
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 79.8%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_tainan",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（臺南市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}

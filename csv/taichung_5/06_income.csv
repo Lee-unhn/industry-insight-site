@@ -1,0 +1,134 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,豐原區
+meta.city,臺中市
+district_stats.豐原區.n,36
+district_stats.豐原區.tax_units_sum,48510
+district_stats.豐原區.total_income_sum,35237901
+district_stats.豐原區.weighted_mean,726.4
+district_stats.豐原區.mean_of_median,444.8
+district_stats.豐原區.median_of_median,447
+district_stats.豐原區.q1_of_median,419.2
+district_stats.豐原區.q3_of_median,465.2
+district_stats.豐原區.mean_of_q1,213.9
+district_stats.豐原區.mean_of_q3,878.9
+district_stats.豐原區.n_raw_including_aggregates,38
+district_stats.豐原區.n_aggregate_rows_excluded,2
+district_stats.ring10.n,36
+district_stats.ring10.tax_units_sum,48510
+district_stats.ring10.total_income_sum,35237901
+district_stats.ring10.weighted_mean,726.4
+district_stats.ring10.mean_of_median,444.8
+district_stats.ring10.median_of_median,447
+district_stats.ring10.q1_of_median,419.2
+district_stats.ring10.q3_of_median,465.2
+district_stats.ring10.mean_of_q1,213.9
+district_stats.ring10.mean_of_q3,878.9
+district_stats.ring10.n_raw_including_aggregates,38
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,625
+district_stats.city.tax_units_sum,840205
+district_stats.city.total_income_sum,695530343
+district_stats.city.weighted_mean,827.8
+district_stats.city.mean_of_median,471.5
+district_stats.city.median_of_median,453
+district_stats.city.q1_of_median,412
+district_stats.city.q3_of_median,510
+district_stats.city.mean_of_q1,226.1
+district_stats.city.mean_of_q3,915.9
+district_stats.city.n_raw_including_aggregates,685
+district_stats.city.n_aggregate_rows_excluded,60
+district_stats.city_rest.n,589
+district_stats.city_rest.tax_units_sum,791695
+district_stats.city_rest.total_income_sum,660292442
+district_stats.city_rest.weighted_mean,834
+district_stats.city_rest.mean_of_median,473.1
+district_stats.city_rest.median_of_median,453
+district_stats.city_rest.q1_of_median,411
+district_stats.city_rest.q3_of_median,514
+district_stats.city_rest.mean_of_q1,226.8
+district_stats.city_rest.mean_of_q3,918.2
+district_stats.city_rest.n_raw_including_aggregates,647
+district_stats.city_rest.n_aggregate_rows_excluded,58
+ring_coverage.豐原區.n_minstat_areas,979
+ring_coverage.豐原區.total_pop,163059
+ring_coverage.豐原區.pop_in_ring10,103608
+ring_coverage.豐原區.coverage_pct,63.5
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.豐原區.total,71728
+census_occupation.districts.豐原區.農業.n,1194
+census_occupation.districts.豐原區.農業.pct,1.7
+census_occupation.districts.豐原區.工業.n,33480
+census_occupation.districts.豐原區.工業.pct,46.7
+census_occupation.districts.豐原區.服務業.n,37054
+census_occupation.districts.豐原區.服務業.pct,51.7
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 63.5%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+豐原區,臺中市豐原區,大湳里,882,723600,820,502,230,1038
+豐原區,臺中市豐原區,中陽里,1934,1489178,770,500,231,980
+豐原區,臺中市豐原區,葫蘆里,197,137908,700,497,239,917
+豐原區,臺中市豐原區,西勢里,794,709002,893,497,221,1045
+豐原區,臺中市豐原區,北湳里,1121,841950,751,473,229,934
+豐原區,臺中市豐原區,田心里,2050,1599543,780,472,225,931
+豐原區,臺中市豐原區,西安里,1707,1254908,735,471,227,883
+豐原區,臺中市豐原區,豐榮里,424,387453,914,469,225,1070
+豐原區,臺中市豐原區,豐西里,583,477955,820,466,218,968
+豐原區,臺中市豐原區,三村里,2253,1710407,759,465,213,898
+豐原區,臺中市豐原區,陽明里,943,707724,751,464,222,909
+豐原區,臺中市豐原區,北陽里,4788,3632664,759,463,220,899
+豐原區,臺中市豐原區,南陽里,3937,2931783,745,462,213,910
+豐原區,臺中市豐原區,下街里,243,208030,856,459,233,987
+豐原區,臺中市豐原區,西湳里,3373,2498882,741,457,228,871
+豐原區,臺中市豐原區,中山里,313,295612,944,456,197,1123
+豐原區,臺中市豐原區,南村里,1957,1483288,758,452,205,896
+豐原區,臺中市豐原區,中興里,1016,761825,750,449,215,890
+豐原區,臺中市豐原區,豐圳里,1205,901639,748,445,209,853
+豐原區,臺中市豐原區,東勢里,502,359056,715,444,208,889
+豐原區,臺中市豐原區,民生里,354,252227,713,441,219,804
+豐原區,臺中市豐原區,圳寮里,422,302279,716,441,236,814
+豐原區,臺中市豐原區,南嵩里,1065,742114,697,437,197,781
+豐原區,臺中市豐原區,翁子里,1209,788568,652,435,201,822
+豐原區,臺中市豐原區,翁明里,890,644100,724,428,199,832
+豐原區,臺中市豐原區,社皮里,3510,2289982,652,423,216,784
+豐原區,臺中市豐原區,豐原里,794,594326,749,420,196,901
+豐原區,臺中市豐原區,豐田里,3456,2279985,660,417,204,810
+豐原區,臺中市豐原區,鎌村里,1499,947305,632,417,197,772
+豐原區,臺中市豐原區,頂街里,340,282649,831,413,220,935
+豐原區,臺中市豐原區,富春里,243,177384,730,413,189,813
+豐原區,臺中市豐原區,朴子里,1019,651019,639,410,203,746
+豐原區,臺中市豐原區,南田里,1082,688150,636,400,191,756
+豐原區,臺中市豐原區,東湳里,1299,812031,625,395,201,751
+豐原區,臺中市豐原區,翁社里,634,393141,620,387,214,709
+豐原區,臺中市豐原區,東陽里,472,280234,594,371,210,719
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_taichung,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（臺中市）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>附近大學與醫院｜開店分析所</title>
+<script src="../_shared/vendor/echarts.min.js"></script>
+<script src="../_shared/motion.js"></script>
+<script src="../_shared/nodata.js"></script>
+<style>
+  /* ------------------------------------------------------------------
+     設計系統 token（淺色專業報告風：白底、深藍主色、灰網格；黑白列印仍可辨）
+     與篇①②④同一份 token（Q38 裁定：全站沿用同一視覺模板）。
+     ------------------------------------------------------------------ */
+  :root {
+    color-scheme: light;
+    --surface-1:      #fcfcfb;
+    --page-plane:     #f9f9f7;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --border:         rgba(11,11,11,0.10);
+
+    --series-1: #2a78d6;   /* blue -- 學生 / 主色 */
+    --series-2: #eb6834;   /* orange -- 教職員 */
+    --series-3: #1baf7a;   /* aqua -- 醫院員工 */
+    --series-4: #eda100;   /* yellow -- 第四類保留（本篇未用） */
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--page-plane);
+    color: var(--text-primary);
+    font-family: system-ui, -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+    overflow-x: hidden;
+  }
+  body { min-width: 0; }
+  img, canvas, svg { max-width: 100%; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 48px; }
+
+  header.hero { padding: 8px 0 20px; border-bottom: 1px solid var(--gridline); margin-bottom: 20px; }
+  .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--series-1); text-transform: uppercase; }
+  h1 { font-size: clamp(20px, 3.6vw, 30px); line-height: 1.3; margin: 6px 0 10px; }
+  .lede { font-size: 15px; color: var(--text-secondary); max-width: 74ch; line-height: 1.6; margin: 0 0 10px; }
+  .meta-line { font-size: 12.5px; color: var(--text-muted); }
+  .meta-line b { color: var(--text-secondary); font-weight: 600; }
+
+  .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+  @media (max-width: 700px) { .stat-row { grid-template-columns: repeat(2, 1fr); } }
+  .stat-tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .stat-label { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 6px; }
+  .stat-value { font-size: clamp(20px, 2.8vw, 27px); font-weight: 600; font-variant-numeric: proportional-nums; line-height: 1.15; }
+  .stat-value .unit { font-size: 0.5em; font-weight: 500; color: var(--text-secondary); margin-left: 4px; }
+  .stat-sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px 18px; margin-bottom: 18px; }
+  .card h2 { font-size: 16px; margin: 0 0 2px; }
+  .card .subtitle { font-size: 12.5px; color: var(--text-muted); margin: 0 0 12px; }
+
+  .chart-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 820px) { .chart-grid { grid-template-columns: 1fr; } }
+  .echart { width: 100%; height: 320px; }
+  .echart.wide { grid-column: 1 / -1; height: 200px; }
+
+  .table-toggle {
+    font-size: 12px; color: var(--series-1); background: none; border: 1px solid var(--border);
+    border-radius: 6px; padding: 3px 9px; cursor: pointer; margin-top: 8px;
+  }
+  .table-toggle:hover { background: var(--page-plane); }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 10px; display: none; }
+  .data-table.open { display: table; }
+  .data-table th, .data-table td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--gridline); font-variant-numeric: tabular-nums; }
+  .data-table th:first-child, .data-table td:first-child { text-align: left; font-variant-numeric: normal; }
+  .data-table thead th { color: var(--text-secondary); font-weight: 600; border-bottom: 1px solid var(--baseline); }
+  .table-wrap { overflow-x: auto; }
+
+  .method h2 { font-size: 16px; margin: 0 0 10px; }
+  .method dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; font-size: 13px; margin: 0; }
+  .method dt { color: var(--text-secondary); white-space: nowrap; }
+  .method dd { margin: 0; color: var(--text-primary); }
+  @media (max-width: 560px) { .method dl { grid-template-columns: 1fr; } .method dt { margin-top: 6px; } }
+  .honest-note {
+    margin-top: 12px; padding: 10px 12px; background: var(--page-plane);
+    border-left: 3px solid var(--series-2); font-size: 12.5px; color: var(--text-secondary); border-radius: 0 6px 6px 0;
+  }
+
+  .honest-note ul { margin: 4px 0 0; padding-left: 18px; }
+  .honest-note li { margin: 2px 0; }
+
+  .context-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+  @media (max-width: 700px) { .context-row { grid-template-columns: 1fr; } }
+  .context-card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .context-card .v { font-size: 22px; font-weight: 600; }
+  .context-card .l { font-size: 12.5px; color: var(--text-secondary); margin: 2px 0 6px; }
+  .context-card .n { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+  footer.site-footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--gridline); font-size: 12px; color: var(--text-muted); }
+</style>
+<link rel="stylesheet" href="../_shared/reader.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">開店分析所 · 篇⑦ / 13</div>
+    <h1>附近大學與醫院</h1>
+    <p class="lede" id="lede">
+      列出沿道路 <span data-ring-label>3 公里</span>內的大專校院與特約醫院，再對照 <span data-ring-label-resident>1 公里</span>圈居住人口。
+    </p>
+    <p class="meta-line" id="meta-line">資料日期讀取中...</p>
+  </header>
+
+  <section class="stat-row" id="stat-row" aria-label="核心數字"></section>
+
+  <div class="chart-grid">
+
+    <section class="card">
+      <h2>圖 A · 各學制學生有多少人</h2>
+      <p class="subtitle" id="subtitleA">學制人數</p>
+      <div class="echart" id="chartA"></div>
+      <button class="table-toggle" data-target="tableA">顯示資料表格</button>
+      <div class="table-wrap"><table class="data-table" id="tableA"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>圖 B · 各校學生與專任教師</h2>
+      <p class="subtitle" id="subtitleB">各校人數</p>
+      <div class="echart" id="chartB"></div>
+      <button class="table-toggle" data-target="tableB">顯示資料表格</button>
+      <div class="table-wrap"><table class="data-table" id="tableB"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>圖 C · 附近醫院的病床數</h2>
+      <p class="subtitle" id="subtitleC">急性與慢性病床</p>
+      <div class="echart" id="chartC"></div>
+      <button class="table-toggle" data-target="tableC">顯示資料表格</button>
+      <div class="table-wrap"><table class="data-table" id="tableC"></table></div>
+    </section>
+
+    <section class="card">
+      <h2>圖 D · 醫院員工人數</h2>
+      <p class="subtitle" id="subtitleD">員工人數</p>
+      <div class="echart" id="chartD"></div>
+    </section>
+
+  </div>
+
+  <details class="card method">
+    <summary>怎麼算的（方法與資料限制）</summary>
+    <dl id="method-dl"></dl>
+    <div class="honest-note" id="honest-note"></div>
+  </details>
+
+  <footer class="site-footer">
+    開店分析所｜資料來源：教育部大專校院名錄與校務資訊公開平臺、衛福部健保署特約醫院名單、衛福部醫事司機構基本資料。
+    互動圖與海報由同一份資料腳本產出。
+  </footer>
+
+</div>
+
+<script>
+(async function () {
+  "use strict";
+
+  const fmt = (n) => Number(n).toLocaleString("zh-Hant-TW");
+  const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+
+  const data = await fetch("./data.json").then((r) => r.json());
+  const charts = [];
+
+  // 整篇沒有資料（available:false）：不畫圖，整頁寫「無公開資料」
+  if (data.available === false) {
+    document.getElementById("lede").textContent = "";
+    document.getElementById("meta-line").textContent = "";
+    document.querySelector(".chart-grid").innerHTML = `<section class="card" style="grid-column:1/-1">${NoData.html("這個商圈的學校與醫院資料取不到")}</section>`;
+    return;
+  }
+
+  const sc = data.schools || {};
+  const hp = data.hospitals || {};
+  const schoolOk = sc.available !== false && Number(sc.school_count) > 0;
+  const hospOk = hp.available !== false && Number(hp.hospital_count) > 0;
+  const staffOk = hp.staff && hp.staff.available !== false;
+  const RL = sc.ring_label || hp.ring_label || "3 公里";
+  const rc = data.residential_comparison || {};
+  document.querySelectorAll("[data-ring-label]").forEach((el) => { el.textContent = RL; });
+  document.querySelectorAll("[data-ring-label-resident]").forEach((el) => { el.textContent = rc.ring_label || "1 公里"; });
+
+  document.getElementById("meta-line").innerHTML =
+    `資料日期 <b>${data.meta.data_date}</b>　·　產出日期 <b>${data.meta.produced_date}</b>` +
+    (schoolOk ? `　·　學校人數 ${sc.data_year} 學年度` : "");
+
+  // 沒有資料的區塊：寫明原因（找不到學校、醫院，與資料本身沒有員工數是兩回事）
+  const schoolReason = Number(sc.school_count) === 0 ? `${RL}內無大專校院` : "學校資料沒有公開來源";
+  const hospReason = Number(hp.hospital_count) === 0 ? `${RL}內無特約醫院` : "醫院資料沒有公開來源";
+
+  // ---------------------------------------------------------------
+  // Stat tiles（沒有資料的格子直接寫「無公開資料」）
+  // ---------------------------------------------------------------
+  const stats = [
+    schoolOk
+      ? { label: `${RL}內大專校院`, value: fmt(sc.school_count), unit: "所", sub: `在學學生 ${fmt(sc.students_total)} 人；專任教師 ${fmt(sc.faculty)} 人` }
+      : { label: `${RL}內大專校院`, value: schoolOk === false && Number(sc.school_count) === 0 ? "0" : "無公開資料", unit: Number(sc.school_count) === 0 ? "所" : "", sub: schoolReason },
+    hospOk
+      ? { label: `${RL}內特約醫院`, value: fmt(hp.hospital_count), unit: "家", sub: `急性病床 ${fmt(hp.acute_beds)} 張；慢性病床 ${fmt(hp.chronic_beds)} 張` }
+      : { label: `${RL}內特約醫院`, value: Number(hp.hospital_count) === 0 ? "0" : "無公開資料", unit: Number(hp.hospital_count) === 0 ? "家" : "", sub: hospReason },
+    { label: "醫院員工人數", value: staffOk ? fmt(hp.staff.total) : "無公開資料", unit: staffOk ? "人" : "", sub: staffOk ? "" : "各醫院沒有公開員工人數" },
+    { label: `${rc.ring_label || "1 公里"}圈居住人口`, value: rc.population != null ? fmt(rc.population) : "無公開資料", unit: rc.population != null ? "人" : "", sub: rc.households != null ? `${fmt(rc.households)} 戶（引用篇⑤）` : "" },
+  ];
+  document.getElementById("stat-row").innerHTML = stats.map((s) => `
+    <div class="stat-tile">
+      <div class="stat-label">${s.label}</div>
+      <div class="stat-value">${s.value}<span class="unit">${s.unit}</span></div>
+      ${s.sub ? `<div class="stat-sub">${s.sub}</div>` : ""}
+    </div>
+  `).join("");
+
+  // ---------------------------------------------------------------
+  // ECharts 共用設定
+  // ---------------------------------------------------------------
+  const CHART_TEXT = { color: "#52514e", fontFamily: "system-ui, -apple-system, 'Segoe UI', 'Microsoft JhengHei', sans-serif" };
+  const AXIS_LINE = { lineStyle: { color: "#c3c2b7" } };
+  const AXIS_LABEL = { color: "#898781", fontSize: 11 };
+  const SPLIT_LINE = { lineStyle: { color: "#e1e0d9", width: 1, type: "solid" } };
+  function baseGrid() { return { left: 8, right: 18, top: 34, bottom: 8, containLabel: true }; }
+
+  function renderTable(id, headers, rows) {
+    const el = document.getElementById(id);
+    el.innerHTML = `<thead><tr>${headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead>` +
+      `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  }
+  // 沒資料：容器換成「無公開資料」，並藏起資料表格按鈕
+  function noData(chartId, reason, tableId) {
+    NoData.fill(document.getElementById(chartId), reason);
+    const btn = tableId && document.querySelector(`.table-toggle[data-target="${tableId}"]`);
+    if (btn) btn.hidden = true;
+  }
+
+  // ---- 圖 A：學制分層 ----
+  if (schoolOk) {
+    document.getElementById("subtitleA").textContent = `${sc.data_year} 學年度在學學生 ${fmt(sc.students_total)} 人`;
+    const tiers = [["學士班", sc.bachelor], ["碩士班", sc.master], ["博士班", sc.doctor]];
+    const chartA = echarts.init(document.getElementById("chartA")); charts.push(chartA);
+    chartA.setOption({
+      textStyle: CHART_TEXT, grid: baseGrid(),
+      tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt(v)} 人` },
+      xAxis: { type: "category", data: tiers.map((x) => x[0]), axisLine: AXIS_LINE, axisLabel: AXIS_LABEL, axisTick: { show: false } },
+      yAxis: { type: "value", name: "人", nameTextStyle: AXIS_LABEL, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+      series: [{
+        name: "學生數", type: "bar", barMaxWidth: 64, data: tiers.map((x) => x[1]),
+        itemStyle: { color: "#2a78d6", borderRadius: [4, 4, 0, 0] },
+        label: { show: true, position: "top", color: "#52514e", fontSize: 12, formatter: (p) => `${fmt(p.value)}\n(${(p.value / sc.students_total * 100).toFixed(1)}%)` },
+      }],
+    });
+    renderTable("tableA", ["學制", "人數", "占比"], tiers.map((x) => [x[0], fmt(x[1]), `${(x[1] / sc.students_total * 100).toFixed(1)}%`]));
+  } else {
+    document.getElementById("subtitleA").textContent = "學制人數";
+    noData("chartA", schoolReason, "tableA");
+  }
+
+  // ---- 圖 B：各校學生與專任教師 ----
+  if (schoolOk) {
+    const items = sc.items.slice().sort((a, b) => b.students_total - a.students_total).slice(0, 10);
+    document.getElementById("subtitleB").textContent = `${RL}內 ${fmt(sc.school_count)} 所，最多列 10 所`;
+    const chartB = echarts.init(document.getElementById("chartB")); charts.push(chartB);
+    chartB.setOption({
+      textStyle: CHART_TEXT, grid: { left: 8, right: 30, top: 34, bottom: 8, containLabel: true },
+      legend: { top: 0, textStyle: { color: "#52514e", fontSize: 11.5 } },
+      tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt(v)} 人` },
+      xAxis: { type: "value", name: "人", nameTextStyle: AXIS_LABEL, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+      yAxis: { type: "category", inverse: true, data: items.map((x) => x.name), axisLine: AXIS_LINE, axisTick: { show: false }, axisLabel: { color: "#52514e", fontSize: 11 } },
+      series: [
+        { name: "學生", type: "bar", data: items.map((x) => x.students_total), itemStyle: { color: "#2a78d6" }, barMaxWidth: 16 },
+        { name: "專任教師", type: "bar", data: items.map((x) => x.faculty), itemStyle: { color: "#eb6834" }, barMaxWidth: 16 },
+      ],
+    });
+    renderTable("tableB", ["學校", "公私立", "學生", "學士", "碩士", "博士", "專任教師"],
+      sc.items.map((x) => [esc(x.name), esc(x.ownership || ""), fmt(x.students_total), fmt(x.bachelor), fmt(x.master), fmt(x.doctor), fmt(x.faculty)]));
+  } else {
+    noData("chartB", schoolReason, "tableB");
+  }
+
+  // ---- 圖 C：醫院病床 ----
+  if (hospOk) {
+    const hs = hp.items.slice().sort((a, b) => (b.acute_beds + b.chronic_beds) - (a.acute_beds + a.chronic_beds));
+    const top = hs.slice(0, 10);
+    document.getElementById("subtitleC").textContent = `${RL}內 ${fmt(hp.hospital_count)} 家，最多列 10 家`;
+    const chartC = echarts.init(document.getElementById("chartC")); charts.push(chartC);
+    chartC.setOption({
+      textStyle: CHART_TEXT, grid: { left: 8, right: 30, top: 34, bottom: 8, containLabel: true },
+      legend: { top: 0, textStyle: { color: "#52514e", fontSize: 11.5 } },
+      tooltip: { trigger: "axis", axisPointer: { type: "shadow" }, valueFormatter: (v) => `${fmt(v)} 張` },
+      xAxis: { type: "value", name: "張", nameTextStyle: AXIS_LABEL, axisLabel: AXIS_LABEL, splitLine: SPLIT_LINE },
+      yAxis: { type: "category", inverse: true, data: top.map((x) => x.name), axisLine: AXIS_LINE, axisTick: { show: false }, axisLabel: { color: "#52514e", fontSize: 11 } },
+      series: [
+        { name: "急性病床", type: "bar", stack: "beds", data: top.map((x) => x.acute_beds), itemStyle: { color: "#1baf7a" }, barMaxWidth: 16 },
+        { name: "慢性病床", type: "bar", stack: "beds", data: top.map((x) => x.chronic_beds), itemStyle: { color: "#eda100" }, barMaxWidth: 16 },
+      ],
+    });
+    renderTable("tableC", ["醫院", "距離圈", "急性病床", "慢性病床"],
+      hs.map((x) => [esc(x.name), `${x.ring / 1000} 公里內`, fmt(x.acute_beds), fmt(x.chronic_beds)]));
+  } else {
+    noData("chartC", hospReason, "tableC");
+  }
+
+  // ---- 圖 D：醫院員工（多數縣市沒有公開統計） ----
+  if (staffOk) {
+    document.getElementById("subtitleD").textContent = `共 ${fmt(hp.staff.total)} 人`;
+    NoData.fill(document.getElementById("chartD"), "員工資料格式未支援");
+  } else {
+    document.getElementById("subtitleD").textContent = "各醫院員工人數";
+    noData("chartD", "各醫院沒有公開員工人數");
+  }
+
+  window.addEventListener("resize", () => { charts.forEach((c) => c.resize()); });
+
+  document.querySelectorAll(".table-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const table = document.getElementById(btn.dataset.target);
+      const open = table.classList.toggle("open");
+      btn.textContent = open ? "隱藏資料表格" : "顯示資料表格";
+    });
+  });
+
+  // ---------------------------------------------------------------
+  // 方法說明（文字由資料帶入）
+  // ---------------------------------------------------------------
+  const mn = data.method_notes || {};
+  const rows = [
+    ["範圍", mn.scope_note],
+    ["學校來源", mn.school_source_note],
+    ["醫院來源", mn.hospital_source_note],
+    ["醫院員工", mn.hospital_staff_note],
+    ["居住人口對照", rc.method],
+    ["資料版本", mn.data_version],
+  ].filter((r) => r[1]);
+  document.getElementById("method-dl").innerHTML = rows.map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("");
+
+})().catch((err) => {
+  console.error("[index] 載入失敗", err);
+  document.querySelector(".wrap").insertAdjacentHTML(
+    "afterbegin",
+    `<div style="background:#fde8e8;border:1px solid #e34948;color:#7a1f1f;padding:10px 14px;border-radius:8px;margin-bottom:14px">頁面資料載入失敗：${err && err.message ? err.message : err}</div>`
+  );
+});
+</script>
+<script src="../_shared/reader.js"></script>
+</body>
+</html>

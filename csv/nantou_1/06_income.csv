@@ -1,0 +1,131 @@
+# table: meta
+field,value
+meta.article_no,6
+meta.title,居住人口所得：村里所得四分位
+meta.income_data_date,2026-12-08
+meta.income_tax_year,112
+meta.census_year,109
+meta.census_occ_data_date,2026-12-08
+meta.produced_date,2026-12-08
+meta.ring_used,2000
+meta.ring_m,1000; 2000; 3000
+meta.ring_label,2 公里
+meta.ring_labels.1000,1 公里
+meta.ring_labels.2000,2 公里
+meta.ring_labels.3000,3 公里
+meta.districts,埔里鎮
+meta.city,南投縣
+district_stats.埔里鎮.n,33
+district_stats.埔里鎮.tax_units_sum,16069
+district_stats.埔里鎮.total_income_sum,9690732
+district_stats.埔里鎮.weighted_mean,603.1
+district_stats.埔里鎮.mean_of_median,387.8
+district_stats.埔里鎮.median_of_median,381
+district_stats.埔里鎮.q1_of_median,367
+district_stats.埔里鎮.q3_of_median,420
+district_stats.埔里鎮.mean_of_q1,188
+district_stats.埔里鎮.mean_of_q3,725.7
+district_stats.埔里鎮.n_raw_including_aggregates,35
+district_stats.埔里鎮.n_aggregate_rows_excluded,2
+district_stats.ring10.n,33
+district_stats.ring10.tax_units_sum,16069
+district_stats.ring10.total_income_sum,9690732
+district_stats.ring10.weighted_mean,603.1
+district_stats.ring10.mean_of_median,387.8
+district_stats.ring10.median_of_median,381
+district_stats.ring10.q1_of_median,367
+district_stats.ring10.q3_of_median,420
+district_stats.ring10.mean_of_q1,188
+district_stats.ring10.mean_of_q3,725.7
+district_stats.ring10.n_raw_including_aggregates,35
+district_stats.ring10.n_aggregate_rows_excluded,2
+district_stats.city.n,263
+district_stats.city.tax_units_sum,109660
+district_stats.city.total_income_sum,70213127
+district_stats.city.weighted_mean,640.3
+district_stats.city.mean_of_median,416.3
+district_stats.city.median_of_median,413
+district_stats.city.q1_of_median,375
+district_stats.city.q3_of_median,447
+district_stats.city.mean_of_q1,212
+district_stats.city.mean_of_q3,734.9
+district_stats.city.n_raw_including_aggregates,291
+district_stats.city.n_aggregate_rows_excluded,28
+district_stats.city_rest.n,230
+district_stats.city_rest.tax_units_sum,93591
+district_stats.city_rest.total_income_sum,60522395
+district_stats.city_rest.weighted_mean,646.7
+district_stats.city_rest.mean_of_median,420.4
+district_stats.city_rest.median_of_median,416.5
+district_stats.city_rest.q1_of_median,378.5
+district_stats.city_rest.q3_of_median,449.8
+district_stats.city_rest.mean_of_q1,215.5
+district_stats.city_rest.mean_of_q3,736.2
+district_stats.city_rest.n_raw_including_aggregates,256
+district_stats.city_rest.n_aggregate_rows_excluded,26
+ring_coverage.埔里鎮.n_minstat_areas,709
+ring_coverage.埔里鎮.total_pop,76325
+ring_coverage.埔里鎮.pop_in_ring10,40902
+ring_coverage.埔里鎮.coverage_pct,53.6
+ring_coverage._meta.n_minstat_areas_unmapped_to_pop,0
+ring_coverage._meta.pop_data_date,2026-12-08
+ring_coverage._meta.note,以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。
+census_occupation.available,true
+census_occupation.granularity_note,普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）
+census_occupation.data_date,2026-12-08
+census_occupation.districts.埔里鎮.total,32774
+census_occupation.districts.埔里鎮.農業.n,8034
+census_occupation.districts.埔里鎮.農業.pct,24.5
+census_occupation.districts.埔里鎮.工業.n,6477
+census_occupation.districts.埔里鎮.工業.pct,19.8
+census_occupation.districts.埔里鎮.服務業.n,18263
+census_occupation.districts.埔里鎮.服務業.pct,55.7
+census_occupation.missing_districts,
+method_notes.income_unit,千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位
+method_notes.aggregate_rows_excluded,原始表的「合計」「其他」兩列不是村里，計算前已濾除。
+method_notes.village_to_minstat_mapping,沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。
+method_notes.ring_coverage_method,1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。
+method_notes.census_occ_granularity,鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。
+method_notes.choropleth_granularity,地圖只做到行政區級，沒有村里邊界圖資。
+honest_notes,2 公里圈內居民只占1 個區人口 53.6%，所得是1 個區整體數字。; 村里數字是各里統計，不是個別居民的收入。; 普查只公開行業別，圖 D 不是職業別。
+
+# table: villages
+district,district_full,name,tax_units,total_income,mean,median,q1,q3
+埔里鎮,南投縣埔里鎮,南門里,226,164201,727,475,193,928
+埔里鎮,南投縣埔里鎮,大城里,1488,949102,638,450,226,803
+埔里鎮,南投縣埔里鎮,北梅里,882,569499,646,448,219,833
+埔里鎮,南投縣埔里鎮,愛蘭里,340,230309,677,446,207,871
+埔里鎮,南投縣埔里鎮,大湳里,503,351403,699,438,187,916
+埔里鎮,南投縣埔里鎮,杷城里,637,395305,621,436,208,761
+埔里鎮,南投縣埔里鎮,桃米里,189,114680,607,433,219,782
+埔里鎮,南投縣埔里鎮,北門里,597,381223,639,432,189,784
+埔里鎮,南投縣埔里鎮,薰化里,286,217040,759,420,218,843
+埔里鎮,南投縣埔里鎮,枇杷里,1987,1240122,624,416,196,793
+埔里鎮,南投縣埔里鎮,清新里,860,503467,585,416,199,723
+埔里鎮,南投縣埔里鎮,北安里,906,561812,620,413,206,782
+埔里鎮,南投縣埔里鎮,西門里,760,424532,559,410,198,727
+埔里鎮,南投縣埔里鎮,水頭里,870,491870,565,405,184,710
+埔里鎮,南投縣埔里鎮,東門里,643,380376,592,402,184,727
+埔里鎮,南投縣埔里鎮,南村里,307,173376,565,393,196,630
+埔里鎮,南投縣埔里鎮,麒麟里,159,87042,547,381,191,643
+埔里鎮,南投縣埔里鎮,泰安里,546,286017,524,381,167,689
+埔里鎮,南投縣埔里鎮,史港里,105,70374,670,381,209,706
+埔里鎮,南投縣埔里鎮,珠格里,212,136989,646,380,171,810
+埔里鎮,南投縣埔里鎮,溪南里,234,133651,571,378,188,675
+埔里鎮,南投縣埔里鎮,蜈蚣里,483,264639,548,373,180,694
+埔里鎮,南投縣埔里鎮,鐵山里,379,195816,517,370,221,649
+埔里鎮,南投縣埔里鎮,房里里,248,141145,569,368,183,750
+埔里鎮,南投縣埔里鎮,同聲里,483,278814,577,367,178,744
+埔里鎮,南投縣埔里鎮,廣成里,186,107170,576,362,203,673
+埔里鎮,南投縣埔里鎮,籃城里,230,138233,601,348,147,756
+埔里鎮,南投縣埔里鎮,福興里,193,115497,598,337,161,692
+埔里鎮,南投縣埔里鎮,一新里,159,93462,588,334,158,588
+埔里鎮,南投縣埔里鎮,牛眠里,582,295883,508,332,175,615
+埔里鎮,南投縣埔里鎮,向善里,119,65215,548,319,189,614
+埔里鎮,南投縣埔里鎮,合成里,230,119450,519,307,155,627
+埔里鎮,南投縣埔里鎮,成功里,40,13018,325,245,100,410
+
+# table: provenance
+id,agency,dataset,year,url,licence
+income_cs,財政部財政資訊中心,綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）,擷取 2026-12-08,https://data.gov.tw/dataset/103066,政府資料開放授權條款-第1版
+segis_pop_nantou,內政部（社會經濟資料服務平臺）,統計區人口統計（最小統計區）（南投縣）,擷取 2026-12-08,https://data.gov.tw/dataset/18681,政府資料開放授權條款-第1版

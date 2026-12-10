@@ -1,0 +1,605 @@
+{
+  "meta": {
+    "article_no": 6,
+    "title": "居住人口所得：村里所得四分位",
+    "income_data_date": "2026-12-08",
+    "income_tax_year": 112,
+    "census_year": "109",
+    "census_occ_data_date": "2026-12-08",
+    "produced_date": "2026-12-08",
+    "ring_used": 2000,
+    "ring_m": [
+      1000,
+      2000,
+      3000
+    ],
+    "ring_label": "2 公里",
+    "ring_labels": {
+      "1000": "1 公里",
+      "2000": "2 公里",
+      "3000": "3 公里"
+    },
+    "districts": [
+      "員林市"
+    ],
+    "city": "彰化縣"
+  },
+  "villages": [
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三信里",
+      "tax_units": 890,
+      "total_income": 894278,
+      "mean": 1005,
+      "median": 589,
+      "q1": 259,
+      "q3": 1168
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "仁美里",
+      "tax_units": 827,
+      "total_income": 743316,
+      "mean": 899,
+      "median": 573,
+      "q1": 269,
+      "q3": 1142
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三多里",
+      "tax_units": 1141,
+      "total_income": 1266967,
+      "mean": 1110,
+      "median": 571,
+      "q1": 264,
+      "q3": 1140
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "中山里",
+      "tax_units": 184,
+      "total_income": 157264,
+      "mean": 855,
+      "median": 562,
+      "q1": 323,
+      "q3": 1042
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三條里",
+      "tax_units": 1026,
+      "total_income": 925620,
+      "mean": 902,
+      "median": 560,
+      "q1": 269,
+      "q3": 1132
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "南平里",
+      "tax_units": 2142,
+      "total_income": 1808524,
+      "mean": 844,
+      "median": 556,
+      "q1": 269,
+      "q3": 1092
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "新興里",
+      "tax_units": 229,
+      "total_income": 207229,
+      "mean": 905,
+      "median": 556,
+      "q1": 265,
+      "q3": 1121
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三愛里",
+      "tax_units": 1127,
+      "total_income": 897995,
+      "mean": 797,
+      "median": 543,
+      "q1": 253,
+      "q3": 1010
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "溝皂里",
+      "tax_units": 987,
+      "total_income": 754353,
+      "mean": 764,
+      "median": 531,
+      "q1": 262,
+      "q3": 1006
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三和里",
+      "tax_units": 2227,
+      "total_income": 1866364,
+      "mean": 838,
+      "median": 526,
+      "q1": 253,
+      "q3": 1033
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "仁愛里",
+      "tax_units": 504,
+      "total_income": 451003,
+      "mean": 895,
+      "median": 509,
+      "q1": 251,
+      "q3": 1180
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "忠孝里",
+      "tax_units": 784,
+      "total_income": 615641,
+      "mean": 785,
+      "median": 507,
+      "q1": 217,
+      "q3": 1014
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三橋里",
+      "tax_units": 1024,
+      "total_income": 799622,
+      "mean": 781,
+      "median": 501,
+      "q1": 257,
+      "q3": 963
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "南興里",
+      "tax_units": 1628,
+      "total_income": 1225803,
+      "mean": 753,
+      "median": 500,
+      "q1": 251,
+      "q3": 929
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "萬年里",
+      "tax_units": 1305,
+      "total_income": 1033750,
+      "mean": 792,
+      "median": 499,
+      "q1": 234,
+      "q3": 977
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "東和里",
+      "tax_units": 301,
+      "total_income": 227833,
+      "mean": 757,
+      "median": 496,
+      "q1": 230,
+      "q3": 988
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "中正里",
+      "tax_units": 1032,
+      "total_income": 849212,
+      "mean": 823,
+      "median": 492,
+      "q1": 241,
+      "q3": 943
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "中央里",
+      "tax_units": 632,
+      "total_income": 460396,
+      "mean": 728,
+      "median": 487,
+      "q1": 227,
+      "q3": 862
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "惠來里",
+      "tax_units": 2010,
+      "total_income": 1521251,
+      "mean": 757,
+      "median": 487,
+      "q1": 237,
+      "q3": 932
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "大饒里",
+      "tax_units": 1119,
+      "total_income": 814844,
+      "mean": 728,
+      "median": 483,
+      "q1": 241,
+      "q3": 910
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "新生里",
+      "tax_units": 1446,
+      "total_income": 1085095,
+      "mean": 750,
+      "median": 461,
+      "q1": 220,
+      "q3": 916
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "源潭里",
+      "tax_units": 502,
+      "total_income": 349222,
+      "mean": 696,
+      "median": 455,
+      "q1": 238,
+      "q3": 909
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "三義里",
+      "tax_units": 867,
+      "total_income": 593868,
+      "mean": 685,
+      "median": 447,
+      "q1": 215,
+      "q3": 825
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "中東里",
+      "tax_units": 497,
+      "total_income": 324994,
+      "mean": 654,
+      "median": 446,
+      "q1": 215,
+      "q3": 762
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "民生里",
+      "tax_units": 783,
+      "total_income": 515417,
+      "mean": 658,
+      "median": 441,
+      "q1": 210,
+      "q3": 806
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "浮圳里",
+      "tax_units": 662,
+      "total_income": 423674,
+      "mean": 640,
+      "median": 439,
+      "q1": 214,
+      "q3": 825
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "光明里",
+      "tax_units": 241,
+      "total_income": 165507,
+      "mean": 687,
+      "median": 435,
+      "q1": 215,
+      "q3": 748
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "振興里",
+      "tax_units": 782,
+      "total_income": 454277,
+      "mean": 581,
+      "median": 432,
+      "q1": 222,
+      "q3": 729
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "和平里",
+      "tax_units": 953,
+      "total_income": 667504,
+      "mean": 700,
+      "median": 432,
+      "q1": 221,
+      "q3": 871
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "黎明里",
+      "tax_units": 545,
+      "total_income": 403477,
+      "mean": 740,
+      "median": 425,
+      "q1": 218,
+      "q3": 872
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "大埔里",
+      "tax_units": 623,
+      "total_income": 357692,
+      "mean": 574,
+      "median": 425,
+      "q1": 207,
+      "q3": 746
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "崙雅里",
+      "tax_units": 697,
+      "total_income": 447144,
+      "mean": 642,
+      "median": 425,
+      "q1": 209,
+      "q3": 810
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "西東里",
+      "tax_units": 559,
+      "total_income": 347752,
+      "mean": 622,
+      "median": 424,
+      "q1": 212,
+      "q3": 800
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "出水里",
+      "tax_units": 491,
+      "total_income": 326174,
+      "mean": 664,
+      "median": 413,
+      "q1": 199,
+      "q3": 721
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "林厝里",
+      "tax_units": 800,
+      "total_income": 470857,
+      "mean": 589,
+      "median": 412,
+      "q1": 205,
+      "q3": 730
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "東北里",
+      "tax_units": 652,
+      "total_income": 371618,
+      "mean": 570,
+      "median": 400,
+      "q1": 194,
+      "q3": 760
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "湖水里",
+      "tax_units": 294,
+      "total_income": 187544,
+      "mean": 638,
+      "median": 384,
+      "q1": 166,
+      "q3": 790
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "鎮興里",
+      "tax_units": 528,
+      "total_income": 288956,
+      "mean": 547,
+      "median": 379,
+      "q1": 209,
+      "q3": 703
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "大明里",
+      "tax_units": 690,
+      "total_income": 388318,
+      "mean": 563,
+      "median": 375,
+      "q1": 181,
+      "q3": 709
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "大峯里",
+      "tax_units": 178,
+      "total_income": 89217,
+      "mean": 501,
+      "median": 354,
+      "q1": 171,
+      "q3": 600
+    },
+    {
+      "district": "員林市",
+      "district_full": "彰化縣員林市",
+      "name": "南東里",
+      "tax_units": 499,
+      "total_income": 282163,
+      "mean": 565,
+      "median": 340,
+      "q1": 195,
+      "q3": 654
+    }
+  ],
+  "district_stats": {
+    "員林市": {
+      "n": 41,
+      "tax_units_sum": 34408,
+      "total_income_sum": 26061735,
+      "weighted_mean": 757.4,
+      "mean_of_median": 470.0,
+      "median_of_median": 461.0,
+      "q1_of_median": 425.0,
+      "q3_of_median": 509.0,
+      "mean_of_q1": 229.5,
+      "mean_of_q3": 899.3,
+      "n_raw_including_aggregates": 43,
+      "n_aggregate_rows_excluded": 2
+    },
+    "ring10": {
+      "n": 41,
+      "tax_units_sum": 34408,
+      "total_income_sum": 26061735,
+      "weighted_mean": 757.4,
+      "mean_of_median": 470.0,
+      "median_of_median": 461.0,
+      "q1_of_median": 425.0,
+      "q3_of_median": 509.0,
+      "mean_of_q1": 229.5,
+      "mean_of_q3": 899.3,
+      "n_raw_including_aggregates": 43,
+      "n_aggregate_rows_excluded": 2
+    },
+    "city": {
+      "n": 591,
+      "tax_units_sum": 322182,
+      "total_income_sum": 219581985,
+      "weighted_mean": 681.5,
+      "mean_of_median": 426.9,
+      "median_of_median": 421.0,
+      "q1_of_median": 392.0,
+      "q3_of_median": 455.0,
+      "mean_of_q1": 210.8,
+      "mean_of_q3": 788.1,
+      "n_raw_including_aggregates": 645,
+      "n_aggregate_rows_excluded": 54
+    },
+    "city_rest": {
+      "n": 550,
+      "tax_units_sum": 287774,
+      "total_income_sum": 193520250,
+      "weighted_mean": 672.5,
+      "mean_of_median": 423.7,
+      "median_of_median": 419.0,
+      "q1_of_median": 391.0,
+      "q3_of_median": 451.8,
+      "mean_of_q1": 209.5,
+      "mean_of_q3": 779.8,
+      "n_raw_including_aggregates": 602,
+      "n_aggregate_rows_excluded": 52
+    }
+  },
+  "ring_coverage": {
+    "員林市": {
+      "n_minstat_areas": 599,
+      "total_pop": 122592,
+      "pop_in_ring10": 77840,
+      "coverage_pct": 63.5
+    },
+    "_meta": {
+      "n_minstat_areas_unmapped_to_pop": 0,
+      "pop_data_date": "2026-12-08",
+      "note": "以最小統計區為單元，人口按「統計區與 2 公里圈幾何交集面積 / 統計區全部面積」等比例分攤（假設區內人口均勻分布）；用於佐證「整區判定」而非逐村里可驗證數字（見本檔檔頭方法說明）。"
+    }
+  },
+  "census_occupation": {
+    "available": true,
+    "granularity_note": "普查在鄉鎮市區層級只公開行業別（農業/工業/服務業），非職業別（見 README）",
+    "data_date": "2026-12-08",
+    "districts": {
+      "員林市": {
+        "total": 54362,
+        "農業": {
+          "n": 1864,
+          "pct": 3.4
+        },
+        "工業": {
+          "n": 20331,
+          "pct": 37.4
+        },
+        "服務業": {
+          "n": 32167,
+          "pct": 59.2
+        }
+      }
+    },
+    "missing_districts": []
+  },
+  "method_notes": {
+    "income_unit": "千元（新臺幣），年綜合所得總額、平均數、中位數、分位數同單位",
+    "aggregate_rows_excluded": "原始表的「合計」「其他」兩列不是村里，計算前已濾除。",
+    "village_to_minstat_mapping": "沒有村里邊界圖資，對不到統計區，所以用行政區整區判定。",
+    "ring_coverage_method": "1 個區全部村里都算，不只算 2 公里圈內的村里，所得是行政區級參照。",
+    "census_occ_granularity": "鄉鎮市區層級的普查只公開行業別，沒有職業別，所以標示為行業結構。",
+    "choropleth_granularity": "地圖只做到行政區級，沒有村里邊界圖資。"
+  },
+  "honest_notes": [
+    "2 公里圈內居民只占1 個區人口 63.5%，所得是1 個區整體數字。",
+    "村里數字是各里統計，不是個別居民的收入。",
+    "普查只公開行業別，圖 D 不是職業別。"
+  ],
+  "provenance": [
+    {
+      "id": "income_cs",
+      "agency": "財政部財政資訊中心",
+      "dataset": "綜稅綜合所得總額各縣市鄉鎮村里統計分析表（10 縣市）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/103066",
+      "licence": "政府資料開放授權條款-第1版"
+    },
+    {
+      "id": "segis_pop_changhua",
+      "agency": "內政部（社會經濟資料服務平臺）",
+      "dataset": "統計區人口統計（最小統計區）（彰化縣）",
+      "year": "擷取 2026-12-08",
+      "url": "https://data.gov.tw/dataset/18681",
+      "licence": "政府資料開放授權條款-第1版"
+    }
+  ]
+}
